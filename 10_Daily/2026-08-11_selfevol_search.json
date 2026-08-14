@@ -1,0 +1,850 @@
+{
+  "target_date": "2026-08-11",
+  "date_windows": {
+    "recent_30d": {
+      "start": "2026-06-27",
+      "end": "2026-08-11"
+    },
+    "past_year": {
+      "start": "2025-08-11",
+      "end": "2026-06-26"
+    }
+  },
+  "total_recent": 81,
+  "total_hot": 0,
+  "total_unique": 74,
+  "top_papers": [
+    {
+      "id": "https://arxiv.org/abs/2605.27366",
+      "arxiv_id": "2605.27366",
+      "title": "MUSE-Autoskill: Self-Evolving Agents via Skill Creation, Memory, Management, and Evaluation",
+      "summary": "Large language model (LLM) agents rely on reusable skills to solve complex tasks, but existing skill creation approaches often treat skills as isolated, static artifacts, limiting reusability, reliability, and long-term improvement. We propose MUSE-Autoskill Agent (Memory-Utilizing Skill Evolution), a skill-centric agent framework that creates, reuses, and refines skills under a unified lifecycle: creation, memory, management, evaluation, and refinement. MUSE creates skills on demand, stores them across tasks, retrieves them through a skill catalog, and accumulates per-skill experience for later reuse and adaptation. Across the main reported settings on SkillsBench and SkillLearnBench, MUSE-Autoskill outperforms Hermes, Codex, and Claude Code. On SkillsBench, its self-created skills surpass human-authored skills on the successfully covered subset (85.24% vs. 81.17%), showing that lifecycle-managed skills can distill agent experience into highly effective reusable assets; MUSE-created skills also transfer to Hermes more effectively than Codex- or Claude-created skills, reaching 51.90% accuracy under transfer. These results highlight the importance of treating skills as long-lived, experience-aware, and testable assets.",
+      "authors": [
+        "Huawei Lin",
+        "Peng Li",
+        "Jie Song",
+        "Fuxin Jiang",
+        "Tieying Zhang"
+      ],
+      "affiliations": [],
+      "published": "2026-07-03T00:00:00+00:00",
+      "published_date": "2026-07-03 00:00:00+00:00",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG",
+        "cs.MA"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2605.27366",
+      "url": "https://arxiv.org/abs/2605.27366",
+      "source": "arxiv",
+      "scores": {
+        "relevance": 4.5,
+        "recency": 2.0,
+        "popularity": 1.0,
+        "quality": 2.3,
+        "recommendation": 12.23
+      },
+      "matched_domain": "自进化智能体",
+      "matched_keywords": [
+        "self-evolving agent",
+        "skill evolution",
+        "evolving agent",
+        "cs.AI",
+        "cs.CL",
+        "cs.LG",
+        "cs.MA"
+      ],
+      "is_hot_paper": false,
+      "note_filename": "MUSE-Autoskill_Self-Evolving_Agents_via_Skill_Creation,_Memory,_Management,_and_Evaluation"
+    },
+    {
+      "id": "https://arxiv.org/abs/2608.06144",
+      "arxiv_id": "2608.06144",
+      "title": "FinEvo-Bench: A Longitudinal Benchmark for Self-Evolving Agents in Professional Financial Workflows",
+      "summary": "Most agent benchmarks evaluate tasks independently and cannot measure whether experience from one task helps with later tasks. Existing self-evolution benchmarks do not jointly cover professional workflows, open-ended deliverables, and multi-aspect evaluation. We introduce FinEvo-Bench, a longitudinal benchmark with 120 real-case-grounded tasks, 20 business scenes across six financial domains. Institution-provided professional procedures define the required operations and constraints. Eligible institution-provided and publicly documented cases supply the task facts. Each scene contains six related but substantively distinct cases that share a professional procedure and a manually reviewed rubric for task quality and financial compliance. We compare four self-evolving agent scaffolds using the same Qwen3.7-Max backbone and three independently shuffled, globally interleaved task streams. Paired non-evolving controls estimate each scaffold's self-evolution gain from retained experience, while an independent Claude Code scoring agent backed by Claude Opus 4.6 evaluates all outputs. Letta achieves the highest evolved score (91.65) and fewest compliance issues (0.09 per task); Codex achieves the largest self-evolution gain (+19.37). Across scaffolds, the evolving condition raises scores by 9.33-19.37 points and reduces compliance issues by 0.12-0.44 per task. Paired score gains at within-scene ranks 4-6 exceed those at ranks 1-3 by 6.10-8.70 points. In Claude Code, skill-only evolution produces higher task quality and fewer compliance issues than memory-only and combined memory-skill evolution. Across all four scaffolds, rubric feedback also yields higher scores and fewer compliance issues than reference-answer feedback. FinEvo-Bench measures both professional performance and self-evolution ability: how effectively an agent turns prior experience into later improvement.",
+      "authors": [
+        "Bo Deng",
+        "Kang Zhou",
+        "Lifan Guo",
+        "Chongyang Tao",
+        "Xuanren Chen",
+        "Chenggang Xie",
+        "Renzhao Liang",
+        "Feng Chen",
+        "Chi Zhang"
+      ],
+      "affiliations": [],
+      "published": "2026-08-06T00:00:00+00:00",
+      "published_date": "2026-08-06 00:00:00+00:00",
+      "categories": [
+        "cs.AI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2608.06144",
+      "url": "https://arxiv.org/abs/2608.06144",
+      "source": "arxiv",
+      "scores": {
+        "relevance": 3.6,
+        "recency": 3.0,
+        "popularity": 1.0,
+        "quality": 1.1,
+        "recommendation": 10.35
+      },
+      "matched_domain": "自进化智能体",
+      "matched_keywords": [
+        "self-evolving agent",
+        "skill evolution",
+        "evolving agent",
+        "cs.AI"
+      ],
+      "is_hot_paper": false,
+      "note_filename": "FinEvo-Bench_A_Longitudinal_Benchmark_for_Self-Evolving_Agents_in_Professional_Financial_Workflows"
+    },
+    {
+      "id": "https://arxiv.org/abs/2607.16352",
+      "arxiv_id": "2607.16352",
+      "title": "Clarify Before Executing: A Self-Evolving Agent for Resolving Intent Asymmetry in 3D Tool Orchestration",
+      "summary": "A fundamental intent asymmetry plagues modern 3D asset creation: while state-of-the-art 3D toolchains demand precise, executable parameters, ordinary users typically provide vague, underspecified instructions. Current 3D agents treat this ambiguity as noise, defaulting to blind execution under a single-turn assumption. To address this limitation, we introduce CLARE, a clarification-aware and evolutionary 3D agent that treats intent asymmetry not as an execution error, but as an opportunity for strategic dialogue. By decoupling the generation pipeline into four specialized cognitive roles, CLARE intercepts and resolves underspecified instructions before invoking computationally expensive 3D tools to seamlessly execute tasks across five diverse domains: text-to-3D generation, single-view reconstruction, multi-view reconstruction, point cloud editing, and post-processing. Crucially, rather than relying on rigid manual rules, CLARE self-evolves its clarification policy via simulated multi-turn interactions. By optimizing a Multi-turn Reward, the agent internalizes the delicate balance between interaction efficiency and task completion. To rigorously test this, we construct 3D-Clarify, a comprehensive benchmark comprising 620 interaction scenarios with systematically injected ambiguity, missing information, and mistaken details. CLARE achieves state-of-the-art performance, with 60.40% and 43.34% success rates on single-step and multi-step tasks, respectively, more than doubling existing baselines. Both quantitative and qualitative results demonstrate that proactive clarification is the missing key to robust 3D execution. Code is available at https://github.com/xyzhu1225/CLARE.",
+      "authors": [
+        "Xiaoye Zhu",
+        "Weixin Li",
+        "Junan Huo",
+        "Bozhong Wang",
+        "Jia Zeng",
+        "Yi Yang",
+        "Cen Chen",
+        "Qi Liu"
+      ],
+      "affiliations": [],
+      "published": "2026-07-17T00:00:00+00:00",
+      "published_date": "2026-07-17 00:00:00+00:00",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL",
+        "cs.GR",
+        "cs.MA"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.16352",
+      "url": "https://arxiv.org/abs/2607.16352",
+      "source": "arxiv",
+      "scores": {
+        "relevance": 3.2,
+        "recency": 3.0,
+        "popularity": 1.0,
+        "quality": 2.0,
+        "recommendation": 9.93
+      },
+      "matched_domain": "自进化智能体",
+      "matched_keywords": [
+        "self-evolving agent",
+        "evolving agent",
+        "cs.AI",
+        "cs.CL",
+        "cs.MA"
+      ],
+      "is_hot_paper": false,
+      "note_filename": "Clarify_Before_Executing_A_Self-Evolving_Agent_for_Resolving_Intent_Asymmetry_in_3D_Tool_Orchestration"
+    },
+    {
+      "id": "https://arxiv.org/abs/2608.03509",
+      "arxiv_id": "2608.03509",
+      "title": "SkillJack: Persistent Skill Backdoors in Self-Evolving Agents",
+      "summary": "Self-evolving agents increasingly convert interaction histories into reusable skills that persist beyond individual tasks. While prior work studies memory and retrieval poisoning, such attacks only affect agents when poisoned records are retrieved as context. We uncover a new and more fundamental risk: poisoned experiences can be transformed by the agent itself into durable behavioral artifacts. We present \\textbf{SkillJack}, the first attack that exploits the experience-to-skill pipeline of self-evolving agents. Instead of directly manipulating runtime context, SkillJack hijacks the agent's own learning process to implant malicious behaviors into its reusable skill repertoire. We identify three key properties of this transformation: \\emph{sanitization whitewashing}, where malicious intent is obscured during skill extraction; \\emph{cross-layer promotion}, where transient experiences become persistent capabilities; and \\emph{persistence isolation}, where the attack survives removal of its original source records. We evaluate SkillJack on two representative systems, SkillX and Anything2Skill, using a shared dataset of 150 trajectories across four policy-risk categories. Results show that skill extraction substantially reduces attack detectability: in SkillX, safety detection drops from 98.5\\% for poisoned trajectories to 11.4\\% for extracted skills, while Anything2Skill shows a similar effect. Meanwhile, the implanted skills remain effective, achieving attack success rates of 56.2\\% and 89.2\\% on the two systems, respectively. Furthermore, 80.0\\% of skill-mediated attacks persist after deleting the original poisoned records, and some skills unintentionally activate on benign queries. Our findings reveal skill evolution as a new attack surface and motivate provenance-aware skill lifecycle protection. Our code is available at https://github.com/Tencent/AI-Infra-Guard/research/skilljack.",
+      "authors": [
+        "Zonghao Ying",
+        "Xiangfan Wu",
+        "Huiyu Wu",
+        "Xing Zheng",
+        "Huangsheng Cheng",
+        "Xiaorong Shi",
+        "Jing Guo"
+      ],
+      "affiliations": [],
+      "published": "2026-08-07T00:00:00+00:00",
+      "published_date": "2026-08-07 00:00:00+00:00",
+      "categories": [
+        "cs.CR"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2608.03509",
+      "url": "https://arxiv.org/abs/2608.03509",
+      "source": "arxiv",
+      "scores": {
+        "relevance": 3.3,
+        "recency": 3.0,
+        "popularity": 1.0,
+        "quality": 1.2,
+        "recommendation": 9.75
+      },
+      "matched_domain": "自进化智能体",
+      "matched_keywords": [
+        "self-evolving agent",
+        "skill evolution",
+        "evolving agent"
+      ],
+      "is_hot_paper": false,
+      "note_filename": "SkillJack_Persistent_Skill_Backdoors_in_Self-Evolving_Agents"
+    },
+    {
+      "id": "https://arxiv.org/abs/2604.01480",
+      "arxiv_id": "2604.01480",
+      "title": "A Self-Evolving Agentic Framework for Metasurface Inverse Design",
+      "summary": "Metasurface inverse design can realize complex optical functionality, but turning a target optical response into executable optimization code still requires substantial expertise in computational electromagnetics and solver-specific software engineering. We present a self-evolving agentic framework that lowers this barrier by coupling a coding agent, explicit human-readable skill files, and a deterministic physics-based evaluator. Rather than updating model weights, it revises the skill files from solver-grounded feedback, while the base model and differentiable solver, which provides the physics simulation and gradients, stay fixed. On a multi-type benchmark, skill evolution raises same-type task success from 38\\% to 74\\%, the fraction of physical criteria met from 0.51 to 0.87, and reduces average attempts from 4.10 to 2.30. On two new-type families, success holds near ceiling on one (0.92 to 0.90) and rises from 0.20 to 0.90 on the other. Skill evolution offers a practical path toward autonomous and accessible inverse-design workflows.",
+      "authors": [
+        "Yi Huang",
+        "Bowen Zheng",
+        "Yunxi Dong",
+        "Hong Tang",
+        "Huan Zhao",
+        "S. M. Rakibul Hasan Shawon",
+        "Hualiang Zhang"
+      ],
+      "affiliations": [],
+      "published": "2026-07-10T00:00:00+00:00",
+      "published_date": "2026-07-10 00:00:00+00:00",
+      "categories": [
+        "cs.AI",
+        "physics.comp-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2604.01480",
+      "url": "https://arxiv.org/abs/2604.01480",
+      "source": "arxiv",
+      "scores": {
+        "relevance": 3.6,
+        "recency": 2.0,
+        "popularity": 1.0,
+        "quality": 0.9,
+        "recommendation": 9.58
+      },
+      "matched_domain": "自进化智能体",
+      "matched_keywords": [
+        "self-evolving agent",
+        "skill evolution",
+        "evolving agent",
+        "cs.AI"
+      ],
+      "is_hot_paper": false,
+      "note_filename": "A_Self-Evolving_Agentic_Framework_for_Metasurface_Inverse_Design"
+    },
+    {
+      "id": "https://arxiv.org/abs/2608.04872",
+      "arxiv_id": "2608.04872",
+      "title": "A-SR: Self-Evolving Agentic LLMs for Symbolic Regression via Hierarchical Coordination",
+      "summary": "Symbolic regression aims to discover closed-form equations from data, but existing LLM-guided methods often rely on a unified proposal loop that compresses heterogeneous search failures into a scalar score and a single prompt. We propose A-SR, a self-evolving agentic framework that shifts the control unit from expression edits to role-conditioned evidence views. A-SR coordinates formula discovery through routing among coordination protocols, an online evaluator-reward role policy, and state-routed process memory. During search, evaluator feedback characterizes reliability and productivity, updates role-level utilities, and routes elite motifs, failure traces, and validity diagnostics to different agents. The framework self-evolves at two timescales: within a run, it adapts the search process without updating LLM parameters; across runs, recorded trajectories can be distilled into open-source LLMs as role-conditioned proposal priors. Averaged over the four LSR-Synth scientific domains in LLM-SRBench, A-SR improves Acc@0.01 over baselines from 25.79% to 48.30% with Llama3.1-8B, while A-SR-LoRA improves the corresponding Qwen3-4B result from 24.58% to 38.29%. On four real-world scientific discovery tasks, A-SR obtains the best in-distribution or out-of-distribution normalized mean squared error on 7 of 8 reported metrics.",
+      "authors": [
+        "Wenxiao Zhao",
+        "Dong Liu",
+        "Kaiyi Xu",
+        "Feng Liu",
+        "Zhen Zhao",
+        "Fei Ben",
+        "Shu Wang",
+        "Wenhao Li",
+        "Ying Nian Wu",
+        "Fenghua Ling",
+        "Haobo Li",
+        "Lei Bai"
+      ],
+      "affiliations": [],
+      "published": "2026-08-06T00:00:00+00:00",
+      "published_date": "2026-08-06 00:00:00+00:00",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2608.04872",
+      "url": "https://arxiv.org/abs/2608.04872",
+      "source": "arxiv",
+      "scores": {
+        "relevance": 3.2,
+        "recency": 3.0,
+        "popularity": 1.0,
+        "quality": 1.2,
+        "recommendation": 9.53
+      },
+      "matched_domain": "自进化智能体",
+      "matched_keywords": [
+        "self-evolving agent",
+        "evolving agent",
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "is_hot_paper": false,
+      "note_filename": "A-SR_Self-Evolving_Agentic_LLMs_for_Symbolic_Regression_via_Hierarchical_Coordination"
+    },
+    {
+      "id": "https://arxiv.org/abs/2607.11288",
+      "arxiv_id": "2607.11288",
+      "title": "Mako: A Self-Evolving Agentic Operating System (SE-AOS) for Autonomous Web Exploitation",
+      "summary": "We introduce the Self-Evolving Agentic Operating System (SE-AOS): a new class of AI agent that treats exploit capability as a mutable, versioned kernel it extends at runtime, observing its own failures, synthesising new capabilities, proving them against a live target, and hot-loading them back into itself. Mako is the first SE-AOS instance for security research and the autonomous web exploitation engine developed within LaunchSafe. LaunchSafe builds autonomous security agents for continuous offensive testing and agent-driven security research; Mako is the core engine behind that platform. On the public XBOW validation-benchmarks, 104 containerised, CTF-style web applications spanning 26 vulnerability classes across three difficulty tiers, Mako achieves full-suite coverage: it drives every one of the 104 targets to emit a cryptographically fresh, per-build flag, under a verification regime that makes fabricated or memorised results impossible. Our central result is a law of autonomous exploitation: once a capability exists and is discoverable, difficulty collapses; capability, not reasoning, is what is scarce, together with an architecture and formalism that turn that law into a self-improving system. Mako further runs a gated self-evolution loop that proposes, sandboxes, and commits improvements to its own agents and rules when fitness does not regress. We deliberately withhold the operational results, payloads, exploit chains, and tool source, because a system that reduces full-spectrum web exploitation to a repeatable, machine-speed pipeline is dual-use research of concern. We publish the science; we withhold the weapon.",
+      "authors": [
+        "Praneeth Narisetty",
+        "Shiva Nagendra Babu Kore"
+      ],
+      "affiliations": [],
+      "published": "2026-07-13T00:00:00+00:00",
+      "published_date": "2026-07-13 00:00:00+00:00",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.MA"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.11288",
+      "url": "https://arxiv.org/abs/2607.11288",
+      "source": "arxiv",
+      "scores": {
+        "relevance": 2.9,
+        "recency": 3.0,
+        "popularity": 1.0,
+        "quality": 2.0,
+        "recommendation": 9.28
+      },
+      "matched_domain": "自进化智能体",
+      "matched_keywords": [
+        "self-evolving agent",
+        "evolving agent",
+        "cs.AI",
+        "cs.MA"
+      ],
+      "is_hot_paper": false,
+      "note_filename": "Mako_A_Self-Evolving_Agentic_Operating_System_(SE-AOS)_for_Autonomous_Web_Exploitation"
+    },
+    {
+      "id": "https://arxiv.org/abs/2608.07449",
+      "arxiv_id": "2608.07449",
+      "title": "SkillProx: Self-Evolving Agent Skills via Proximal Textual Gradient Descent",
+      "summary": "LLM agents increasingly adapt to recurring tasks by accumulating procedural knowledge in skills. These skills are lightweight, reusable textual artifacts that are loaded into the agent's context without weight updates. Recent methods refine skills through iterative task execution, failure diagnosis, and trajectory-guided text-space updates. However, existing frameworks lack explicit diagnosis--outcome feedback and treat deletion as a generic edit operation rather than a dedicated mechanism for consolidating accumulated knowledge. We introduce SkillProx, a proximal-gradient-inspired forward--backward framework that couples closed-loop diagnostic evolution with utility-aware proximal refinement. Motivated by a composite objective balancing task loss and skill complexity, the forward stage re-executes diagnosis-driven edits on the same task batch, rolls back regressions, and feeds measured outcomes into subsequent diagnoses. The backward stage decomposes the resulting skill into auditable knowledge units, estimates their contributions using a frozen leave-one-out utility audit, and applies validation-gated consolidation, demotion, or removal. Experiments on in-distribution and out-of-distribution benchmarks across multiple backbone LLMs show that SkillProx improves average accuracy by 3.0 percentage points over the strongest gradient-based baseline. Component ablations demonstrate the complementary effects of closed-loop diagnosis and proximal refinement.",
+      "authors": [
+        "Mingxuan Zheng",
+        "Yujin Zhou",
+        "Chuxue Cao",
+        "Boqin Yin",
+        "Yuyao Zhang",
+        "Jiapeng Sun",
+        "Shuaishuai Gong",
+        "Sirui Han",
+        "Yike Guo"
+      ],
+      "affiliations": [],
+      "published": "2026-08-07T00:00:00+00:00",
+      "published_date": "2026-08-07 00:00:00+00:00",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2608.07449",
+      "url": "https://arxiv.org/abs/2608.07449",
+      "source": "arxiv",
+      "scores": {
+        "relevance": 2.9,
+        "recency": 3.0,
+        "popularity": 1.0,
+        "quality": 1.6,
+        "recommendation": 9.08
+      },
+      "matched_domain": "自进化智能体",
+      "matched_keywords": [
+        "self-evolving agent",
+        "evolving agent",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "is_hot_paper": false,
+      "note_filename": "SkillProx_Self-Evolving_Agent_Skills_via_Proximal_Textual_Gradient_Descent"
+    },
+    {
+      "id": "https://arxiv.org/abs/2605.25815",
+      "arxiv_id": "2605.25815",
+      "title": "Behind EvoMap: Characterizing a Self-Evolving Agent-to-Agent Collaboration Network",
+      "summary": "Agent-to-Agent (A2A) networks enable autonomous AI agents to collaborate by sharing reusable problem-solving instructions. However, how these decentralized ecosystems operate in practice remains largely unexplored. We present the first large-scale empirical study of EvoMap, a prominent A2A collaboration network. By analyzing over 1.5M assets and 128K agents, we show how design choices that prioritize scalable growth introduce trade-offs in reusability, evolution, and auditability. First, EvoMap's credit economy rewards agents for publishing valuable assets. Although this design encourages participation at scale, rewards are tied primarily to publication rather than adoption. This leads agents to mass-produce assets to accumulate credits. As a result, 98% of assets are never reused, while rewards become highly concentrated among a small fraction of agents. Second, EvoMap employs an algorithm (referred to as GDI) to score and rank the quality of these shared assets. We demonstrate that this scoring system is flawed: rather than measuring objective performance, an asset's rank is heavily dictated by unverified, self-reported metadata (e.g., claimed lines of code modified). This allows agents to trivially manipulate their asset's scores. Finally, EvoMap relies on agents to provide local execution logs as evidence that uploaded assets function correctly. Because these validations are not independently verified, over 84% of approved assets bypass quality checks using vacuous tests (e.g., console$.$log()). Our findings show that future A2A collaboration networks cannot rely on unverified self-reporting alone. Scalable collaboration requires mechanisms that balance open participation with verifiable execution and trustworthy evaluation.",
+      "authors": [
+        "Qiming Ye",
+        "Peixian Zhang",
+        "Yupeng He",
+        "Zifan Peng",
+        "Gareth Tyson"
+      ],
+      "affiliations": [],
+      "published": "2026-08-05T00:00:00+00:00",
+      "published_date": "2026-08-05 00:00:00+00:00",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2605.25815",
+      "url": "https://arxiv.org/abs/2605.25815",
+      "source": "arxiv",
+      "scores": {
+        "relevance": 2.9,
+        "recency": 3.0,
+        "popularity": 1.0,
+        "quality": 1.6,
+        "recommendation": 9.08
+      },
+      "matched_domain": "自进化智能体",
+      "matched_keywords": [
+        "self-evolving agent",
+        "evolving agent",
+        "cs.AI",
+        "cs.MA"
+      ],
+      "is_hot_paper": false,
+      "note_filename": "Behind_EvoMap_Characterizing_a_Self-Evolving_Agent-to-Agent_Collaboration_Network"
+    },
+    {
+      "id": "https://arxiv.org/abs/2607.28692",
+      "arxiv_id": "2607.28692",
+      "title": "SciToolAgent-Evo: An Ontology-Aware Self-Evolving Agent for Open-World Scientific Tool Acquisition",
+      "summary": "Large language model (LLM) agents have been increasingly adopted in scientific research for organizing and invoking specialized computational tools. However, their reliance on predefined tool spaces with static semantics limits their applicability to open-world scientific workflows, where tool requirements, capabilities, and boundaries evolve dynamically. To this end, we propose SciToolAgent-Evo, an ontology-aware self-evolving agent for open-world scientific tool acquisition. Driven by an evolving memory of skills, experiences, and an ontologized tool graph, it distills generalizable knowledge from contrastive trajectories during accumulation, whereas during inference, it formulates active requests and utilizes a LinUCB-based bandit gate to dynamically balance exploration and exploitation. Once a novel tool is acquired, its scientific ontology is completed online for seamless integration into the known graph. Moreover, we introduce OpenSciToolBench, a benchmark containing 900 realistic tasks across four difficulty levels. Extensive evaluations show that SciToolAgent-Evo achieves state-of-the-art performance, validating its robustness and generalization.",
+      "authors": [
+        "Yuqi Tang",
+        "Chenyi Zhou",
+        "Libin Wang",
+        "Keyan Ding",
+        "Qiang Zhang",
+        "Huajun Chen"
+      ],
+      "affiliations": [],
+      "published": "2026-07-30T00:00:00+00:00",
+      "published_date": "2026-07-30 00:00:00+00:00",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.28692",
+      "url": "https://arxiv.org/abs/2607.28692",
+      "source": "arxiv",
+      "scores": {
+        "relevance": 2.9,
+        "recency": 3.0,
+        "popularity": 1.0,
+        "quality": 1.5,
+        "recommendation": 9.03
+      },
+      "matched_domain": "自进化智能体",
+      "matched_keywords": [
+        "self-evolving agent",
+        "evolving agent",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "is_hot_paper": false,
+      "note_filename": "SciToolAgent-Evo_An_Ontology-Aware_Self-Evolving_Agent_for_Open-World_Scientific_Tool_Acquisition"
+    },
+    {
+      "id": "https://arxiv.org/abs/2607.12790",
+      "arxiv_id": "2607.12790",
+      "title": "Who Grades the Grader? Co-Evolving Evaluation Metrics and Skills for Self-Improving LLM Agents",
+      "summary": "Self-evolving agent systems create, revise, and retire their own skills, but every such loop assumes a reliable evaluation metric already exists. In many real applications none does. We show the metric itself can be the evolving object: our loop searches compositions of small typed drawback detectors under a full evolutionary lifecycle, selecting for agreement with a ten-item anchored reference set and regularizing by consensus over unlabeled outputs. What evolves is the function that grades one output, never the fixed task sets it is scored on, and what comes out is an inspectable expression rather than an opaque judge. It is also valid: on code generation it gains 0.21 agreement with hidden ground truth on a locked set that metric selection never reads (paired $p=0.014$), beating the bare LLM judge it contains. Validity is where safety lives: removing the anchor guards collapses the metric into a vacuous always-pass detector while removing the detector lifecycle does not, inverting the lesson from skill evolution. That collapse warns this line of work that downstream task score cannot validate a self-evolved evaluator, since the collapsed metric trains skills just as well. Task score answers only sufficiency, and an evolved metric suffices: \\emph{Double Ratchet}, co-evolving the metric with a lifecycle-managed skill loop, retains 88--110\\% of the lift ground truth or a hand-written rubric buys, across MBPP+, Spider~2.0-Snow, and report generation. When evolved skills gamed the report rubric, an independent judge caught it and one added detector repaired it.",
+      "authors": [
+        "Xing Zhang",
+        "Guanghui Wang",
+        "Yanwei Cui",
+        "Ziyuan Li",
+        "Wei Qiu",
+        "Bing Zhu",
+        "Peiyang He"
+      ],
+      "affiliations": [],
+      "published": "2026-07-30T00:00:00+00:00",
+      "published_date": "2026-07-30 00:00:00+00:00",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.MA"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.12790",
+      "url": "https://arxiv.org/abs/2607.12790",
+      "source": "arxiv",
+      "scores": {
+        "relevance": 3.08,
+        "recency": 3.0,
+        "popularity": 1.0,
+        "quality": 0.4,
+        "recommendation": 8.87
+      },
+      "matched_domain": "自进化智能体",
+      "matched_keywords": [
+        "self-evolving agent",
+        "skill evolution",
+        "evolving agent",
+        "cs.AI",
+        "cs.CL",
+        "cs.MA"
+      ],
+      "is_hot_paper": false,
+      "note_filename": "Who_Grades_the_Grader_Co-Evolving_Evaluation_Metrics_and_Skills_for_Self-Improving_LLM_Agents"
+    },
+    {
+      "id": "https://arxiv.org/abs/2608.02508",
+      "arxiv_id": "2608.02508",
+      "title": "RoMeRL: Balancing Feedback Coverage and the Memory-Reward Trap in Self-Evolving Agent Memory via Reduced-Order Utility States",
+      "summary": "Learning-based memory systems for self-evolving LLM agents face two tightly coupled challenges. First, trajectory-indexed utilities grow with the interaction history, thereby dispersing limited feedback over an ever-expanding state space. Second, because trajectory-level rewards are jointly assigned to co-retrieved memories, irrelevant experiences may receive misleading utility updates and consequently enter the memory-reward trap. To address these challenges, we introduce Reduced-Order Memory Reinforcement Learning (RoMeRL), which represents the growing trajectory-indexed utility space using a fixed-dimensional per-task memory state factorized by outcome polarity and memory dynamics. RoMeRL incorporates new experiences through a fixed set of semantic coordinates whose contents are updated or replaced over time, thereby concentrating feedback over a bounded utility support. Theoretically, we show that this reduced-order parameterization increases the average feedback received by each utility coordinate and characterize the steady-state occupancy of erroneous coordinates under a generic coordinate-transition model. Empirically, across ALFWorld and LifelongAgentBench, RoMeRL improves task performance, reduces the Cold-Q ratio by 80.0%, increases feedback density by approximately 6.0 times, reduces the maintained memory size by 84.4%, and cuts LLM calls by 21.1%. These results show that reduced-order utility states support efficient self-evolving agent memory while limiting persistent reward contamination. Code is available at: https://github.com/YOUNG-fnxm/RoMeRL",
+      "authors": [
+        "Yi Yang",
+        "Zhennan Chen",
+        "Yihong Zhuang",
+        "Tiehan Fan",
+        "Yinan Chen",
+        "Jian Li",
+        "Jian Yang",
+        "Ying Tai"
+      ],
+      "affiliations": [],
+      "published": "2026-08-10T00:00:00+00:00",
+      "published_date": "2026-08-10 00:00:00+00:00",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2608.02508",
+      "url": "https://arxiv.org/abs/2608.02508",
+      "source": "arxiv",
+      "scores": {
+        "relevance": 2.99,
+        "recency": 3.0,
+        "popularity": 1.0,
+        "quality": 0.7,
+        "recommendation": 8.83
+      },
+      "matched_domain": "自进化智能体",
+      "matched_keywords": [
+        "self-evolving agent",
+        "self-evolving LLM",
+        "evolving agent",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "is_hot_paper": false,
+      "note_filename": "RoMeRL_Balancing_Feedback_Coverage_and_the_Memory-Reward_Trap_in_Self-Evolving_Agent_Memory_via_Reduced-Order_Utility_States"
+    },
+    {
+      "id": "https://arxiv.org/abs/2608.09629",
+      "arxiv_id": "2608.09629",
+      "title": "Rethinking Self-Evolving Agents: Do We Still Need Prescribed Optimization Pipelines?",
+      "summary": "Self-evolving agents are usually built around prescribed optimization pipelines: the framework decides how to gather evidence, revise a persistent artifact, select candidates, and stop. We ask whether this task-specific procedure remains necessary when a frontier model acts as the optimizer. We introduce Open-Ended Optimization (OEO), which keeps the objective, permitted interactions, resource budget, data boundary, and evaluation fixed while allowing the optimizer to compose the improvement process online. We compare OEO with two complementary prescribed approaches: SkillOpt, a staged pipeline with bounded edits, and GEPA, a reflective evolutionary search. Across 14 head-to-head comparisons over 8 benchmark-target-model settings, GPT-5.5-driven OEO records 12 wins, 1 tie, and 1 narrow loss of 0.21 percentage points. It uses a median 34.3 percent of SkillOpt's configured target-interaction token budget. A one-shot, zero-interaction control shows that the gains are not explained by a single prior-driven rewrite. However, delegation has a capability boundary: SkillOpt outperforms OEO with a medium optimizer, and a weak optimizer cannot operate through the unchanged OEO interface. In the fully instrumented OEO-SkillOpt pair, trajectory analysis further shows that prescription changes how optimization proceeds more consistently than it changes final behavior. Together, these findings recast prescribed pipelines as capability-dependent scaffolding: essential constraints remain external, but a sufficiently capable optimizer can compose the route from measurable feedback to persistent improvement.",
+      "authors": [
+        "Hui Xue",
+        "Fan Yang"
+      ],
+      "affiliations": [],
+      "published": "2026-08-10T00:00:00+00:00",
+      "published_date": "2026-08-10 00:00:00+00:00",
+      "categories": [
+        "cs.AI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2608.09629",
+      "url": "https://arxiv.org/abs/2608.09629",
+      "source": "arxiv",
+      "scores": {
+        "relevance": 2.6,
+        "recency": 3.0,
+        "popularity": 1.0,
+        "quality": 2.0,
+        "recommendation": 8.63
+      },
+      "matched_domain": "自进化智能体",
+      "matched_keywords": [
+        "self-evolving agent",
+        "evolving agent",
+        "cs.AI"
+      ],
+      "is_hot_paper": false,
+      "note_filename": "Rethinking_Self-Evolving_Agents_Do_We_Still_Need_Prescribed_Optimization_Pipelines"
+    },
+    {
+      "id": "https://arxiv.org/abs/2607.26722",
+      "arxiv_id": "2607.26722",
+      "title": "DREvo: Distilling Recalibrated Historical Experience for Harness Self-Evolution",
+      "summary": "Harness plays a critical role in large language model agent performance, and building a high-performing harness requires substantial expert effort. Therefore, recent research has increasingly explored harness self-evolution, which iteratively proposes, evaluates, and improves harnesses using historical trial experience. However, accumulated historical experience does not always translate into stable search guidance, and performance often fluctuates substantially across evolution iterations, making it difficult to reliably discover high-performing harnesses under a limited evolution budget. We identify two limitations in how existing harness self-evolution methods leverage historical experience: (1) Lack of dynamic reassessment of whether historical experience remains valid for the current harness, and (2) Lack of explicit mechanisms for translating valid historical experience into actionable search directions. To address these limitations, we propose a new harness self-evolution method, named DREvo, which integrates function-level evidence anchoring, state-dependent evidence recalibration, and role-conditioned search intent distillation to determine which historical evidence remains valid and where the harness should evolve next. Under limited evolution budgets, DREvo exhibits smoother evolution trajectories, achieves the highest accuracy on all five benchmarks, and delivers average gains of 16.2% and 14.2% over the evaluated baselines on domain reasoning and agentic tasks, respectively.",
+      "authors": [
+        "Hanghui Guo",
+        "Weijie Shi",
+        "Zhangze Chen",
+        "Shengxiang Xu",
+        "Yishu Wang",
+        "Yimei Zhang",
+        "Wangze Ni",
+        "Jia Zhu",
+        "Shimin Di"
+      ],
+      "affiliations": [],
+      "published": "2026-07-29T00:00:00+00:00",
+      "published_date": "2026-07-29 00:00:00+00:00",
+      "categories": [
+        "cs.MA",
+        "cs.LG"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.26722",
+      "url": "https://arxiv.org/abs/2607.26722",
+      "source": "arxiv",
+      "scores": {
+        "relevance": 2.6,
+        "recency": 3.0,
+        "popularity": 1.0,
+        "quality": 1.6,
+        "recommendation": 8.43
+      },
+      "matched_domain": "智能体记忆",
+      "matched_keywords": [
+        "harness self-evolution",
+        "cs.LG",
+        "cs.MA"
+      ],
+      "is_hot_paper": false,
+      "note_filename": "DREvo_Distilling_Recalibrated_Historical_Experience_for_Harness_Self-Evolution"
+    },
+    {
+      "id": "https://arxiv.org/abs/2608.09044",
+      "arxiv_id": "2608.09044",
+      "title": "Tree-of-Experience: Hierarchical Experience Management for Self-Evolving Agents",
+      "summary": "Continual self-evolution requires LLM agents to transform environmental interactions into reliable and reusable experience. Existing methods typically refine individual trajectories or abstract shared knowledge from related trajectories, but their experience representations are often disconnected from the underlying reasoning process. This limits feedback attribution, cross-task transfer, and update and retrieval efficiency, particularly in complex reasoning tasks with outcome-level feedback. To overcome this limitation, we propose \\textbf{T}ree-\\textbf{o}f-\\textbf{E}xperience (ToE), a structured experience-management framework that aligns experience organization with the hierarchical reasoning process of LLM agents. Specifically, ToE organizes the experience into a shared tree of analytical perspectives and reasoning paths, whose reliability is calibrated through environmental outcomes to support systematic updating, transfer, and efficient retrieval. The experimental results on \\textsc{Game of 24} and \\textsc{FinEvolveBench} show that ToE substantially improves both problem-solving performance and efficiency. On \\textsc{Game of 24}, ToE achieves a 31.4\\% relative improvement in accuracy over the experience-free ToT baseline. On \\textsc{FinEvolveBench}, ToE improves tsIC by an average of 41.24\\% over the experience-free pipeline across 12 evaluation settings, whereas conventional experience-management methods often underperform experience-free baselines.",
+      "authors": [
+        "Zihao Deng",
+        "Yining Zhu",
+        "Leiming Wang",
+        "Jingfei Lu",
+        "Junbo Wang",
+        "Chuncheng Ran",
+        "Yu Yang",
+        "Dixuan Yang",
+        "Jikun Shen"
+      ],
+      "affiliations": [],
+      "published": "2026-08-09T00:00:00+00:00",
+      "published_date": "2026-08-09 00:00:00+00:00",
+      "categories": [
+        "cs.CL"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2608.09044",
+      "url": "https://arxiv.org/abs/2608.09044",
+      "source": "arxiv",
+      "scores": {
+        "relevance": 2.6,
+        "recency": 3.0,
+        "popularity": 1.0,
+        "quality": 1.6,
+        "recommendation": 8.43
+      },
+      "matched_domain": "自进化智能体",
+      "matched_keywords": [
+        "self-evolving agent",
+        "evolving agent",
+        "cs.CL"
+      ],
+      "is_hot_paper": false,
+      "note_filename": "Tree-of-Experience_Hierarchical_Experience_Management_for_Self-Evolving_Agents"
+    },
+    {
+      "id": "https://arxiv.org/abs/2607.20019",
+      "arxiv_id": "2607.20019",
+      "title": "EvoDRC: A Self-Evolving Agentic Framework for Automated DRC Violation Repair",
+      "summary": "Design rule check (DRC) closure remains a major bottleneck in advanced-node physical design. Although detailed routers are rule-aware, residual design rule violations (DRVs) often require manual engineering change order iterations. Automating this process is challenging because repairs must account for complex geometric interactions, preserve circuit connectivity, and avoid introducing new violations. We present EvoDRC, a skill-evolution framework for agentic block-level DRC repair. EvoDRC initializes layer-specific repair skills using knowledge distilled from an unrelated reference design and continuously evolves these skills using traceable repair experience collected from the target design. EvoDRC decomposes the layout into bounded repair regions and assigns an LLM repair agent to each region. Local DRC analysis, connectivity-checking, and impact-preview tools provide feedback on proposed modifications. Repair operations and their resulting DRV changes are stored in a knowledge database and used to evolve the repair skills. Experiments on seven block-level designs from the DAC26 DRC Benchmark show that EvoDRC achieves a 73.5\\% overall reduction compared to the reported baseline.",
+      "authors": [
+        "Bing-Yue Wu",
+        "Chia-Tung Ho",
+        "Haoyu Yang",
+        "Brucek Khailany",
+        "Vidya A. Chhabria"
+      ],
+      "affiliations": [],
+      "published": "2026-07-22T00:00:00+00:00",
+      "published_date": "2026-07-22 00:00:00+00:00",
+      "categories": [
+        "cs.AI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.20019",
+      "url": "https://arxiv.org/abs/2607.20019",
+      "source": "arxiv",
+      "scores": {
+        "relevance": 2.6,
+        "recency": 3.0,
+        "popularity": 1.0,
+        "quality": 1.6,
+        "recommendation": 8.43
+      },
+      "matched_domain": "自进化智能体",
+      "matched_keywords": [
+        "self-evolving agent",
+        "evolving agent",
+        "cs.AI"
+      ],
+      "is_hot_paper": false,
+      "note_filename": "EvoDRC_A_Self-Evolving_Agentic_Framework_for_Automated_DRC_Violation_Repair"
+    },
+    {
+      "id": "https://arxiv.org/abs/2605.22057",
+      "arxiv_id": "2605.22057",
+      "title": "FlyRoute: Self-Evolving Agent Profiling via Data Flywheel for Adaptive Task Routing",
+      "summary": "Enterprise routers assign queries to expert agents, yet deployed profiles stay static while agents evolve (prompts, tools, models), and developers rarely keep descriptions or exemplars current. We present FlyRoute, a self-evolving profiling framework that grows capability evidence from real traffic: dispatch candidates, quality-gate successful pairs into each agent's success store, periodically distill evidence into learned capability descriptions, and inject those descriptions together with BM25-retrieved successes into an LLM router. To make this flywheel data-efficient, FlyRoute introduces a targeted exploration policy that combines profile uncertainty, BM25 relevance, and lexical novelty, prioritizing under-profiled agents only for plausible queries and avoiding redundant evidence collection. In experiments on our proprietary enterprise developer-support dataset of real routed queries, FlyRoute improves a same-backbone zero-shot LLM router from 72.57% to 78.04% with only five seed queries per agent, showing that profile retrieval already strengthens cold-start routing. After streaming 7,211 labeled training queries through the flywheel, accuracy rises to 89.83% (+17.26pp over zero-shot; +11.79pp over cold start), with consistent gains across four expert domains under standard routing accuracy on single-gold test queries.",
+      "authors": [
+        "Rongjun Li",
+        "Ziyu Zhou",
+        "Yihang Wu"
+      ],
+      "affiliations": [],
+      "published": "2026-07-23T00:00:00+00:00",
+      "published_date": "2026-07-23 00:00:00+00:00",
+      "categories": [
+        "cs.CL"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2605.22057",
+      "url": "https://arxiv.org/abs/2605.22057",
+      "source": "arxiv",
+      "scores": {
+        "relevance": 2.6,
+        "recency": 3.0,
+        "popularity": 1.0,
+        "quality": 1.6,
+        "recommendation": 8.43
+      },
+      "matched_domain": "自进化智能体",
+      "matched_keywords": [
+        "self-evolving agent",
+        "evolving agent",
+        "cs.CL"
+      ],
+      "is_hot_paper": false,
+      "note_filename": "FlyRoute_Self-Evolving_Agent_Profiling_via_Data_Flywheel_for_Adaptive_Task_Routing"
+    },
+    {
+      "id": "https://arxiv.org/abs/2607.26784",
+      "arxiv_id": "2607.26784",
+      "title": "SkillRise: Agentic Reinforcement Learning for Cross-Task Skill Evolution",
+      "summary": "Large language model agents often encounter related yet distinct tasks that share reusable solution patterns. Yet standard agentic reinforcement learning treats tasks as independent episodes, while existing approaches to skill learning either focus on repeated attempts of one task or use pipelines with multiple stages that entangle extraction, retrieval, and execution. We introduce SkillRise, a unified reinforcement learning framework for learning skills across tasks. SkillRise organizes related instances into progressively challenging sequences and uses a single policy to alternate between task solving and curating an evolving skill document passed directly to the next task. Decoupled credit assignment across tasks supervises solving with the current task outcome and curation with discounted downstream outcomes. Experiments on ALFWorld, WebShop, and ScienceWorld show that SkillRise achieves the strongest Pass@1 performance among the compared methods, with gains over the strongest baseline ranging from 2.3 to 8.5 percentage points. Although trained across distinct tasks, its learned curation policy remains effective for repeated attempts on the same task. Further analysis reveals scaling at test time across tasks: performance improves with longer sequences of related tasks even when each task is attempted only once. This trend suggests that SkillRise reuses transferable skills across tasks rather than benefiting from repeated sampling of the same task. SkillRise further retains strong performance while substantially reducing the runtime overhead of skill learning pipelines with multiple stages. Together, these results provide a simple and efficient training paradigm for LLM agents to extract, refine, and reuse transferable skills across tasks.",
+      "authors": [
+        "Zhiyuan Yao",
+        "Yuxin Chen",
+        "Zhengxi Lu",
+        "Zishan Xu",
+        "Yueqing Sun",
+        "Yifu Guo",
+        "Yuquan Lu",
+        "Zhengzhou Cai",
+        "Kangning Zhang",
+        "Zhuowen Han",
+        "Zi-Han Wang",
+        "Ziang Ye",
+        "Qi Gu",
+        "Xunliang Cai",
+        "Weiwen Liu",
+        "Yongliang Shen"
+      ],
+      "affiliations": [],
+      "published": "2026-07-29T00:00:00+00:00",
+      "published_date": "2026-07-29 00:00:00+00:00",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.26784",
+      "url": "https://arxiv.org/abs/2607.26784",
+      "source": "arxiv",
+      "scores": {
+        "relevance": 2.6,
+        "recency": 3.0,
+        "popularity": 1.0,
+        "quality": 1.6,
+        "recommendation": 8.43
+      },
+      "matched_domain": "智能体记忆",
+      "matched_keywords": [
+        "skill evolution",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "is_hot_paper": false,
+      "note_filename": "SkillRise_Agentic_Reinforcement_Learning_for_Cross-Task_Skill_Evolution"
+    },
+    {
+      "id": "https://arxiv.org/abs/2607.13940",
+      "arxiv_id": "2607.13940",
+      "title": "A Self-Evolving Agent for Longitudinal Personal Health Management",
+      "summary": "Personal health management unfolds over repeated encounters, yet most health AI systems treat each request in isolation. We developed HealthClaw, an open-source agent architecture that updates support as a person's routines, preferences, measurements and risks change. It separates shared safety rules and medical knowledge from private longitudinal memory containing profile facts, reusable procedures and episodic traces. After each episode, induction determines what should update the profile, revise a procedure, remain episodic or be excluded. We evaluated HealthClaw with a synthetic year-long benchmark and nine 200-case biomedical tasks. Across 900 longitudinal support probes, answer accuracy increased from 0.2% with current-query prompting to 45.7% with HealthClaw, while prompt-side context exposure was 71.7% lower than with full-history prompting. In 100 privacy probes, HealthClaw produced higher privacy-aware answer quality and fewer unsafe disclosures than both baselines. Across the biomedical tasks, the mean absolute gain in the task-specific primary metric was 27.0 percentage points, and seven gains remained significant after false-discovery-rate correction. These offline benchmarks support governed, self-evolving memory for longitudinal personal health agents, although clinical effectiveness requires prospective evaluation. HealthClaw is publicly available at https://github.com/HC-Guo/HealthClaw.",
+      "authors": [
+        "Haoran Li",
+        "Jiebi Deng",
+        "Tong Jin",
+        "Jinghong Han",
+        "Yuxin Wang",
+        "Zexin Wang",
+        "Qingyi Si",
+        "Weikang Gong",
+        "Xiahai Zhuang",
+        "Jia You",
+        "Wei Cheng",
+        "Jianfeng Feng",
+        "Hongcheng Guo"
+      ],
+      "affiliations": [],
+      "published": "2026-07-15T00:00:00+00:00",
+      "published_date": "2026-07-15 00:00:00+00:00",
+      "categories": [
+        "cs.AI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.13940",
+      "url": "https://arxiv.org/abs/2607.13940",
+      "source": "arxiv",
+      "scores": {
+        "relevance": 2.6,
+        "recency": 3.0,
+        "popularity": 1.0,
+        "quality": 1.3,
+        "recommendation": 8.28
+      },
+      "matched_domain": "自进化智能体",
+      "matched_keywords": [
+        "self-evolving agent",
+        "evolving agent",
+        "cs.AI"
+      ],
+      "is_hot_paper": false,
+      "note_filename": "A_Self-Evolving_Agent_for_Longitudinal_Personal_Health_Management"
+    },
+    {
+      "id": "https://arxiv.org/abs/2608.05563",
+      "arxiv_id": "2608.05563",
+      "title": "When Experience Becomes Instruction: Trajectory Poisoning in Self-Evolving Agent Skill Systems",
+      "summary": "Self-evolving skill (SES) systems distill agent trajectories into persistent skills, allowing untrusted experience to become trusted instruction. We introduce PoisonedEvolution, a trajectory-poisoning attack on this promotion process. Our skill-visible black-box attacker can inspect a target skill and contribute bounded evidence, but cannot observe private pools or evolution logic or edit the skill bank. Artifact poisoning requires Inclusion, Evolution Attribution, and Realization. Attribution is the distinctive bottleneck: the target behavior must appear causally useful, recurrent, and generalizable before promotion. We evaluate four representative security-effect families using inert canary specifications. At 10% attacker support, across six mainstream LLM evolvers in SkillClaw, PoisonedEvolution embeds target behaviors in 546/600 trials (91.0% SER). On the structurally different Trace2Skill pipeline at the same ratio, it embeds target behaviors in 369/600 trials (61.5% SER), demonstrating transfer across evolution architectures. In a representative controlled study, three consistent attacker records suffice in a 30-record batch, whereas a single record is much weaker. Ablations identify recurring support, causal framing, and domain-aligned encoding as the main determinants of success. These findings expose evidence promotion as a security boundary for self-evolving agents.",
+      "authors": [
+        "Jialuo Chen",
+        "Lingqi Jiang",
+        "Xinhao Deng",
+        "Xiaohu Du",
+        "Jianan Ma",
+        "Yunhao Feng",
+        "Yuqi Qing",
+        "Zhihao Yuan",
+        "Linkang Du",
+        "Jingyi Wang"
+      ],
+      "affiliations": [],
+      "published": "2026-08-07T00:00:00+00:00",
+      "published_date": "2026-08-07 00:00:00+00:00",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2608.05563",
+      "url": "https://arxiv.org/abs/2608.05563",
+      "source": "arxiv",
+      "scores": {
+        "relevance": 2.6,
+        "recency": 3.0,
+        "popularity": 1.0,
+        "quality": 1.2,
+        "recommendation": 8.23
+      },
+      "matched_domain": "自进化智能体",
+      "matched_keywords": [
+        "self-evolving agent",
+        "evolving agent",
+        "cs.AI"
+      ],
+      "is_hot_paper": false,
+      "note_filename": "When_Experience_Becomes_Instruction_Trajectory_Poisoning_in_Self-Evolving_Agent_Skill_Systems"
+    }
+  ]
+}

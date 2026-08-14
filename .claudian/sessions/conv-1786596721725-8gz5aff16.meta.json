@@ -1,0 +1,23 @@
+{
+  "id": "conv-1786596721725-8gz5aff16",
+  "providerId": "claude",
+  "title": "SkillClaw",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1786596721731,
+  "lastActivityAt": 1786597246394,
+  "sessionId": "30a7d158-397b-4522-bddc-9351dc4679e7",
+  "selectedModel": "haiku",
+  "providerState": {
+    "providerSessionId": "30a7d158-397b-4522-bddc-9351dc4679e7"
+  },
+  "currentNote": "Trace2Skill--产品侧.md",
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 125328,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 4096,
+    "contextWindow": 200000,
+    "contextTokens": 129424,
+    "percentage": 65
+  }
+}

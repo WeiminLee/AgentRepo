@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "conversationId": "conv-1786538977739-hxpxniti9",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "id": "msg-1786538977757-bahpex5",
+      "userTurnOrdinal": 1,
+      "state": "accepted",
+      "localMessageId": "msg-1786538977735-mpwgatq",
+      "timestamp": 1786538977735,
+      "rawDisplayText": "/paper-analyze  深度阅读这个paper",
+      "canonicalText": "/paper-analyze  深度阅读这个paper",
+      "context": {
+        "currentNote": {
+          "path": "Trace-to-Skill_Learning_Generalizable_Skills_from_Agent_Traces.md"
+        }
+      },
+      "images": [],
+      "contentDigest": "b49dc70d258a88f29afeb5a9b77a3804f1f4bd0e955fbae32ef80e2bbc987409",
+      "providerUserMessageId": "dd656198-32ef-49da-9b43-37e2561b1ab8",
+      "providerAssistantMessageId": "ef3bf8ea-af35-42a3-b6d2-11031b4fb441"
+    }
+  ]
+}

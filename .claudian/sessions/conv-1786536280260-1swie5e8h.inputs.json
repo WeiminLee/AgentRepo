@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "conversationId": "conv-1786536280260-1swie5e8h",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "id": "msg-1786536280338-kjedlvj",
+      "userTurnOrdinal": 1,
+      "state": "accepted",
+      "localMessageId": "msg-1786536280255-i35coa8",
+      "timestamp": 1786536280255,
+      "rawDisplayText": "重新输出这个paper的 详细阅读 paper-analysis",
+      "canonicalText": "重新输出这个paper的 详细阅读 paper-analysis",
+      "context": {
+        "currentNote": {
+          "path": "20_Research/Papers/自进化智能体/EvoAgentBench_Benchmarking_Agent_Self-Evolution_via_Ability_Transfer.md"
+        }
+      },
+      "images": [],
+      "contentDigest": "9c3dc1521ff0640be52a498df945b06258ad44affc6365f79e3b6de792a8de3b",
+      "providerUserMessageId": "0343e57f-781b-4e9b-a9ef-500aec6486c8",
+      "providerAssistantMessageId": "8cacffd8-4ae7-4a36-a122-a0bd1aa21fa4"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1786536824800-qttmogh",
+      "userTurnOrdinal": 2,
+      "state": "accepted",
+      "localMessageId": "msg-1786536824788-lvck541",
+      "timestamp": 1786536824788,
+      "rawDisplayText": "（1）trace是如何蒸馏到ability的呢",
+      "canonicalText": "（1）trace是如何蒸馏到ability的呢",
+      "images": [],
+      "contentDigest": "685629f50eccf59f8a546571583b3b13bc7956159b6bba71ca3d139c16798c29",
+      "providerUserMessageId": "b077b829-aca2-47fb-9ccb-17da241e293f",
+      "providerAssistantMessageId": "adadfbe3-fc87-41eb-928f-98725849fc12"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1786537303662-xk36ajd",
+      "userTurnOrdinal": 3,
+      "state": "accepted",
+      "localMessageId": "msg-1786537303652-vdgr258",
+      "timestamp": 1786537303652,
+      "rawDisplayText": "ability graph 如何 构成graph呢？",
+      "canonicalText": "ability graph 如何 构成graph呢？",
+      "images": [],
+      "contentDigest": "862edbdecc1bc213ab788827e2987f290fd076b2626da948b62a368edb2ce7b5",
+      "providerUserMessageId": "850a4977-40e2-41e8-a9fd-863eea7a13e2",
+      "providerAssistantMessageId": "6cb8665a-9ae8-4b21-83b5-30026239d1df"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1786537515416-oiryxgn",
+      "userTurnOrdinal": 4,
+      "state": "accepted",
+      "localMessageId": "msg-1786537515410-85grit6",
+      "timestamp": 1786537515410,
+      "rawDisplayText": "节点是任务，边是 ability 对么？",
+      "canonicalText": "节点是任务，边是 ability 对么？",
+      "images": [],
+      "contentDigest": "b793496a3093d56e13737674bcc44ffbdacf3ce8b0e708bc391c56b5f55fd25b",
+      "providerUserMessageId": "64487282-2777-4114-a261-d30769d15697",
+      "providerAssistantMessageId": "68fd9bc1-f5af-4c8c-808a-51659504c3c1"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1786537557890-z4k7z8n",
+      "userTurnOrdinal": 5,
+      "state": "accepted",
+      "localMessageId": "msg-1786537557884-sgl4ont",
+      "timestamp": 1786537557884,
+      "rawDisplayText": "那么拿到了社区后 用来干什么呢",
+      "canonicalText": "那么拿到了社区后 用来干什么呢",
+      "images": [],
+      "contentDigest": "7f4255fc8020024ccf63e917bf2aefe075402468ecbfa1a6d2cf1590b73409a7",
+      "providerUserMessageId": "192bca93-3ba1-4461-9586-dc426ca6cabb",
+      "providerAssistantMessageId": "17a7ea54-1ad5-4853-b22b-a443ef934cd1"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1786537641931-rke1lrq",
+      "userTurnOrdinal": 6,
+      "state": "accepted",
+      "localMessageId": "msg-1786537641928-jas426y",
+      "timestamp": 1786537641928,
+      "rawDisplayText": "我没看懂， 难道这个社区 会在 test的时候被检索 注入到agent还是怎么样？",
+      "canonicalText": "我没看懂， 难道这个社区 会在 test的时候被检索 注入到agent还是怎么样？",
+      "images": [],
+      "contentDigest": "3a551c5c3ef77dfd0f4606b0030e90535b4737c02799f8bce850717b90a9ae57",
+      "providerUserMessageId": "32653122-c268-4f71-b93a-acd0ac0cca7a",
+      "providerAssistantMessageId": "12766c94-89ae-4721-b3fb-6554211da62a"
+    }
+  ]
+}

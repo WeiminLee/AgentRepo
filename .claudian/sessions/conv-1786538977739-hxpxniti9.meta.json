@@ -1,0 +1,23 @@
+{
+  "id": "conv-1786538977739-hxpxniti9",
+  "providerId": "claude",
+  "title": "/paper-analyze  深度阅读这个paper",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1786538977748,
+  "lastActivityAt": 1786539590249,
+  "sessionId": "79bf9273-8e03-461b-bde1-5d6a267bb3a0",
+  "selectedModel": "haiku",
+  "providerState": {
+    "providerSessionId": "79bf9273-8e03-461b-bde1-5d6a267bb3a0"
+  },
+  "currentNote": "Trace-to-Skill_Learning_Generalizable_Skills_from_Agent_Traces.md",
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 79322,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 116736,
+    "contextWindow": 200000,
+    "contextTokens": 196058,
+    "percentage": 98
+  }
+}

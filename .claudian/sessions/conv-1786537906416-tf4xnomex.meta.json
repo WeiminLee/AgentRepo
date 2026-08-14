@@ -1,0 +1,23 @@
+{
+  "id": "conv-1786537906416-tf4xnomex",
+  "providerId": "claude",
+  "title": "阅读，然后回答。trace 是如何蒸馏到skill的",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1786537906423,
+  "lastActivityAt": 1786538245144,
+  "sessionId": "faf05503-509f-4392-bbda-e64e501e5080",
+  "selectedModel": "haiku",
+  "providerState": {
+    "providerSessionId": "faf05503-509f-4392-bbda-e64e501e5080"
+  },
+  "currentNote": "20_Research/Papers/智能体记忆/AutoSkill_Experience-Driven_Lifelong_Learning_via_Skill_Self-Evolution.md",
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 72881,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 55296,
+    "contextWindow": 200000,
+    "contextTokens": 128177,
+    "percentage": 64
+  }
+}

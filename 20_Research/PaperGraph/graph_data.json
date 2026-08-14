@@ -1,0 +1,403 @@
+{
+  "nodes": [
+    {
+      "id": "arXiv:2608.05810",
+      "title": "When Self-Evolution Backfires: Pre-Commit Gating against Skill Contamination in LLM Agents",
+      "year": 2026,
+      "domain": "自进化智能体",
+      "quality_score": 8.6,
+      "tags": [
+        "论文笔记",
+        "自进化智能体"
+      ],
+      "analyzed": true
+    },
+    {
+      "id": "2608.02636",
+      "title": "Rethinking Self-Evolving Agent Skills: Feedback Dynamics over Multiple Rounds",
+      "year": 2026,
+      "domain": "自进化智能体",
+      "quality_score": 8.2,
+      "tags": [
+        "论文笔记",
+        "自进化智能体"
+      ],
+      "analyzed": true
+    },
+    {
+      "id": "2607.28048",
+      "title": "SKILL-KD: Contrastive Skill Distillation for LLM Agents",
+      "year": 2026,
+      "domain": "自进化智能体",
+      "quality_score": 8.0,
+      "tags": [
+        "论文笔记",
+        "自进化智能体"
+      ],
+      "analyzed": true
+    },
+    {
+      "id": "2607.28777",
+      "title": "Self-Supervised Skill Optimization",
+      "year": 2026,
+      "domain": "智能体记忆",
+      "quality_score": 7.9,
+      "tags": [
+        "论文笔记",
+        "智能体记忆"
+      ],
+      "analyzed": true
+    },
+    {
+      "id": "2607.29468",
+      "title": "Self-Play Meets Skill Evolution: Self-Evolving Search Agents that Pose, Solve, and Remember",
+      "year": 2026,
+      "domain": "智能体记忆",
+      "quality_score": 7.8,
+      "tags": [
+        "论文笔记",
+        "智能体记忆"
+      ],
+      "analyzed": true
+    },
+    {
+      "id": "2608.05204",
+      "title": "SkillTrace: Multi-Trace Provenance Auditing for LLM-Agent Skill Reuse",
+      "year": 2026,
+      "domain": "智能体记忆",
+      "quality_score": 8.4,
+      "tags": [
+        "论文笔记",
+        "智能体记忆"
+      ],
+      "analyzed": true
+    },
+    {
+      "id": "2608.05563",
+      "title": "When Experience Becomes Instruction: Trajectory Poisoning in Self-Evolving Agent Skill Systems",
+      "year": 2026,
+      "domain": "自进化智能体",
+      "quality_score": 8.3,
+      "tags": [
+        "论文笔记",
+        "自进化智能体"
+      ],
+      "analyzed": true
+    },
+    {
+      "id": "2607.26643",
+      "title": "Rethinking Self-Evolution: A Constrained Exploration-Exploitation Process for Mitigating Skill Overfitting",
+      "year": 2026,
+      "domain": "智能体记忆",
+      "quality_score": 8.2,
+      "tags": [
+        "论文笔记",
+        "智能体记忆"
+      ],
+      "analyzed": true
+    },
+    {
+      "id": "2608.03468",
+      "title": "ToolLIFT: Lifting Tool-Specific Trajectories into Function-Level Graphs for Generalizable Tool Planning",
+      "year": 2026,
+      "domain": "智能体记忆",
+      "quality_score": 8.1,
+      "tags": [
+        "论文笔记",
+        "智能体记忆"
+      ],
+      "analyzed": true
+    },
+    {
+      "id": "2607.25853",
+      "title": "HiSkill: Empowering LLM Agents with Hierarchical Skill Graphs",
+      "year": 2026,
+      "domain": "智能体记忆",
+      "quality_score": 8.1,
+      "tags": [
+        "论文笔记",
+        "智能体记忆"
+      ],
+      "analyzed": true
+    },
+    {
+      "id": "2608.03509",
+      "title": "SkillJack: Persistent Skill Backdoors in Self-Evolving Agents",
+      "year": 2026,
+      "domain": "自进化智能体",
+      "quality_score": 9.0,
+      "tags": [
+        "论文笔记",
+        "自进化智能体"
+      ],
+      "analyzed": true
+    },
+    {
+      "id": "2607.27733",
+      "title": "VeriSkill: A Self-Evolution Framework for Program Verification Skills",
+      "year": 2026,
+      "domain": "自进化智能体",
+      "quality_score": 8.5,
+      "tags": [
+        "论文笔记",
+        "自进化智能体"
+      ],
+      "analyzed": true
+    },
+    {
+      "id": "2605.22148",
+      "title": "Ratchet: How Reliable Must an LLM Judge Be to Retire a Skill?",
+      "year": 2026,
+      "domain": "自进化智能体",
+      "quality_score": 9.0,
+      "tags": [
+        "论文笔记",
+        "自进化智能体"
+      ],
+      "analyzed": true
+    },
+    {
+      "id": "2605.10990",
+      "title": "Skill Drift Is Contract Violation",
+      "year": 2026,
+      "domain": "自进化智能体",
+      "quality_score": 8.8,
+      "tags": [
+        "论文笔记",
+        "自进化智能体"
+      ],
+      "analyzed": true
+    },
+    {
+      "id": "2605.16508",
+      "title": "The Scaling Laws of Skills",
+      "year": 2026,
+      "domain": "自进化智能体",
+      "quality_score": 9.2,
+      "tags": [
+        "论文笔记",
+        "自进化智能体"
+      ],
+      "analyzed": true
+    },
+    {
+      "id": "2608.04761",
+      "title": "InsightEmb",
+      "year": 2026,
+      "domain": "智能体记忆",
+      "quality_score": 8.5,
+      "tags": [
+        "论文笔记",
+        "智能体记忆"
+      ],
+      "analyzed": true
+    },
+    {
+      "id": "2607.18970",
+      "title": "Skillware",
+      "year": 2026,
+      "domain": "自进化智能体",
+      "quality_score": 8.5,
+      "tags": [
+        "论文笔记",
+        "自进化智能体"
+      ],
+      "analyzed": true
+    },
+    {
+      "id": "2605.09315",
+      "title": "Do Self-Evolving Agents Forget",
+      "year": 2026,
+      "domain": "自进化智能体",
+      "quality_score": 8.5,
+      "tags": [
+        "论文笔记",
+        "自进化智能体"
+      ],
+      "analyzed": true
+    },
+    {
+      "id": "2605.07358",
+      "title": "A Comprehensive Survey on Agent Skills: Taxonomy, Techniques, and Applications",
+      "year": 2026,
+      "domain": "智能体记忆",
+      "quality_score": 8.8,
+      "tags": [
+        "论文笔记",
+        "智能体记忆"
+      ],
+      "analyzed": true
+    },
+    {
+      "id": "2604.20087",
+      "title": "SkillLearnBench: Benchmarking Continual Learning Methods for Agent Skill Generation",
+      "year": 2026,
+      "domain": "智能体记忆",
+      "quality_score": 8.6,
+      "tags": [
+        "论文笔记",
+        "智能体记忆"
+      ],
+      "analyzed": true
+    },
+    {
+      "id": "2608.03874",
+      "title": "ContinualSkillBench: Can LLM Agents Truly Evolve Their Capabilities?",
+      "year": 2026,
+      "domain": "智能体记忆",
+      "quality_score": 8.4,
+      "tags": [
+        "论文笔记",
+        "智能体记忆"
+      ],
+      "analyzed": true
+    },
+    {
+      "id": "2606.03841",
+      "title": "EvoDS: Self-Evolving Autonomous Data Science Agent with Skill Learning and Context Management",
+      "year": 2026,
+      "domain": "智能体记忆",
+      "quality_score": 8.7,
+      "tags": [
+        "论文笔记",
+        "智能体记忆"
+      ],
+      "analyzed": true
+    }
+  ],
+  "edges": [
+    {
+      "source": "2608.02636",
+      "target": "2605.24117",
+      "type": "related",
+      "weight": 0.7
+    },
+    {
+      "source": "2608.02636",
+      "target": "2606.01139",
+      "type": "related",
+      "weight": 0.7
+    },
+    {
+      "source": "2608.02636",
+      "target": "2608.05810",
+      "type": "related",
+      "weight": 0.7
+    },
+    {
+      "source": "2608.02636",
+      "target": "2602.02474",
+      "type": "related",
+      "weight": 0.7
+    },
+    {
+      "source": "2607.28048",
+      "target": "2608.05810",
+      "type": "related",
+      "weight": 0.7
+    },
+    {
+      "source": "2607.28048",
+      "target": "2606.01139",
+      "type": "related",
+      "weight": 0.7
+    },
+    {
+      "source": "2607.28048",
+      "target": "2603.25158",
+      "type": "related",
+      "weight": 0.7
+    },
+    {
+      "source": "2607.28777",
+      "target": "2606.01139",
+      "type": "related",
+      "weight": 0.7
+    },
+    {
+      "source": "2607.28777",
+      "target": "2607.28048",
+      "type": "related",
+      "weight": 0.7
+    },
+    {
+      "source": "2607.28777",
+      "target": "2608.05810",
+      "type": "related",
+      "weight": 0.7
+    },
+    {
+      "source": "2607.29468",
+      "target": "2602.02474",
+      "type": "related",
+      "weight": 0.7
+    },
+    {
+      "source": "2607.29468",
+      "target": "2608.05810",
+      "type": "related",
+      "weight": 0.7
+    },
+    {
+      "source": "2607.29468",
+      "target": "2607.28777",
+      "type": "related",
+      "weight": 0.7
+    },
+    {
+      "source": "2607.29468",
+      "target": "2605.24117",
+      "type": "related",
+      "weight": 0.7
+    },
+    {
+      "source": "2608.05204",
+      "target": "arXiv:2608.05810",
+      "type": "related",
+      "weight": 0.7
+    },
+    {
+      "source": "2608.05563",
+      "target": "arXiv:2608.05810",
+      "type": "related",
+      "weight": 0.7
+    },
+    {
+      "source": "2608.05204",
+      "target": "2608.05563",
+      "type": "related",
+      "weight": 0.7
+    },
+    {
+      "source": "2607.26643",
+      "target": "2607.28777",
+      "type": "related",
+      "weight": 0.7
+    },
+    {
+      "source": "2608.05204",
+      "target": "2607.26643",
+      "type": "related",
+      "weight": 0.7
+    },
+    {
+      "source": "2608.03468",
+      "target": "2607.25853",
+      "type": "related",
+      "weight": 0.7
+    },
+    {
+      "source": "2608.05204",
+      "target": "2607.25853",
+      "type": "related",
+      "weight": 0.7
+    },
+    {
+      "source": "2608.03468",
+      "target": "2607.28777",
+      "type": "related",
+      "weight": 0.7
+    }
+  ],
+  "last_updated": "2026-08-12"
+}

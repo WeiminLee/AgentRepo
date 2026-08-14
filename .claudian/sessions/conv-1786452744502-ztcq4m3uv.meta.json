@@ -1,0 +1,23 @@
+{
+  "id": "conv-1786452744502-ztcq4m3uv",
+  "providerId": "claude",
+  "title": "你能看到这个文件内容么？",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1786452744508,
+  "lastActivityAt": 1786453179083,
+  "sessionId": "3553f5ba-dc93-4d5f-9133-75c1231db7e1",
+  "selectedModel": "haiku",
+  "providerState": {
+    "providerSessionId": "3553f5ba-dc93-4d5f-9133-75c1231db7e1"
+  },
+  "currentNote": "全局概览.canvas",
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 124537,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 4096,
+    "contextWindow": 200000,
+    "contextTokens": 128633,
+    "percentage": 64
+  }
+}

@@ -1,0 +1,5088 @@
+{
+  "notes": [
+    {
+      "path": "20_Research/Papers/LLM/Sample More Reflect Less.md",
+      "filename": "Sample More Reflect Less.md",
+      "short_name": "Sample More Reflect Less",
+      "path_str": "20_Research/Papers/LLM/Sample More Reflect Less.md",
+      "title": "Sample More, Reflect Less: Self-Refine and Reflexion Lose to Repeated Sampling at Equal Token Cost, from 1.5B to 7B",
+      "tags": [
+        "论文笔记",
+        "LLM",
+        "test-time-scaling",
+        "self-correction",
+        "self-consistency",
+        "budget-matched-evaluation"
+      ],
+      "arxiv_id": "2607.28576",
+      "title_keywords": [
+        "Self-Refine"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "LLM",
+        "test-time-scaling",
+        "self-correction",
+        "self-consistency"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/MMSkills_Towards_Multimodal_Skills_for_General_Visual_Agents.md",
+      "filename": "MMSkills_Towards_Multimodal_Skills_for_General_Visual_Agents.md",
+      "short_name": "MMSkills_Towards_Multimodal_Skills_for_General_Visual_Agents",
+      "path_str": "20_Research/Papers/智能体记忆/MMSkills_Towards_Multimodal_Skills_for_General_Visual_Agents.md",
+      "title": "MMSkills: Towards Multimodal Skills for General Visual Agents",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-library",
+        "multimodal-skill",
+        "skill-representation",
+        "visual-agent",
+        "branch-loading",
+        "多模态技能",
+        "技能表示"
+      ],
+      "arxiv_id": "2605.13527",
+      "title_keywords": [
+        "MMSkills"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-library",
+        "multimodal-skill",
+        "skill-representation",
+        "visual-agent",
+        "branch-loading",
+        "多模态技能",
+        "技能表示"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Memory_as_a_Controlled_Process_Learned_Adaptive_Memory_Management_for_LLM_Agents.md",
+      "filename": "Memory_as_a_Controlled_Process_Learned_Adaptive_Memory_Management_for_LLM_Agents.md",
+      "short_name": "Memory_as_a_Controlled_Process_Learned_Adaptive_Memory_Management_for_LLM_Agents",
+      "path_str": "20_Research/Papers/智能体记忆/Memory_as_a_Controlled_Process_Learned_Adaptive_Memory_Management_for_LLM_Agents.md",
+      "title": "Memory as a Controlled Process: Learned Adaptive Memory Management for LLM Agents",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "Adaptive-Memory",
+        "MDP",
+        "Contextual-Bandit",
+        "Memory-Management",
+        "Online-Learning"
+      ],
+      "arxiv_id": "2607.13591",
+      "title_keywords": [],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "Adaptive-Memory",
+        "MDP",
+        "Contextual-Bandit",
+        "Memory-Management",
+        "Online-Learning"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/EvoClawBench_Can_Agents_Learn_Reusable_Skills_from_Their_Own_Runs.md",
+      "filename": "EvoClawBench_Can_Agents_Learn_Reusable_Skills_from_Their_Own_Runs.md",
+      "short_name": "EvoClawBench_Can_Agents_Learn_Reusable_Skills_from_Their_Own_Runs",
+      "path_str": "20_Research/Papers/智能体记忆/EvoClawBench_Can_Agents_Learn_Reusable_Skills_from_Their_Own_Runs.md",
+      "title": "EvoClawBench: Can Agents Learn Reusable Skills from Their Own Runs?",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "memory-to-skill",
+        "skill-evolution",
+        "benchmark",
+        "自进化反证"
+      ],
+      "arxiv_id": "2607.09711",
+      "title_keywords": [
+        "EvoClawBench"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "memory-to-skill",
+        "skill-evolution",
+        "benchmark",
+        "自进化反证"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Stop_When_Memory_Suffices_Evidence-Conditioned_Progressive_Execution_for_LLM_Agents.md",
+      "filename": "Stop_When_Memory_Suffices_Evidence-Conditioned_Progressive_Execution_for_LLM_Agents.md",
+      "short_name": "Stop_When_Memory_Suffices_Evidence-Conditioned_Progressive_Execution_for_LLM_Agents",
+      "path_str": "20_Research/Papers/智能体记忆/Stop_When_Memory_Suffices_Evidence-Conditioned_Progressive_Execution_for_LLM_Agents.md",
+      "title": "Stop When Memory Suffices: Evidence-Conditioned Progressive Execution for LLM Agents",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "记忆检索",
+        "早停决策",
+        "Router-Mem"
+      ],
+      "arxiv_id": "2608.01285",
+      "title_keywords": [
+        "Evidence-Conditioned"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "记忆检索",
+        "早停决策",
+        "Router-Mem"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Memory_in_the_Loop_In-Process_Retrieval_as_ExtendedWorking_Memory_for_Language_Agents.md",
+      "filename": "Memory_in_the_Loop_In-Process_Retrieval_as_ExtendedWorking_Memory_for_Language_Agents.md",
+      "short_name": "Memory_in_the_Loop_In-Process_Retrieval_as_ExtendedWorking_Memory_for_Language_Agents",
+      "path_str": "20_Research/Papers/智能体记忆/Memory_in_the_Loop_In-Process_Retrieval_as_ExtendedWorking_Memory_for_Language_Agents.md",
+      "title": "Memory in the Loop: In-Process Retrieval as Extended Working Memory for Language Agents",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "Working-Memory",
+        "In-Process-Retrieval",
+        "Extended-Mind",
+        "Agent-Latency"
+      ],
+      "arxiv_id": "2607.05690",
+      "title_keywords": [
+        "Memory in the Loop",
+        "In-Process"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "Working-Memory",
+        "In-Process-Retrieval",
+        "Extended-Mind",
+        "Agent-Latency"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/StateFuse_Deterministic_Conflict-Preserving_Memory_for_Multi-Agent_Systems.md",
+      "filename": "StateFuse_Deterministic_Conflict-Preserving_Memory_for_Multi-Agent_Systems.md",
+      "short_name": "StateFuse_Deterministic_Conflict-Preserving_Memory_for_Multi-Agent_Systems",
+      "path_str": "20_Research/Papers/智能体记忆/StateFuse_Deterministic_Conflict-Preserving_Memory_for_Multi-Agent_Systems.md",
+      "title": "StateFuse: Deterministic Conflict-Preserving Memory for Multi-Agent Systems",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "Conflict-Preserving-Memory",
+        "Multi-Agent-Systems",
+        "CRDT",
+        "Auditable-Memory"
+      ],
+      "arxiv_id": "2607.05844",
+      "title_keywords": [
+        "StateFuse",
+        "Conflict-Preserving",
+        "Multi-Agent"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "Multi-Agent-Systems",
+        "CRDT",
+        "Auditable-Memory"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/MemTxn_A_Transaction_Boundary_for_Source-Supported_Updates_and_Complete-State_Recovery_in_Agent_Memory.md",
+      "filename": "MemTxn_A_Transaction_Boundary_for_Source-Supported_Updates_and_Complete-State_Recovery_in_Agent_Memory.md",
+      "short_name": "MemTxn_A_Transaction_Boundary_for_Source-Supported_Updates_and_Complete-State_Recovery_in_Agent_Memory",
+      "path_str": "20_Research/Papers/智能体记忆/MemTxn_A_Transaction_Boundary_for_Source-Supported_Updates_and_Complete-State_Recovery_in_Agent_Memory.md",
+      "title": "MemTxn: A Transaction Boundary for Source-Supported Updates and Complete-State Recovery in Agent Memory",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "Persistent-Memory",
+        "Transaction",
+        "Memory-Governance",
+        "Write-Verification",
+        "State-Recovery"
+      ],
+      "arxiv_id": "2607.27834",
+      "title_keywords": [
+        "MemTxn",
+        "Source-Supported",
+        "Complete-State"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "Persistent-Memory",
+        "Transaction",
+        "Memory-Governance",
+        "Write-Verification",
+        "State-Recovery"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Selective_Memory_Retention_TraceRetain.md",
+      "filename": "Selective_Memory_Retention_TraceRetain.md",
+      "short_name": "Selective_Memory_Retention_TraceRetain",
+      "path_str": "20_Research/Papers/智能体记忆/Selective_Memory_Retention_TraceRetain.md",
+      "title": "Selective Memory Retention for Long-Horizon LLM Agents",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "记忆保留",
+        "遗忘机制",
+        "TraceRetain",
+        "有界记忆",
+        "驱逐策略",
+        "ALFWorld",
+        "记忆污染"
+      ],
+      "arxiv_id": "2606.29178",
+      "title_keywords": [
+        "Long-Horizon"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "记忆保留",
+        "遗忘机制",
+        "TraceRetain",
+        "有界记忆",
+        "驱逐策略",
+        "ALFWorld",
+        "记忆污染"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/EvoArena_动态环境中追踪记忆进化的鲁棒智能体基准.md",
+      "filename": "EvoArena_动态环境中追踪记忆进化的鲁棒智能体基准.md",
+      "short_name": "EvoArena_动态环境中追踪记忆进化的鲁棒智能体基准",
+      "path_str": "20_Research/Papers/智能体记忆/EvoArena_动态环境中追踪记忆进化的鲁棒智能体基准.md",
+      "title": "EvoArena: Tracking Memory Evolution for Robust LLM Agents in Dynamic Environments",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "Environment-Evolution",
+        "Patch-Based-Memory",
+        "Version-Aware-Memory",
+        "Dynamic-Environment",
+        "Benchmark",
+        "LLM-Agent"
+      ],
+      "arxiv_id": "2606.13681",
+      "title_keywords": [
+        "EvoArena"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "Patch-Based-Memory",
+        "Version-Aware-Memory",
+        "Dynamic-Environment",
+        "Benchmark",
+        "LLM-Agent"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Skill_Self-Play_Pushing_the_Frontier_of_LLM_Capability_with_Co-Evolving_Skills.md",
+      "filename": "Skill_Self-Play_Pushing_the_Frontier_of_LLM_Capability_with_Co-Evolving_Skills.md",
+      "short_name": "Skill_Self-Play_Pushing_the_Frontier_of_LLM_Capability_with_Co-Evolving_Skills",
+      "path_str": "20_Research/Papers/智能体记忆/Skill_Self-Play_Pushing_the_Frontier_of_LLM_Capability_with_Co-Evolving_Skills.md",
+      "title": "Skill Self-Play: Pushing the Frontier of LLM Capability with Co-Evolving Skills",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "Self-Play",
+        "Co-Evolving-Skills",
+        "Skill-Library",
+        "RL-Self-Evolution",
+        "GRPO",
+        "Tool-Use"
+      ],
+      "arxiv_id": "2607.22529",
+      "title_keywords": [
+        "Skill Self-Play",
+        "Self-Play",
+        "Co-Evolving"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "Self-Play",
+        "Co-Evolving-Skills",
+        "Skill-Library",
+        "RL-Self-Evolution",
+        "GRPO",
+        "Tool-Use"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/MemChain_Learning_Interpretable_Memory_Traces_for_Memory-Augmented_LLM_Agents.md",
+      "filename": "MemChain_Learning_Interpretable_Memory_Traces_for_Memory-Augmented_LLM_Agents.md",
+      "short_name": "MemChain_Learning_Interpretable_Memory_Traces_for_Memory-Augmented_LLM_Agents",
+      "path_str": "20_Research/Papers/智能体记忆/MemChain_Learning_Interpretable_Memory_Traces_for_Memory-Augmented_LLM_Agents.md",
+      "title": "MemChain: Learning Interpretable Memory Traces for Memory-Augmented LLM Agents",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "Post-Retrieval",
+        "Memory-Trace",
+        "RL",
+        "Evidence-Organization",
+        "Trainable-Mediator"
+      ],
+      "arxiv_id": "2607.24097",
+      "title_keywords": [
+        "MemChain",
+        "Memory-Augmented"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "Post-Retrieval",
+        "Memory-Trace",
+        "Trainable-Mediator"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/GovMem_When_Not_to_Write_Memory.md",
+      "filename": "GovMem_When_Not_to_Write_Memory.md",
+      "short_name": "GovMem_When_Not_to_Write_Memory",
+      "path_str": "20_Research/Papers/智能体记忆/GovMem_When_Not_to_Write_Memory.md",
+      "title": "When Not to Write Memory: Governing False Promotion from Correlated Agent Traces",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "记忆写入治理",
+        "假提升",
+        "依赖感知支持度",
+        "GovMem",
+        "证据溯源",
+        "多智能体记忆",
+        "负面结果"
+      ],
+      "arxiv_id": "2607.02579",
+      "title_keywords": [],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "记忆写入治理",
+        "假提升",
+        "依赖感知支持度",
+        "GovMem",
+        "证据溯源",
+        "多智能体记忆",
+        "负面结果"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/CODESKILL_Learning_Self-Evolving_Skills_for_Coding_Agents.md",
+      "filename": "CODESKILL_Learning_Self-Evolving_Skills_for_Coding_Agents.md",
+      "short_name": "CODESKILL_Learning_Self-Evolving_Skills_for_Coding_Agents",
+      "path_str": "20_Research/Papers/智能体记忆/CODESKILL_Learning_Self-Evolving_Skills_for_Coding_Agents.md",
+      "title": "CODESKILL: Learning Self-Evolving Skills for Coding Agents",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-acquisition",
+        "skill-bank",
+        "self-evolving",
+        "skill-management",
+        "coding-agent",
+        "reinforcement-learning",
+        "技能获取",
+        "技能库"
+      ],
+      "arxiv_id": "2605.25430",
+      "title_keywords": [
+        "CODESKILL",
+        "Self-Evolving"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-acquisition",
+        "skill-bank",
+        "self-evolving",
+        "skill-management",
+        "coding-agent",
+        "技能获取",
+        "技能库"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Self-Play_Meets_Skill_Evolution_SESA.md",
+      "filename": "Self-Play_Meets_Skill_Evolution_SESA.md",
+      "short_name": "Self-Play_Meets_Skill_Evolution_SESA",
+      "path_str": "20_Research/Papers/智能体记忆/Self-Play_Meets_Skill_Evolution_SESA.md",
+      "title": "Self-Play Meets Skill Evolution: Self-Evolving Search Agents that Pose, Solve, and Remember",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "Self-Play",
+        "Skill-Evolution",
+        "Self-Evolving-Agent",
+        "Search-Agent",
+        "Memory-Skill",
+        "Frontier-Shaping",
+        "Failure-Distillation",
+        "Curriculum"
+      ],
+      "arxiv_id": "2607.29468",
+      "title_keywords": [
+        "Self-Play",
+        "Self-Evolving"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "Self-Play",
+        "Skill-Evolution",
+        "Self-Evolving-Agent",
+        "Search-Agent",
+        "Memory-Skill",
+        "Frontier-Shaping",
+        "Failure-Distillation",
+        "Curriculum"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/ComfyClaw_Self-Evolving_Skill_Harnesses_for_Image_Generation_Workflows.md",
+      "filename": "ComfyClaw_Self-Evolving_Skill_Harnesses_for_Image_Generation_Workflows.md",
+      "short_name": "ComfyClaw_Self-Evolving_Skill_Harnesses_for_Image_Generation_Workflows",
+      "path_str": "20_Research/Papers/智能体记忆/ComfyClaw_Self-Evolving_Skill_Harnesses_for_Image_Generation_Workflows.md",
+      "title": "ComfyClaw: Self-Evolving Skill Harnesses for Image Generation Workflows",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-evolution",
+        "skill-library",
+        "self-evolving",
+        "workflow-agent",
+        "VLM-verifier",
+        "image-generation",
+        "技能自进化",
+        "技能库"
+      ],
+      "arxiv_id": "2607.01709",
+      "title_keywords": [
+        "ComfyClaw",
+        "Self-Evolving"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-evolution",
+        "skill-library",
+        "self-evolving",
+        "workflow-agent",
+        "VLM-verifier",
+        "image-generation",
+        "技能自进化",
+        "技能库"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/MARS_Autonomous_Repair_for_Multi-Agent_Systems_via_Monte-Carlo_Tree_Search.md",
+      "filename": "MARS_Autonomous_Repair_for_Multi-Agent_Systems_via_Monte-Carlo_Tree_Search.md",
+      "short_name": "MARS_Autonomous_Repair_for_Multi-Agent_Systems_via_Monte-Carlo_Tree_Search",
+      "path_str": "20_Research/Papers/智能体记忆/MARS_Autonomous_Repair_for_Multi-Agent_Systems_via_Monte-Carlo_Tree_Search.md",
+      "title": "MARS: Autonomous Repair for Multi-Agent Systems via Monte-Carlo Tree Search",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "自进化智能体",
+        "MCTS",
+        "多智能体系统",
+        "自动修复"
+      ],
+      "arxiv_id": "2607.29055",
+      "title_keywords": [
+        "MARS",
+        "Multi-Agent",
+        "Monte-Carlo"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "自进化智能体",
+        "MCTS",
+        "多智能体系统",
+        "自动修复"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/ToolLIFT_Lifting_Tool-Specific_Trajectories_into_Function-Level_Graphs_for_Generalizable_Tool_Planning.md",
+      "filename": "ToolLIFT_Lifting_Tool-Specific_Trajectories_into_Function-Level_Graphs_for_Generalizable_Tool_Planning.md",
+      "short_name": "ToolLIFT_Lifting_Tool-Specific_Trajectories_into_Function-Level_Graphs_for_Generalizable_Tool_Planning",
+      "path_str": "20_Research/Papers/智能体记忆/ToolLIFT_Lifting_Tool-Specific_Trajectories_into_Function-Level_Graphs_for_Generalizable_Tool_Planning.md",
+      "title": "ToolLIFT: Lifting Tool-Specific Trajectories into Function-Level Graphs for Generalizable Tool Planning",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "Tool-Planning",
+        "Function-Level-Workflow-Graph",
+        "Trajectory-Lifting",
+        "Tool-Selection",
+        "Dataflow-Learning",
+        "GRPO",
+        "Skill-Extraction"
+      ],
+      "arxiv_id": "2608.03468",
+      "title_keywords": [
+        "ToolLIFT",
+        "Tool-Specific",
+        "Function-Level"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "Tool-Planning",
+        "Trajectory-Lifting",
+        "Tool-Selection",
+        "Dataflow-Learning",
+        "GRPO",
+        "Skill-Extraction"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/MemSIF_From_Structured_Interactions_to_Dual-Track_Fact_Memory_for_LLM_Agents.md",
+      "filename": "MemSIF_From_Structured_Interactions_to_Dual-Track_Fact_Memory_for_LLM_Agents.md",
+      "short_name": "MemSIF_From_Structured_Interactions_to_Dual-Track_Fact_Memory_for_LLM_Agents",
+      "path_str": "20_Research/Papers/智能体记忆/MemSIF_From_Structured_Interactions_to_Dual-Track_Fact_Memory_for_LLM_Agents.md",
+      "title": "MemSIF: From Structured Interactions to Dual-Track Fact Memory for LLM Agents",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "结构化交互",
+        "双轨记忆",
+        "事实记忆",
+        "长期记忆"
+      ],
+      "arxiv_id": "2608.01742",
+      "title_keywords": [
+        "MemSIF",
+        "Dual-Track"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "结构化交互",
+        "双轨记忆",
+        "事实记忆",
+        "长期记忆"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/SkillHone_A_Harness_for_Continual_Agent_Skill_Evolution_Through_Persistent_Decision_History.md",
+      "filename": "SkillHone_A_Harness_for_Continual_Agent_Skill_Evolution_Through_Persistent_Decision_History.md",
+      "short_name": "SkillHone_A_Harness_for_Continual_Agent_Skill_Evolution_Through_Persistent_Decision_History",
+      "path_str": "20_Research/Papers/智能体记忆/SkillHone_A_Harness_for_Continual_Agent_Skill_Evolution_Through_Persistent_Decision_History.md",
+      "title": "SkillHone: A Harness for Continual Agent Skill Evolution Through Persistent Decision History",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-evolution",
+        "skill-maintenance",
+        "decision-history",
+        "harness",
+        "role-separated",
+        "deep-research",
+        "技能自进化",
+        "技能维护"
+      ],
+      "arxiv_id": "2606.08671",
+      "title_keywords": [
+        "SkillHone"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-evolution",
+        "skill-maintenance",
+        "decision-history",
+        "harness",
+        "role-separated",
+        "deep-research",
+        "技能自进化",
+        "技能维护"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Infini_Memory_Maintainable_Topic_Documents.md",
+      "filename": "Infini_Memory_Maintainable_Topic_Documents.md",
+      "short_name": "Infini_Memory_Maintainable_Topic_Documents",
+      "path_str": "20_Research/Papers/智能体记忆/Infini_Memory_Maintainable_Topic_Documents.md",
+      "title": "Infini Memory: Maintainable Topic Documents for Long-Term LLM Agent Memory",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "持久记忆",
+        "事实修订",
+        "主题文档",
+        "缓冲巩固",
+        "AgenticRetrieval",
+        "BM25",
+        "记忆维护"
+      ],
+      "arxiv_id": "2606.10677",
+      "title_keywords": [
+        "Infini Memory",
+        "Long-Term"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "持久记忆",
+        "事实修订",
+        "主题文档",
+        "缓冲巩固",
+        "AgenticRetrieval",
+        "BM25",
+        "记忆维护"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/RedAct_Redacting_Agent_Capability_Traces_for_Procedural_Skill_Protection.md",
+      "filename": "RedAct_Redacting_Agent_Capability_Traces_for_Procedural_Skill_Protection.md",
+      "short_name": "RedAct_Redacting_Agent_Capability_Traces_for_Procedural_Skill_Protection",
+      "path_str": "20_Research/Papers/智能体记忆/RedAct_Redacting_Agent_Capability_Traces_for_Procedural_Skill_Protection.md",
+      "title": "RedAct: Redacting Agent Capability Traces for Procedural Skill Protection",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "trace-to-skill",
+        "trace-security",
+        "privacy",
+        "watermarking",
+        "轨迹脱敏"
+      ],
+      "arxiv_id": "2606.10813",
+      "title_keywords": [
+        "RedAct"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "trace-to-skill",
+        "trace-security",
+        "privacy",
+        "watermarking",
+        "轨迹脱敏"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/RUMBA_Russian_User_Memory_Benchmark.md",
+      "filename": "RUMBA_Russian_User_Memory_Benchmark.md",
+      "short_name": "RUMBA_Russian_User_Memory_Benchmark",
+      "path_str": "20_Research/Papers/智能体记忆/RUMBA_Russian_User_Memory_Benchmark.md",
+      "title": "RUMBA: Russian User Memory Benchmark",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "基准测试",
+        "长期记忆",
+        "对话记忆"
+      ],
+      "arxiv_id": "2607.21447",
+      "title_keywords": [
+        "RUMBA"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "基准测试",
+        "长期记忆",
+        "对话记忆"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Remember_When_It_Matters_Proactive_Memory_Agent_for_Long-Horizon_Agents.md",
+      "filename": "Remember_When_It_Matters_Proactive_Memory_Agent_for_Long-Horizon_Agents.md",
+      "short_name": "Remember_When_It_Matters_Proactive_Memory_Agent_for_Long-Horizon_Agents",
+      "path_str": "20_Research/Papers/智能体记忆/Remember_When_It_Matters_Proactive_Memory_Agent_for_Long-Horizon_Agents.md",
+      "title": "Remember When It Matters: Proactive Memory Agent for Long-Horizon Agents",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "主动记忆",
+        "行为状态衰减",
+        "长程智能体",
+        "记忆干预",
+        "双阶段记忆"
+      ],
+      "arxiv_id": "2607.08716",
+      "title_keywords": [
+        "Long-Horizon"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "主动记忆",
+        "行为状态衰减",
+        "长程智能体",
+        "记忆干预",
+        "双阶段记忆"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Structured_Memory_for_Edge_Language_Models_Persistent_Context_and_Corpus_Retrieval_via_O(1)_SSM_State_Injection.md",
+      "filename": "Structured_Memory_for_Edge_Language_Models_Persistent_Context_and_Corpus_Retrieval_via_O(1)_SSM_State_Injection.md",
+      "short_name": "Structured_Memory_for_Edge_Language_Models_Persistent_Context_and_Corpus_Retrieval_via_O(1)_SSM_State_Injection",
+      "path_str": "20_Research/Papers/智能体记忆/Structured_Memory_for_Edge_Language_Models_Persistent_Context_and_Corpus_Retrieval_via_O(1)_SSM_State_Injection.md",
+      "title": "Structured Memory for Edge Language Models: Persistent Context and Corpus Retrieval via O(1) SSM State Injection",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "SSM状态注入",
+        "PRECOG",
+        "边缘推理",
+        "记忆注入"
+      ],
+      "arxiv_id": "2608.02560",
+      "title_keywords": [],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "SSM状态注入",
+        "PRECOG",
+        "边缘推理",
+        "记忆注入"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Cognitive-structured_Multimodal_Agent_for_Multimodal_Understanding,_Generation,_and_Editing.md",
+      "filename": "Cognitive-structured_Multimodal_Agent_for_Multimodal_Understanding,_Generation,_and_Editing.md",
+      "short_name": "Cognitive-structured_Multimodal_Agent_for_Multimodal_Understanding,_Generation,_and_Editing",
+      "path_str": "20_Research/Papers/智能体记忆/Cognitive-structured_Multimodal_Agent_for_Multimodal_Understanding,_Generation,_and_Editing.md",
+      "title": "Cognitive-structured Multimodal Agent for Multimodal Understanding, Generation, and Editing",
+      "tags": [
+        "论文笔记",
+        "智能体记忆"
+      ],
+      "arxiv_id": "2607.08497",
+      "title_keywords": [],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/SkillRevise_Improving_LLM-Authored_Agent_Skills_via_Trace-Conditioned_Skill_Revision.md",
+      "filename": "SkillRevise_Improving_LLM-Authored_Agent_Skills_via_Trace-Conditioned_Skill_Revision.md",
+      "short_name": "SkillRevise_Improving_LLM-Authored_Agent_Skills_via_Trace-Conditioned_Skill_Revision",
+      "path_str": "20_Research/Papers/智能体记忆/SkillRevise_Improving_LLM-Authored_Agent_Skills_via_Trace-Conditioned_Skill_Revision.md",
+      "title": "SkillRevise: Improving LLM-Authored Agent Skills via Trace-Conditioned Skill Revision",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "trace-to-skill",
+        "cold-start",
+        "skill-revision",
+        "冷启动"
+      ],
+      "arxiv_id": "2606.01139",
+      "title_keywords": [
+        "SkillRevise",
+        "Trace-Conditioned"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "trace-to-skill",
+        "cold-start",
+        "skill-revision",
+        "冷启动"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Skill_Coverage_A_Test_Adequacy_Metric_for_Agent_Skills.md",
+      "filename": "Skill_Coverage_A_Test_Adequacy_Metric_for_Agent_Skills.md",
+      "short_name": "Skill_Coverage_A_Test_Adequacy_Metric_for_Agent_Skills",
+      "path_str": "20_Research/Papers/智能体记忆/Skill_Coverage_A_Test_Adequacy_Metric_for_Agent_Skills.md",
+      "title": "Skill Coverage: A Test Adequacy Metric for Agent Skills",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-evaluation",
+        "skill-testing",
+        "test-adequacy",
+        "skill-coverage",
+        "benchmark",
+        "技能评估",
+        "技能测试"
+      ],
+      "arxiv_id": "2606.20659",
+      "title_keywords": [
+        "Skill Coverage"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-evaluation",
+        "skill-testing",
+        "test-adequacy",
+        "skill-coverage",
+        "benchmark",
+        "技能评估",
+        "技能测试"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/HiSkill_Empowering_LLM_Agents_with_Hierarchical_Skill_Graphs.md",
+      "filename": "HiSkill_Empowering_LLM_Agents_with_Hierarchical_Skill_Graphs.md",
+      "short_name": "HiSkill_Empowering_LLM_Agents_with_Hierarchical_Skill_Graphs",
+      "path_str": "20_Research/Papers/智能体记忆/HiSkill_Empowering_LLM_Agents_with_Hierarchical_Skill_Graphs.md",
+      "title": "HiSkill: Empowering LLM Agents with Hierarchical Skill Graphs",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "Skill-Graph",
+        "Hierarchical-Skill",
+        "AtomicOp",
+        "Subgraph-Retrieval",
+        "Skill-Composition",
+        "Interactive-Agent",
+        "Trajectory-Extraction"
+      ],
+      "arxiv_id": "2607.25853",
+      "title_keywords": [
+        "HiSkill"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "Skill-Graph",
+        "Hierarchical-Skill",
+        "AtomicOp",
+        "Subgraph-Retrieval",
+        "Skill-Composition",
+        "Interactive-Agent"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Siri_Self-Internalizing_Reinforcement_Learning_with_Intrinsic_Skills_for_LLM_Agent_Training.md",
+      "filename": "Siri_Self-Internalizing_Reinforcement_Learning_with_Intrinsic_Skills_for_LLM_Agent_Training.md",
+      "short_name": "Siri_Self-Internalizing_Reinforcement_Learning_with_Intrinsic_Skills_for_LLM_Agent_Training",
+      "path_str": "20_Research/Papers/智能体记忆/Siri_Self-Internalizing_Reinforcement_Learning_with_Intrinsic_Skills_for_LLM_Agent_Training.md",
+      "title": "Siri: Self-Internalizing Reinforcement Learning with Intrinsic Skills for LLM Agent Training",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-acquisition",
+        "skill-internalization",
+        "reinforcement-learning",
+        "self-evolving",
+        "skill-mining",
+        "技能内化",
+        "技能挖掘"
+      ],
+      "arxiv_id": "2606.02355",
+      "title_keywords": [
+        "Siri",
+        "Self-Internalizing"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-acquisition",
+        "self-evolving",
+        "skill-mining",
+        "技能内化",
+        "技能挖掘"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/AutoSkill_Experience-Driven_Lifelong_Learning_via_Skill_Self-Evolution.md",
+      "filename": "AutoSkill_Experience-Driven_Lifelong_Learning_via_Skill_Self-Evolution.md",
+      "short_name": "AutoSkill_Experience-Driven_Lifelong_Learning_via_Skill_Self-Evolution",
+      "path_str": "20_Research/Papers/智能体记忆/AutoSkill_Experience-Driven_Lifelong_Learning_via_Skill_Self-Evolution.md",
+      "title": "AutoSkill: Experience-Driven Lifelong Learning via Skill Self-Evolution",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-acquisition",
+        "skill-evolution",
+        "skill-bank",
+        "lifelong-learning",
+        "experience-driven",
+        "memory-to-skill",
+        "self-evolving",
+        "技能获取",
+        "技能库",
+        "终身学习"
+      ],
+      "arxiv_id": "2603.01145",
+      "title_keywords": [
+        "AutoSkill",
+        "Experience-Driven",
+        "Self-Evolution"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-acquisition",
+        "skill-evolution",
+        "skill-bank",
+        "lifelong-learning",
+        "experience-driven",
+        "memory-to-skill",
+        "self-evolving",
+        "技能获取",
+        "技能库",
+        "终身学习"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/KnowAct-GUIClaw_Self-Evolving_Memory_and_Skill.md",
+      "filename": "KnowAct-GUIClaw_Self-Evolving_Memory_and_Skill.md",
+      "short_name": "KnowAct-GUIClaw_Self-Evolving_Memory_and_Skill",
+      "path_str": "20_Research/Papers/智能体记忆/KnowAct-GUIClaw_Self-Evolving_Memory_and_Skill.md",
+      "title": "KnowAct-GUIClaw: Know Deeply, Act Perfectly, Personal GUI Assistant with Self-Evolving Memory and Skill",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "GUI智能体",
+        "自进化技能",
+        "长期用户记忆",
+        "反思闭环",
+        "技能状态契约",
+        "黑板信息传递"
+      ],
+      "arxiv_id": "2607.12625",
+      "title_keywords": [
+        "KnowAct-GUIClaw",
+        "Self-Evolving"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "GUI智能体",
+        "自进化技能",
+        "长期用户记忆",
+        "反思闭环",
+        "技能状态契约",
+        "黑板信息传递"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/ConsistencyGate_Preventing_Memory_Contamination_in_LLM_Agents_via_Self-Consistency_Admission_Control.md",
+      "filename": "ConsistencyGate_Preventing_Memory_Contamination_in_LLM_Agents_via_Self-Consistency_Admission_Control.md",
+      "short_name": "ConsistencyGate_Preventing_Memory_Contamination_in_LLM_Agents_via_Self-Consistency_Admission_Control",
+      "path_str": "20_Research/Papers/智能体记忆/ConsistencyGate_Preventing_Memory_Contamination_in_LLM_Agents_via_Self-Consistency_Admission_Control.md",
+      "title": "ConsistencyGate: Preventing Memory Contamination in LLM Agents via Self-Consistency Admission Control",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "Memory-Contamination",
+        "Self-Consistency",
+        "Admission-Control",
+        "Write-Time-Verification",
+        "Hallucination"
+      ],
+      "arxiv_id": "2607.22962",
+      "title_keywords": [
+        "ConsistencyGate",
+        "Self-Consistency"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "Memory-Contamination",
+        "Self-Consistency",
+        "Admission-Control",
+        "Hallucination"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/UCOB_Credit-Aware_On-Policy_Bidirectional_Self-Distillation.md",
+      "filename": "UCOB_Credit-Aware_On-Policy_Bidirectional_Self-Distillation.md",
+      "short_name": "UCOB_Credit-Aware_On-Policy_Bidirectional_Self-Distillation",
+      "path_str": "20_Research/Papers/智能体记忆/UCOB_Credit-Aware_On-Policy_Bidirectional_Self-Distillation.md",
+      "title": "UCOB: Learning to Utilize and Evolve Agentic Skills via Credit-Aware On-Policy Bidirectional Self-Distillation",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-acquisition",
+        "skill-bank",
+        "self-distillation",
+        "credit-aware",
+        "bidirectional",
+        "reinforcement-learning",
+        "on-policy",
+        "技能获取",
+        "技能库"
+      ],
+      "arxiv_id": "2606.29502",
+      "title_keywords": [
+        "UCOB",
+        "Credit-Aware",
+        "On-Policy",
+        "Self-Distillation"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-acquisition",
+        "skill-bank",
+        "self-distillation",
+        "credit-aware",
+        "bidirectional",
+        "on-policy",
+        "技能获取",
+        "技能库"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/GateMem_多主体共享记忆的记忆治理基准.md",
+      "filename": "GateMem_多主体共享记忆的记忆治理基准.md",
+      "short_name": "GateMem_多主体共享记忆的记忆治理基准",
+      "path_str": "20_Research/Papers/智能体记忆/GateMem_多主体共享记忆的记忆治理基准.md",
+      "title": "GateMem: Benchmarking Memory Governance in Multi-Principal Shared-Memory Agents",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "Memory-Governance",
+        "Shared-Memory",
+        "Access-Control",
+        "Active-Forgetting",
+        "Benchmark",
+        "LLM-Agent"
+      ],
+      "arxiv_id": "2606.18829",
+      "title_keywords": [
+        "GateMem",
+        "Multi-Principal",
+        "Shared-Memory"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "Memory-Governance",
+        "Shared-Memory",
+        "Access-Control",
+        "Active-Forgetting",
+        "Benchmark",
+        "LLM-Agent"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Nous_A_Predictive_World_Model_for_Long-Term_Agent_Memory.md",
+      "filename": "Nous_A_Predictive_World_Model_for_Long-Term_Agent_Memory.md",
+      "short_name": "Nous_A_Predictive_World_Model_for_Long-Term_Agent_Memory",
+      "path_str": "20_Research/Papers/智能体记忆/Nous_A_Predictive_World_Model_for_Long-Term_Agent_Memory.md",
+      "title": "Nous: A Predictive World Model for Long-Term Agent Memory",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "预测式记忆",
+        "贝叶斯",
+        "世界模型",
+        "Nous"
+      ],
+      "arxiv_id": "2606.22030",
+      "title_keywords": [
+        "Nous",
+        "Long-Term"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "预测式记忆",
+        "贝叶斯",
+        "世界模型",
+        "Nous"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/TransMem_Transforming_Hidden_States_into_Memory_for_Large_Language_Models.md",
+      "filename": "TransMem_Transforming_Hidden_States_into_Memory_for_Large_Language_Models.md",
+      "short_name": "TransMem_Transforming_Hidden_States_into_Memory_for_Large_Language_Models",
+      "path_str": "20_Research/Papers/智能体记忆/TransMem_Transforming_Hidden_States_into_Memory_for_Large_Language_Models.md",
+      "title": "TransMem: Transforming Hidden States into Memory for Large Language Models",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "参数化记忆",
+        "自蒸馏",
+        "长上下文"
+      ],
+      "arxiv_id": "2607.29032",
+      "title_keywords": [
+        "TransMem"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "参数化记忆",
+        "自蒸馏",
+        "长上下文"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Skill-3D_Evolving_Scene-Aware_Skills_for_Agentic_3D_Spatial_Reasoning.md",
+      "filename": "Skill-3D_Evolving_Scene-Aware_Skills_for_Agentic_3D_Spatial_Reasoning.md",
+      "short_name": "Skill-3D_Evolving_Scene-Aware_Skills_for_Agentic_3D_Spatial_Reasoning",
+      "path_str": "20_Research/Papers/智能体记忆/Skill-3D_Evolving_Scene-Aware_Skills_for_Agentic_3D_Spatial_Reasoning.md",
+      "title": "Skill-3D: Evolving Scene-Aware Skills for Agentic 3D Spatial Reasoning",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-acquisition",
+        "skill-library",
+        "scene-aware",
+        "self-evolving",
+        "scene-memory",
+        "3d-spatial-reasoning",
+        "tool-use",
+        "技能获取",
+        "技能库"
+      ],
+      "arxiv_id": "2606.07436",
+      "title_keywords": [
+        "Skill-3D",
+        "Scene-Aware"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-acquisition",
+        "skill-library",
+        "scene-aware",
+        "self-evolving",
+        "scene-memory",
+        "3d-spatial-reasoning",
+        "tool-use",
+        "技能获取",
+        "技能库"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Learning_Globally_Reusable_Skills_for_Coding_Agents.md",
+      "filename": "Learning_Globally_Reusable_Skills_for_Coding_Agents.md",
+      "short_name": "Learning_Globally_Reusable_Skills_for_Coding_Agents",
+      "path_str": "20_Research/Papers/智能体记忆/Learning_Globally_Reusable_Skills_for_Coding_Agents.md",
+      "title": "Learning Globally Reusable Skills for Coding Agents",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-evolution",
+        "skill-generalization",
+        "skill-relation-graph",
+        "coding-agent",
+        "skill-consolidation",
+        "技能进化",
+        "技能泛化"
+      ],
+      "arxiv_id": "2608.06153",
+      "title_keywords": [],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-evolution",
+        "skill-generalization",
+        "skill-relation-graph",
+        "coding-agent",
+        "skill-consolidation",
+        "技能进化",
+        "技能泛化"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/RESOURCE2SKILL_Distilling_Executable_Agent_Skills_from_Human-Created_Multimodal_Resources.md",
+      "filename": "RESOURCE2SKILL_Distilling_Executable_Agent_Skills_from_Human-Created_Multimodal_Resources.md",
+      "short_name": "RESOURCE2SKILL_Distilling_Executable_Agent_Skills_from_Human-Created_Multimodal_Resources",
+      "path_str": "20_Research/Papers/智能体记忆/RESOURCE2SKILL_Distilling_Executable_Agent_Skills_from_Human-Created_Multimodal_Resources.md",
+      "title": "RESOURCE2SKILL: Distilling Executable Agent Skills from Human-Created Multimodal Resources",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "trace-to-skill",
+        "multimodal-skill",
+        "skill-library",
+        "resource到技能"
+      ],
+      "arxiv_id": "2606.29538",
+      "title_keywords": [
+        "RESOURCE2SKILL",
+        "Human-Created"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "trace-to-skill",
+        "multimodal-skill",
+        "skill-library",
+        "resource到技能"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/SERUM_State_Extraction_and_Refinement_for_User_Modeling.md",
+      "filename": "SERUM_State_Extraction_and_Refinement_for_User_Modeling.md",
+      "short_name": "SERUM_State_Extraction_and_Refinement_for_User_Modeling",
+      "path_str": "20_Research/Papers/智能体记忆/SERUM_State_Extraction_and_Refinement_for_User_Modeling.md",
+      "title": "SERUM: State Extraction and Refinement for User Modeling",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "用户建模",
+        "VLM标注",
+        "行为模型",
+        "马尔可夫模型"
+      ],
+      "arxiv_id": "2607.29181",
+      "title_keywords": [
+        "SERUM"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "用户建模",
+        "VLM标注",
+        "行为模型",
+        "马尔可夫模型"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/MMG2Skill_Can_Agents_Distill_In-the-Wild_Guides_into_Self-Evolving_Skills.md",
+      "filename": "MMG2Skill_Can_Agents_Distill_In-the-Wild_Guides_into_Self-Evolving_Skills.md",
+      "short_name": "MMG2Skill_Can_Agents_Distill_In-the-Wild_Guides_into_Self-Evolving_Skills",
+      "path_str": "20_Research/Papers/智能体记忆/MMG2Skill_Can_Agents_Distill_In-the-Wild_Guides_into_Self-Evolving_Skills.md",
+      "title": "MMG2Skill: Can Agents Distill In-the-Wild Guides into Self-Evolving Skills?",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "guide-to-skill",
+        "skill-acquisition",
+        "self-evolving",
+        "skill-revision",
+        "multimodal-guide",
+        "benchmark",
+        "技能获取",
+        "技能自进化"
+      ],
+      "arxiv_id": "2606.01993",
+      "title_keywords": [
+        "MMG2Skill",
+        "Self-Evolving"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "guide-to-skill",
+        "skill-acquisition",
+        "self-evolving",
+        "skill-revision",
+        "multimodal-guide",
+        "benchmark",
+        "技能获取",
+        "技能自进化"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/SkillCenter_A_Large-Scale_Source-Grounded_Skill_Library_for_Autonomous_AI_Agents.md",
+      "filename": "SkillCenter_A_Large-Scale_Source-Grounded_Skill_Library_for_Autonomous_AI_Agents.md",
+      "short_name": "SkillCenter_A_Large-Scale_Source-Grounded_Skill_Library_for_Autonomous_AI_Agents",
+      "path_str": "20_Research/Papers/智能体记忆/SkillCenter_A_Large-Scale_Source-Grounded_Skill_Library_for_Autonomous_AI_Agents.md",
+      "title": "SkillCenter: A Large-Scale Source-Grounded Skill Library for Autonomous AI Agents",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-library",
+        "skill-retrieval",
+        "skill-management",
+        "source-grounding",
+        "技能库",
+        "技能检索"
+      ],
+      "arxiv_id": "2607.07676",
+      "title_keywords": [
+        "SkillCenter",
+        "Large-Scale",
+        "Source-Grounded"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-library",
+        "skill-retrieval",
+        "skill-management",
+        "source-grounding",
+        "技能库",
+        "技能检索"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Search2Skill_Skill_Distillation_Beyond_Knowledge_Boundaries_Via_Rubric-Based_Reinforcement_Learning.md",
+      "filename": "Search2Skill_Skill_Distillation_Beyond_Knowledge_Boundaries_Via_Rubric-Based_Reinforcement_Learning.md",
+      "short_name": "Search2Skill_Skill_Distillation_Beyond_Knowledge_Boundaries_Via_Rubric-Based_Reinforcement_Learning",
+      "path_str": "20_Research/Papers/智能体记忆/Search2Skill_Skill_Distillation_Beyond_Knowledge_Boundaries_Via_Rubric-Based_Reinforcement_Learning.md",
+      "title": "Search2Skill: Skill Distillation Beyond Knowledge Boundaries Via Rubric-Based Reinforcement Learning",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-acquisition",
+        "skill-distillation",
+        "reinforcement-learning",
+        "rubric-reward",
+        "self-evolving",
+        "技能蒸馏",
+        "技能检索"
+      ],
+      "arxiv_id": "2608.05245",
+      "title_keywords": [
+        "Search2Skill",
+        "Rubric-Based"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-acquisition",
+        "skill-distillation",
+        "rubric-reward",
+        "self-evolving",
+        "技能蒸馏",
+        "技能检索"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/RING_Retrieval-Internalized_Generation_for_Continual_Large-Scale_Knowledge_Injection.md",
+      "filename": "RING_Retrieval-Internalized_Generation_for_Continual_Large-Scale_Knowledge_Injection.md",
+      "short_name": "RING_Retrieval-Internalized_Generation_for_Continual_Large-Scale_Knowledge_Injection",
+      "path_str": "20_Research/Papers/智能体记忆/RING_Retrieval-Internalized_Generation_for_Continual_Large-Scale_Knowledge_Injection.md",
+      "title": "RING: Retrieval-Internalized Generation for Continual Large-Scale Knowledge Injection",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "知识注入",
+        "检索内化",
+        "混合专家",
+        "强化学习"
+      ],
+      "arxiv_id": "2608.01630",
+      "title_keywords": [
+        "RING",
+        "Large-Scale"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "知识注入",
+        "检索内化",
+        "混合专家",
+        "强化学习"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Temporal_Validity_in_Retrieval_Memory_MemStrata.md",
+      "filename": "Temporal_Validity_in_Retrieval_Memory_MemStrata.md",
+      "short_name": "Temporal_Validity_in_Retrieval_Memory_MemStrata",
+      "path_str": "20_Research/Papers/智能体记忆/Temporal_Validity_in_Retrieval_Memory_MemStrata.md",
+      "title": "Temporal Validity in Retrieval Memory: Eliminating Stale-Fact Errors for AI Agents over Evolving Knowledge",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "记忆检索",
+        "时序有效性",
+        "MemStrata",
+        "确定性替代",
+        "双时序账本",
+        "陈旧事实",
+        "marker-free评测"
+      ],
+      "arxiv_id": "2606.26511",
+      "title_keywords": [
+        "Stale-Fact"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "记忆检索",
+        "时序有效性",
+        "MemStrata",
+        "确定性替代",
+        "双时序账本",
+        "陈旧事实",
+        "marker-free评测"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Teaching_LLMs_to_Self-Evolve_Cultivating_Core_Meta-Skills_with_Reinforcement_Learning.md",
+      "filename": "Teaching_LLMs_to_Self-Evolve_Cultivating_Core_Meta-Skills_with_Reinforcement_Learning.md",
+      "short_name": "Teaching_LLMs_to_Self-Evolve_Cultivating_Core_Meta-Skills_with_Reinforcement_Learning",
+      "path_str": "20_Research/Papers/智能体记忆/Teaching_LLMs_to_Self-Evolve_Cultivating_Core_Meta-Skills_with_Reinforcement_Learning.md",
+      "title": "Teaching LLMs to Self-Evolve: Cultivating Core Meta-Skills with Reinforcement Learning",
+      "tags": [
+        "论文笔记",
+        "AI-Agents",
+        "RL-PostTraining",
+        "Self-Evolution",
+        "Meta-Skills",
+        "Test-Time-Scaling",
+        "Code-Generation"
+      ],
+      "arxiv_id": "2607.21971",
+      "title_keywords": [
+        "Self-Evolve",
+        "Meta-Skills"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "AI-Agents",
+        "RL-PostTraining",
+        "Self-Evolution",
+        "Meta-Skills",
+        "Test-Time-Scaling",
+        "Code-Generation"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/MemHarness_Memory_Is_Reconstructed_Not_Replayed.md",
+      "filename": "MemHarness_Memory_Is_Reconstructed_Not_Replayed.md",
+      "short_name": "MemHarness_Memory_Is_Reconstructed_Not_Replayed",
+      "path_str": "20_Research/Papers/智能体记忆/MemHarness_Memory_Is_Reconstructed_Not_Replayed.md",
+      "title": "MemHarness: Memory Is Reconstructed, Not Replayed",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "记忆重建",
+        "memory-reconstruction",
+        "GRPO",
+        "RL-agent"
+      ],
+      "arxiv_id": "2607.28272",
+      "title_keywords": [
+        "MemHarness"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "记忆重建",
+        "GRPO",
+        "RL-agent"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Setoka_A_Benchmark_for_Hierarchical_User_Understanding_in_Personalized_Agents_over_Heterogeneous_Data.md",
+      "filename": "Setoka_A_Benchmark_for_Hierarchical_User_Understanding_in_Personalized_Agents_over_Heterogeneous_Data.md",
+      "short_name": "Setoka_A_Benchmark_for_Hierarchical_User_Understanding_in_Personalized_Agents_over_Heterogeneous_Data",
+      "path_str": "20_Research/Papers/智能体记忆/Setoka_A_Benchmark_for_Hierarchical_User_Understanding_in_Personalized_Agents_over_Heterogeneous_Data.md",
+      "title": "Setoka: A Benchmark for Hierarchical User Understanding in Personalized Agents over Heterogeneous Data",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "个性化智能体",
+        "用户理解",
+        "记忆评测",
+        "分层记忆"
+      ],
+      "arxiv_id": "2607.27056",
+      "title_keywords": [
+        "Setoka"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "个性化智能体",
+        "用户理解",
+        "记忆评测",
+        "分层记忆"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Context_by_Distinct_Information_An_Auditable_Dirichlet-Process_Working_Memory_for_Long,_Redundant_Context_Streams.md",
+      "filename": "Context_by_Distinct_Information_An_Auditable_Dirichlet-Process_Working_Memory_for_Long,_Redundant_Context_Streams.md",
+      "short_name": "Context_by_Distinct_Information_An_Auditable_Dirichlet-Process_Working_Memory_for_Long,_Redundant_Context_Streams",
+      "path_str": "20_Research/Papers/智能体记忆/Context_by_Distinct_Information_An_Auditable_Dirichlet-Process_Working_Memory_for_Long,_Redundant_Context_Streams.md",
+      "title": "Context by Distinct Information: An Auditable Dirichlet-Process Working Memory for Long, Redundant Context Streams",
+      "tags": [
+        "论文笔记",
+        "智能体记忆"
+      ],
+      "arxiv_id": "2607.10441",
+      "title_keywords": [
+        "Dirichlet-Process"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Metis_Memory_Foundation_Model.md",
+      "filename": "Metis_Memory_Foundation_Model.md",
+      "short_name": "Metis_Memory_Foundation_Model",
+      "path_str": "20_Research/Papers/智能体记忆/Metis_Memory_Foundation_Model.md",
+      "title": "Metis: Memory Foundation Model",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "Native-Memory",
+        "Foundation-Model",
+        "Memory-State",
+        "Mid-Training",
+        "Gradient-Free"
+      ],
+      "arxiv_id": "2607.26760",
+      "title_keywords": [
+        "Metis"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "Native-Memory",
+        "Foundation-Model",
+        "Memory-State",
+        "Mid-Training",
+        "Gradient-Free"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Learning_What_to_Remember_Test-Time_Training_via_Context_Distillation.md",
+      "filename": "Learning_What_to_Remember_Test-Time_Training_via_Context_Distillation.md",
+      "short_name": "Learning_What_to_Remember_Test-Time_Training_via_Context_Distillation",
+      "path_str": "20_Research/Papers/智能体记忆/Learning_What_to_Remember_Test-Time_Training_via_Context_Distillation.md",
+      "title": "Learning What to Remember: Test-Time Training via Context Distillation",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "记忆注入",
+        "测试时训练",
+        "上下文蒸馏"
+      ],
+      "arxiv_id": "2608.01672",
+      "title_keywords": [
+        "Test-Time"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "记忆注入",
+        "测试时训练",
+        "上下文蒸馏"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Workflow-to-Skill_Skill_Creation_via_Routing-Workflow-Semantics-Attachments_Decomposition.md",
+      "filename": "Workflow-to-Skill_Skill_Creation_via_Routing-Workflow-Semantics-Attachments_Decomposition.md",
+      "short_name": "Workflow-to-Skill_Skill_Creation_via_Routing-Workflow-Semantics-Attachments_Decomposition",
+      "path_str": "20_Research/Papers/智能体记忆/Workflow-to-Skill_Skill_Creation_via_Routing-Workflow-Semantics-Attachments_Decomposition.md",
+      "title": "Workflow-to-Skill: Skill Creation via Routing-Workflow-Semantics-Attachments Decomposition",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "trace-to-skill",
+        "skill-induction",
+        "workflow",
+        "技能蒸馏"
+      ],
+      "arxiv_id": "2606.06893",
+      "title_keywords": [
+        "Workflow-to-Skill"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "trace-to-skill",
+        "skill-induction",
+        "workflow",
+        "技能蒸馏"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/WML_Workflow-Localized_Mechanism_Learning_Attribution-Guided_Repair_and_Knowledge_Reuse.md",
+      "filename": "WML_Workflow-Localized_Mechanism_Learning_Attribution-Guided_Repair_and_Knowledge_Reuse.md",
+      "short_name": "WML_Workflow-Localized_Mechanism_Learning_Attribution-Guided_Repair_and_Knowledge_Reuse",
+      "path_str": "20_Research/Papers/智能体记忆/WML_Workflow-Localized_Mechanism_Learning_Attribution-Guided_Repair_and_Knowledge_Reuse.md",
+      "title": "Workflow-Localized Mechanism Learning: Attribution-Guided Repair and Knowledge Reuse for Structured Agent Skills",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-optimization",
+        "skill-repair",
+        "attribution",
+        "knowledge-reuse",
+        "workflow-localized",
+        "third-party-skill",
+        "技能优化",
+        "技能修复"
+      ],
+      "arxiv_id": "2607.20999",
+      "title_keywords": [
+        "Workflow-Localized",
+        "Attribution-Guided"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-optimization",
+        "skill-repair",
+        "attribution",
+        "knowledge-reuse",
+        "workflow-localized",
+        "third-party-skill",
+        "技能优化",
+        "技能修复"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Seed_Self-Evolving_On-Policy_Distillation_for_Agentic_Reinforcement_Learning.md",
+      "filename": "Seed_Self-Evolving_On-Policy_Distillation_for_Agentic_Reinforcement_Learning.md",
+      "short_name": "Seed_Self-Evolving_On-Policy_Distillation_for_Agentic_Reinforcement_Learning",
+      "path_str": "20_Research/Papers/智能体记忆/Seed_Self-Evolving_On-Policy_Distillation_for_Agentic_Reinforcement_Learning.md",
+      "title": "Seed: Self-Evolving On-Policy Distillation for Agentic Reinforcement Learning",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-acquisition",
+        "skill-distillation",
+        "on-policy-distillation",
+        "reinforcement-learning",
+        "self-evolving",
+        "hindsight-skill",
+        "技能蒸馏",
+        "技能自进化"
+      ],
+      "arxiv_id": "2607.14777",
+      "title_keywords": [
+        "Seed",
+        "Self-Evolving",
+        "On-Policy"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-acquisition",
+        "skill-distillation",
+        "self-evolving",
+        "hindsight-skill",
+        "技能蒸馏",
+        "技能自进化"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/D2Skill_Dynamic_Dual-Granularity_Skill_Bank_for_Agentic_RL.md",
+      "filename": "D2Skill_Dynamic_Dual-Granularity_Skill_Bank_for_Agentic_RL.md",
+      "short_name": "D2Skill_Dynamic_Dual-Granularity_Skill_Bank_for_Agentic_RL",
+      "path_str": "20_Research/Papers/智能体记忆/D2Skill_Dynamic_Dual-Granularity_Skill_Bank_for_Agentic_RL.md",
+      "title": "D2Skill: Dynamic Dual-Granularity Skill Bank for Agentic RL",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-acquisition",
+        "skill-bank",
+        "skill-maintenance",
+        "dual-granularity",
+        "reinforcement-learning",
+        "hindsight",
+        "task-skill",
+        "step-skill",
+        "技能获取",
+        "技能库"
+      ],
+      "arxiv_id": "2603.28716",
+      "title_keywords": [
+        "D2Skill",
+        "Dual-Granularity"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-acquisition",
+        "skill-bank",
+        "skill-maintenance",
+        "dual-granularity",
+        "hindsight",
+        "task-skill",
+        "step-skill",
+        "技能获取",
+        "技能库"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/SkillZip_Contract-Preserving_Graph_Compression_for_Scalable_Agent_Skill_Libraries.md",
+      "filename": "SkillZip_Contract-Preserving_Graph_Compression_for_Scalable_Agent_Skill_Libraries.md",
+      "short_name": "SkillZip_Contract-Preserving_Graph_Compression_for_Scalable_Agent_Skill_Libraries",
+      "path_str": "20_Research/Papers/智能体记忆/SkillZip_Contract-Preserving_Graph_Compression_for_Scalable_Agent_Skill_Libraries.md",
+      "title": "SkillZip: Contract-Preserving Graph Compression for Scalable Agent Skill Libraries",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-library",
+        "skill-retrieval",
+        "skill-compression",
+        "graph-compression",
+        "procedural-memory",
+        "技能压缩",
+        "技能检索"
+      ],
+      "arxiv_id": "2608.05604",
+      "title_keywords": [
+        "SkillZip",
+        "Contract-Preserving"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-library",
+        "skill-retrieval",
+        "skill-compression",
+        "graph-compression",
+        "procedural-memory",
+        "技能压缩",
+        "技能检索"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Anything2Skill_Compiling_External_Knowledge_into_Reusable_Skills_for_Agents.md",
+      "filename": "Anything2Skill_Compiling_External_Knowledge_into_Reusable_Skills_for_Agents.md",
+      "short_name": "Anything2Skill_Compiling_External_Knowledge_into_Reusable_Skills_for_Agents",
+      "path_str": "20_Research/Papers/智能体记忆/Anything2Skill_Compiling_External_Knowledge_into_Reusable_Skills_for_Agents.md",
+      "title": "Anything2Skill: Compiling External Knowledge into Reusable Skills for Agents",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "trace-to-skill",
+        "external-knowledge",
+        "skillbank",
+        "RAG整编"
+      ],
+      "arxiv_id": "2606.09316",
+      "title_keywords": [
+        "Anything2Skill"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "trace-to-skill",
+        "external-knowledge",
+        "skillbank",
+        "RAG整编"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/PMD_Procedural_Memory_Distillation.md",
+      "filename": "PMD_Procedural_Memory_Distillation.md",
+      "short_name": "PMD_Procedural_Memory_Distillation",
+      "path_str": "20_Research/Papers/智能体记忆/PMD_Procedural_Memory_Distillation.md",
+      "title": "PMD: Procedural Memory Distillation — Online Reflection for Self-Improving Language Models",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "procedural-memory",
+        "self-distillation",
+        "memory-to-skill",
+        "trace-to-skill",
+        "on-policy",
+        "self-improving",
+        "co-evolution",
+        "memory-internalization",
+        "程序性记忆",
+        "技能蒸馏",
+        "自进化"
+      ],
+      "arxiv_id": "2607.01480",
+      "title_keywords": [
+        "PMD",
+        "Self-Improving"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "procedural-memory",
+        "self-distillation",
+        "memory-to-skill",
+        "trace-to-skill",
+        "on-policy",
+        "self-improving",
+        "co-evolution",
+        "程序性记忆",
+        "技能蒸馏",
+        "自进化"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/SkillTrace_Multi-Trace_Provenance_Auditing_for_LLM-Agent_Skill_Reuse.md",
+      "filename": "SkillTrace_Multi-Trace_Provenance_Auditing_for_LLM-Agent_Skill_Reuse.md",
+      "short_name": "SkillTrace_Multi-Trace_Provenance_Auditing_for_LLM-Agent_Skill_Reuse",
+      "path_str": "20_Research/Papers/智能体记忆/SkillTrace_Multi-Trace_Provenance_Auditing_for_LLM-Agent_Skill_Reuse.md",
+      "title": "SkillTrace: Multi-Trace Provenance Auditing for LLM-Agent Skill Reuse",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "Skill-Governance",
+        "Skill-Auditing",
+        "Provenance",
+        "Skill-Reuse-Detection",
+        "Skill-Operational-Graph",
+        "Trace-Attribution",
+        "Marketplace-Governance"
+      ],
+      "arxiv_id": "2608.05204",
+      "title_keywords": [
+        "SkillTrace",
+        "Multi-Trace"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "Skill-Governance",
+        "Skill-Auditing",
+        "Provenance",
+        "Trace-Attribution"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/SeekBrain_An_Autonomous_Multi-Agent_System_for_Accelerating_Neuroscience_Discovery.md",
+      "filename": "SeekBrain_An_Autonomous_Multi-Agent_System_for_Accelerating_Neuroscience_Discovery.md",
+      "short_name": "SeekBrain_An_Autonomous_Multi-Agent_System_for_Accelerating_Neuroscience_Discovery",
+      "path_str": "20_Research/Papers/智能体记忆/SeekBrain_An_Autonomous_Multi-Agent_System_for_Accelerating_Neuroscience_Discovery.md",
+      "title": "SeekBrain: An Autonomous Multi-Agent System for Accelerating Neuroscience Discovery",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "多智能体系统",
+        "科学发现",
+        "神经科学",
+        "知识库"
+      ],
+      "arxiv_id": "2607.29347",
+      "title_keywords": [
+        "SeekBrain",
+        "Multi-Agent"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "多智能体系统",
+        "科学发现",
+        "神经科学",
+        "知识库"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Self-Supervised_Skill_Optimization.md",
+      "filename": "Self-Supervised_Skill_Optimization.md",
+      "short_name": "Self-Supervised_Skill_Optimization",
+      "path_str": "20_Research/Papers/智能体记忆/Self-Supervised_Skill_Optimization.md",
+      "title": "Self-Supervised Skill Optimization",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "Self-Supervised",
+        "Skill-Optimization",
+        "GT-free",
+        "Behavior-Evidence",
+        "Comparative-Learning",
+        "Skill-Refinement",
+        "LLM-Judge"
+      ],
+      "arxiv_id": "2607.28777",
+      "title_keywords": [
+        "Self-Supervised"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "Self-Supervised",
+        "Skill-Optimization",
+        "GT-free",
+        "Behavior-Evidence",
+        "Comparative-Learning",
+        "Skill-Refinement",
+        "LLM-Judge"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/CalibratedRubric_Task-Adaptive_Rubric_Banks_for_Open-Ended_LLM_Evaluation.md",
+      "filename": "CalibratedRubric_Task-Adaptive_Rubric_Banks_for_Open-Ended_LLM_Evaluation.md",
+      "short_name": "CalibratedRubric_Task-Adaptive_Rubric_Banks_for_Open-Ended_LLM_Evaluation",
+      "path_str": "20_Research/Papers/智能体记忆/CalibratedRubric_Task-Adaptive_Rubric_Banks_for_Open-Ended_LLM_Evaluation.md",
+      "title": "CalibratedRubric: Task-Adaptive Rubric Banks for Open-Ended LLM Evaluation",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "LLM评估",
+        "IRT",
+        "评分标准",
+        "贝叶斯校准"
+      ],
+      "arxiv_id": "2607.29252",
+      "title_keywords": [
+        "CalibratedRubric",
+        "Task-Adaptive",
+        "Open-Ended"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "LLM评估",
+        "IRT",
+        "评分标准",
+        "贝叶斯校准"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Ctx2Skill_From_Context_to_Skills.md",
+      "filename": "Ctx2Skill_From_Context_to_Skills.md",
+      "short_name": "Ctx2Skill_From_Context_to_Skills",
+      "path_str": "20_Research/Papers/智能体记忆/Ctx2Skill_From_Context_to_Skills.md",
+      "title": "Ctx2Skill: From Context to Skills — Can Language Models Learn from Context Skillfully?",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "context-learning",
+        "skill-acquisition",
+        "self-play",
+        "multi-agent",
+        "self-evolving",
+        "adversarial-collapse",
+        "cross-time-replay",
+        "context-to-skill",
+        "上下文学习",
+        "技能获取",
+        "自进化"
+      ],
+      "arxiv_id": "2604.27660",
+      "title_keywords": [
+        "Ctx2Skill"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "context-learning",
+        "skill-acquisition",
+        "self-play",
+        "multi-agent",
+        "self-evolving",
+        "adversarial-collapse",
+        "cross-time-replay",
+        "context-to-skill",
+        "上下文学习",
+        "技能获取",
+        "自进化"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Filesystem-Based_Memory_for_LLM_Agents_Organization,_Evolution,_and_Sustainability.md",
+      "filename": "Filesystem-Based_Memory_for_LLM_Agents_Organization,_Evolution,_and_Sustainability.md",
+      "short_name": "Filesystem-Based_Memory_for_LLM_Agents_Organization,_Evolution,_and_Sustainability",
+      "path_str": "20_Research/Papers/智能体记忆/Filesystem-Based_Memory_for_LLM_Agents_Organization,_Evolution,_and_Sustainability.md",
+      "title": "Filesystem-Based Memory for LLM Agents: Organization, Evolution, and Sustainability",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "Filesystem-Memory",
+        "Memory-Organization",
+        "Skill-Extraction",
+        "Empirical-Study"
+      ],
+      "arxiv_id": "2607.26637",
+      "title_keywords": [
+        "Filesystem-Based"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "Filesystem-Memory",
+        "Memory-Organization",
+        "Skill-Extraction",
+        "Empirical-Study"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Memory_Contagion_Evaluator_Bias.md",
+      "filename": "Memory_Contagion_Evaluator_Bias.md",
+      "short_name": "Memory_Contagion_Evaluator_Bias",
+      "path_str": "20_Research/Papers/智能体记忆/Memory_Contagion_Evaluator_Bias.md",
+      "title": "Memory Contagion: Cross-Temporal Propagation of Evaluator Bias via Agent Memory",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "评估器偏差",
+        "记忆巩固",
+        "跨时传播",
+        "Wasserstein距离",
+        "剂量响应",
+        "LLM智能体"
+      ],
+      "arxiv_id": "2606.23195",
+      "title_keywords": [
+        "Memory Contagion",
+        "Cross-Temporal"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "评估器偏差",
+        "记忆巩固",
+        "跨时传播",
+        "Wasserstein距离",
+        "剂量响应",
+        "LLM智能体"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Evidence_Over_Plans_Online_Trajectory_Verification_for_Skill_Distillation.md",
+      "filename": "Evidence_Over_Plans_Online_Trajectory_Verification_for_Skill_Distillation.md",
+      "short_name": "Evidence_Over_Plans_Online_Trajectory_Verification_for_Skill_Distillation",
+      "path_str": "20_Research/Papers/智能体记忆/Evidence_Over_Plans_Online_Trajectory_Verification_for_Skill_Distillation.md",
+      "title": "Evidence Over Plans: Online Trajectory Verification for Skill Distillation",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "trace-to-skill",
+        "skill-distillation",
+        "trajectory-verification",
+        "轨迹验证"
+      ],
+      "arxiv_id": "2605.09192",
+      "title_keywords": [
+        "Evidence Over Plans"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "trace-to-skill",
+        "skill-distillation",
+        "轨迹验证"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Organize_then_Retrieve_Hierarchical_Memory_Navigation_for_Efficient_Agents.md",
+      "filename": "Organize_then_Retrieve_Hierarchical_Memory_Navigation_for_Efficient_Agents.md",
+      "short_name": "Organize_then_Retrieve_Hierarchical_Memory_Navigation_for_Efficient_Agents",
+      "path_str": "20_Research/Papers/智能体记忆/Organize_then_Retrieve_Hierarchical_Memory_Navigation_for_Efficient_Agents.md",
+      "title": "Organize then Retrieve: Hierarchical Memory Navigation for Efficient Agents",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "工作记忆",
+        "HORMA",
+        "分层记忆",
+        "RL检索"
+      ],
+      "arxiv_id": "2606.11680",
+      "title_keywords": [],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "工作记忆",
+        "HORMA",
+        "分层记忆",
+        "RL检索"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/MemRefine_LLM-Guided_Compression_for_Long-Term_Agent_Memory.md",
+      "filename": "MemRefine_LLM-Guided_Compression_for_Long-Term_Agent_Memory.md",
+      "short_name": "MemRefine_LLM-Guided_Compression_for_Long-Term_Agent_Memory",
+      "path_str": "20_Research/Papers/智能体记忆/MemRefine_LLM-Guided_Compression_for_Long-Term_Agent_Memory.md",
+      "title": "MemRefine: LLM-Guided Compression for Long-Term Agent Memory",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "长期记忆",
+        "记忆压缩",
+        "MemRefine",
+        "存储预算"
+      ],
+      "arxiv_id": "2606.13177",
+      "title_keywords": [
+        "MemRefine",
+        "Long-Term"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "长期记忆",
+        "记忆压缩",
+        "MemRefine",
+        "存储预算"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Rethinking_Self-Evolution_A_Constrained_Exploration-Exploitation_Process_for_Mitigating_Skill_Overfitting.md",
+      "filename": "Rethinking_Self-Evolution_A_Constrained_Exploration-Exploitation_Process_for_Mitigating_Skill_Overfitting.md",
+      "short_name": "Rethinking_Self-Evolution_A_Constrained_Exploration-Exploitation_Process_for_Mitigating_Skill_Overfitting",
+      "path_str": "20_Research/Papers/智能体记忆/Rethinking_Self-Evolution_A_Constrained_Exploration-Exploitation_Process_for_Mitigating_Skill_Overfitting.md",
+      "title": "Rethinking Self-Evolution: A Constrained Exploration-Exploitation Process for Mitigating Skill Overfitting",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "Skill-Self-Evolution",
+        "Skill-Overfitting",
+        "Exploration-Exploitation",
+        "SkillBoost",
+        "Verified-Acceptance",
+        "MDP-Formulation",
+        "Skill-Evolution"
+      ],
+      "arxiv_id": "2607.26643",
+      "title_keywords": [
+        "Self-Evolution"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "Skill-Self-Evolution",
+        "Skill-Overfitting",
+        "SkillBoost",
+        "Verified-Acceptance",
+        "MDP-Formulation",
+        "Skill-Evolution"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/SPyCE_Skill-Policy_Co-evolution_for_Multimodal_Agents.md",
+      "filename": "SPyCE_Skill-Policy_Co-evolution_for_Multimodal_Agents.md",
+      "short_name": "SPyCE_Skill-Policy_Co-evolution_for_Multimodal_Agents",
+      "path_str": "20_Research/Papers/智能体记忆/SPyCE_Skill-Policy_Co-evolution_for_Multimodal_Agents.md",
+      "title": "SPyCE: Skill-Policy Co-evolution for Multimodal Agents",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "memory-to-skill",
+        "skill-policy-coevolution",
+        "multimodal-agent",
+        "hierarchy-skills"
+      ],
+      "arxiv_id": "2607.13854",
+      "title_keywords": [
+        "SPyCE",
+        "Skill-Policy"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "memory-to-skill",
+        "multimodal-agent",
+        "hierarchy-skills"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Unsupervised_Skill_Discovery_for_Agentic_Data_Analysis.md",
+      "filename": "Unsupervised_Skill_Discovery_for_Agentic_Data_Analysis.md",
+      "short_name": "Unsupervised_Skill_Discovery_for_Agentic_Data_Analysis",
+      "path_str": "20_Research/Papers/智能体记忆/Unsupervised_Skill_Discovery_for_Agentic_Data_Analysis.md",
+      "title": "Unsupervised Skill Discovery for Agentic Data Analysis",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "trace-to-skill",
+        "skill-discovery",
+        "unsupervised-verifier",
+        "data-analysis",
+        "无监督技能发现"
+      ],
+      "arxiv_id": "2606.06416",
+      "title_keywords": [],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "trace-to-skill",
+        "skill-discovery",
+        "data-analysis",
+        "无监督技能发现"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/SkillTrace_Traversing_a_Query-Skill_Graph_for_Composable_LLM_Agents.md",
+      "filename": "SkillTrace_Traversing_a_Query-Skill_Graph_for_Composable_LLM_Agents.md",
+      "short_name": "SkillTrace_Traversing_a_Query-Skill_Graph_for_Composable_LLM_Agents",
+      "path_str": "20_Research/Papers/智能体记忆/SkillTrace_Traversing_a_Query-Skill_Graph_for_Composable_LLM_Agents.md",
+      "title": "SkillTrace: Traversing a Query-Skill Graph for Composable LLM Agents",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-retrieval",
+        "skill-composition",
+        "query-skill-graph",
+        "graph-retrieval",
+        "技能组合"
+      ],
+      "arxiv_id": "2608.02356",
+      "title_keywords": [
+        "SkillTrace",
+        "Query-Skill"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-retrieval",
+        "skill-composition",
+        "query-skill-graph",
+        "graph-retrieval",
+        "技能组合"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/SkillEvolBench_Benchmarking_the_Evolution_from_Episodic_Experience_to_Procedural_Skills.md",
+      "filename": "SkillEvolBench_Benchmarking_the_Evolution_from_Episodic_Experience_to_Procedural_Skills.md",
+      "short_name": "SkillEvolBench_Benchmarking_the_Evolution_from_Episodic_Experience_to_Procedural_Skills",
+      "path_str": "20_Research/Papers/智能体记忆/SkillEvolBench_Benchmarking_the_Evolution_from_Episodic_Experience_to_Procedural_Skills.md",
+      "title": "SkillEvolBench: Benchmarking the Evolution from Episodic Experience to Procedural Skills",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "memory-to-skill",
+        "skill-evolution",
+        "benchmark",
+        "经验到技能"
+      ],
+      "arxiv_id": "2605.24117",
+      "title_keywords": [
+        "SkillEvolBench"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "memory-to-skill",
+        "skill-evolution",
+        "benchmark",
+        "经验到技能"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/GRU-Mem_Gated_Recurrent_Memory_for_Long-Context_Reasoning.md",
+      "filename": "GRU-Mem_Gated_Recurrent_Memory_for_Long-Context_Reasoning.md",
+      "short_name": "GRU-Mem_Gated_Recurrent_Memory_for_Long-Context_Reasoning",
+      "path_str": "20_Research/Papers/智能体记忆/GRU-Mem_Gated_Recurrent_Memory_for_Long-Context_Reasoning.md",
+      "title": "GRU-Mem: Gated Recurrent Memory for Long-Context Reasoning",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "长上下文推理",
+        "循环记忆",
+        "门控机制",
+        "GRU-Mem",
+        "MemAgent",
+        "端到端RL",
+        "早退出机制"
+      ],
+      "arxiv_id": "2602.10560",
+      "title_keywords": [
+        "GRU-Mem",
+        "Long-Context"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "长上下文推理",
+        "循环记忆",
+        "门控机制",
+        "GRU-Mem",
+        "MemAgent",
+        "端到端RL",
+        "早退出机制"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/ASPIRE_Agentic_Skills_Discovery_for_Robotics.md",
+      "filename": "ASPIRE_Agentic_Skills_Discovery_for_Robotics.md",
+      "short_name": "ASPIRE_Agentic_Skills_Discovery_for_Robotics",
+      "path_str": "20_Research/Papers/智能体记忆/ASPIRE_Agentic_Skills_Discovery_for_Robotics.md",
+      "title": "ASPIRE: Agentic Skills Discovery for Robotics",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-library",
+        "skill-acquisition",
+        "skill-transfer",
+        "code-as-policy",
+        "robotics",
+        "continual-learning",
+        "技能库",
+        "技能获取"
+      ],
+      "arxiv_id": "2607.00272",
+      "title_keywords": [
+        "ASPIRE"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-library",
+        "skill-acquisition",
+        "skill-transfer",
+        "code-as-policy",
+        "robotics",
+        "continual-learning",
+        "技能库",
+        "技能获取"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/SkillReducer_Optimizing_LLM_Agent_Skills_for_Token_Efficiency.md",
+      "filename": "SkillReducer_Optimizing_LLM_Agent_Skills_for_Token_Efficiency.md",
+      "short_name": "SkillReducer_Optimizing_LLM_Agent_Skills_for_Token_Efficiency",
+      "path_str": "20_Research/Papers/智能体记忆/SkillReducer_Optimizing_LLM_Agent_Skills_for_Token_Efficiency.md",
+      "title": "SkillReducer: Optimizing LLM Agent Skills for Token Efficiency",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-compression",
+        "skill-debloating",
+        "token-efficiency",
+        "routing",
+        "progressive-disclosure",
+        "delta-debugging",
+        "skill-bloat",
+        "技能压缩",
+        "技能库"
+      ],
+      "arxiv_id": "2603.29919",
+      "title_keywords": [
+        "SkillReducer"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-compression",
+        "skill-debloating",
+        "token-efficiency",
+        "routing",
+        "delta-debugging",
+        "skill-bloat",
+        "技能压缩",
+        "技能库"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Danus_Orchestrating_Mathematical_Reasoning_Agents_with_Fact-Graph_Memory.md",
+      "filename": "Danus_Orchestrating_Mathematical_Reasoning_Agents_with_Fact-Graph_Memory.md",
+      "short_name": "Danus_Orchestrating_Mathematical_Reasoning_Agents_with_Fact-Graph_Memory",
+      "path_str": "20_Research/Papers/智能体记忆/Danus_Orchestrating_Mathematical_Reasoning_Agents_with_Fact-Graph_Memory.md",
+      "title": "Danus: Orchestrating Mathematical Reasoning Agents with Fact-Graph Memory",
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "Fact-Graph-Memory",
+        "Multi-Agent-Orchestration",
+        "Mathematical-Reasoning",
+        "Long-Horizon-Reasoning"
+      ],
+      "arxiv_id": "2607.06447",
+      "title_keywords": [
+        "Danus",
+        "Fact-Graph"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "智能体记忆",
+        "Fact-Graph-Memory"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/AgentSkill/MemSkill_Learning_and_Evolving_Memory_Skills_for_Self-Evolving_Agents.md",
+      "filename": "MemSkill_Learning_and_Evolving_Memory_Skills_for_Self-Evolving_Agents.md",
+      "short_name": "MemSkill_Learning_and_Evolving_Memory_Skills_for_Self-Evolving_Agents",
+      "path_str": "20_Research/Papers/AgentSkill/MemSkill_Learning_and_Evolving_Memory_Skills_for_Self-Evolving_Agents.md",
+      "title": "MemSkill: Learning and Evolving Memory Skills for Self-Evolving Agents",
+      "tags": [
+        "论文笔记",
+        "AgentSkill",
+        "memory-skill",
+        "self-evolving-memory",
+        "skill-bank",
+        "skill-evolution",
+        "trace-to-skill",
+        "memory-management"
+      ],
+      "arxiv_id": "2602.02474",
+      "title_keywords": [
+        "MemSkill",
+        "Self-Evolving"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "AgentSkill",
+        "memory-skill",
+        "self-evolving-memory",
+        "skill-bank",
+        "skill-evolution",
+        "trace-to-skill",
+        "memory-management"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/AgentSkill/From_Atomic_Actions_to_SOPs_EvoSOP.md",
+      "filename": "From_Atomic_Actions_to_SOPs_EvoSOP.md",
+      "short_name": "From_Atomic_Actions_to_SOPs_EvoSOP",
+      "path_str": "20_Research/Papers/AgentSkill/From_Atomic_Actions_to_SOPs_EvoSOP.md",
+      "title": "From Atomic Actions to Standard Operating Procedures: Iterative Tool Optimization for Self-Evolving LLM Agents",
+      "tags": [
+        "论文笔记",
+        "AgentSkill",
+        "工具优化",
+        "技能积累",
+        "EvoSOP",
+        "SOP",
+        "工具合成",
+        "非参数学习",
+        "ReAct"
+      ],
+      "arxiv_id": "2607.07321",
+      "title_keywords": [
+        "Self-Evolving"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "AgentSkill",
+        "工具优化",
+        "技能积累",
+        "EvoSOP",
+        "SOP",
+        "工具合成",
+        "非参数学习",
+        "ReAct"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/AgentSkill/MIND-Skill_Quality-Guaranteed_Skill_Generation_via_Multi-Agent_Induction_and_Deduction.md",
+      "filename": "MIND-Skill_Quality-Guaranteed_Skill_Generation_via_Multi-Agent_Induction_and_Deduction.md",
+      "short_name": "MIND-Skill_Quality-Guaranteed_Skill_Generation_via_Multi-Agent_Induction_and_Deduction",
+      "path_str": "20_Research/Papers/AgentSkill/MIND-Skill_Quality-Guaranteed_Skill_Generation_via_Multi-Agent_Induction_and_Deduction.md",
+      "title": "MIND-Skill: Quality-Guaranteed Skill Generation via Multi-Agent Induction and Deduction",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "skill-induction",
+        "skill-deduction",
+        "reconstruction-loss",
+        "TextGrad",
+        "trace-to-skill",
+        "quality-guarantee"
+      ],
+      "arxiv_id": "2605.08670",
+      "title_keywords": [
+        "MIND-Skill",
+        "Quality-Guaranteed",
+        "Multi-Agent"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "skill-induction",
+        "skill-deduction",
+        "reconstruction-loss",
+        "TextGrad",
+        "trace-to-skill",
+        "quality-guarantee"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/AgentSkill/Inducing_Reasoning_Primitives_from_Agent_Traces.md",
+      "filename": "Inducing_Reasoning_Primitives_from_Agent_Traces.md",
+      "short_name": "Inducing_Reasoning_Primitives_from_Agent_Traces",
+      "path_str": "20_Research/Papers/AgentSkill/Inducing_Reasoning_Primitives_from_Agent_Traces.md",
+      "title": "Inducing Reasoning Primitives from Agent Traces",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "技能提炼",
+        "推理原语",
+        "伪工具",
+        "ReAct",
+        "MuSR",
+        "RuleArena",
+        "NatPlan",
+        "单遍归纳"
+      ],
+      "arxiv_id": "2606.02994",
+      "title_keywords": [],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "技能提炼",
+        "推理原语",
+        "伪工具",
+        "ReAct",
+        "MuSR",
+        "RuleArena",
+        "NatPlan",
+        "单遍归纳"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/AgentSkill/SkillDisCo_Distilling_Agent_Traces_into_Reusable_Procedural_Skills.md",
+      "filename": "SkillDisCo_Distilling_Agent_Traces_into_Reusable_Procedural_Skills.md",
+      "short_name": "SkillDisCo_Distilling_Agent_Traces_into_Reusable_Procedural_Skills",
+      "path_str": "20_Research/Papers/AgentSkill/SkillDisCo_Distilling_Agent_Traces_into_Reusable_Procedural_Skills.md",
+      "title": "SKILL-DISCO: Distilling and Compiling Agent Traces into Reusable Procedural Skills",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "技能提炼",
+        "轨迹蒸馏",
+        "程序性记忆",
+        "PFSM",
+        "SkillDisCo",
+        "ALFWorld",
+        "WebArena",
+        "技能编译"
+      ],
+      "arxiv_id": "2606.26669",
+      "title_keywords": [
+        "SKILL-DISCO"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "技能提炼",
+        "轨迹蒸馏",
+        "程序性记忆",
+        "PFSM",
+        "SkillDisCo",
+        "ALFWorld",
+        "WebArena",
+        "技能编译"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/AgentSkill/Skill-Pro_Learning_Reusable_Skills_via_Non-Parametric_PPO.md",
+      "filename": "Skill-Pro_Learning_Reusable_Skills_via_Non-Parametric_PPO.md",
+      "short_name": "Skill-Pro_Learning_Reusable_Skills_via_Non-Parametric_PPO",
+      "path_str": "20_Research/Papers/AgentSkill/Skill-Pro_Learning_Reusable_Skills_via_Non-Parametric_PPO.md",
+      "title": "Skill-Pro: Learning Reusable Skills from Experience via Non-Parametric PPO for LLM Agents",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "程序性记忆",
+        "Skill-MDP",
+        "语义梯度",
+        "PPO-Gate",
+        "非参数优化",
+        "技能进化",
+        "ALFWorld",
+        "TextArena"
+      ],
+      "arxiv_id": "2602.01869",
+      "title_keywords": [
+        "Skill-Pro",
+        "Non-Parametric"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "程序性记忆",
+        "Skill-MDP",
+        "语义梯度",
+        "PPO-Gate",
+        "非参数优化",
+        "技能进化",
+        "ALFWorld",
+        "TextArena"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/AgentSkill/From_Agent_Failures_to_Text_Policies_RulePI.md",
+      "filename": "From_Agent_Failures_to_Text_Policies_RulePI.md",
+      "short_name": "From_Agent_Failures_to_Text_Policies_RulePI",
+      "path_str": "20_Research/Papers/AgentSkill/From_Agent_Failures_to_Text_Policies_RulePI.md",
+      "title": "From Agent Failures to Text Policies: What Works and What Breaks",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "文本策略",
+        "TextGrad",
+        "GEPA",
+        "负面结果",
+        "信用分配",
+        "策略选择",
+        "RulePI",
+        "TextWorldExpress"
+      ],
+      "arxiv_id": "2607.20668",
+      "title_keywords": [],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "文本策略",
+        "TextGrad",
+        "GEPA",
+        "负面结果",
+        "信用分配",
+        "策略选择",
+        "RulePI",
+        "TextWorldExpress"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/AgentSkill/Skill-Alpha_Progressive_Agent_Skill_Generation.md",
+      "filename": "Skill-Alpha_Progressive_Agent_Skill_Generation.md",
+      "short_name": "Skill-Alpha_Progressive_Agent_Skill_Generation",
+      "path_str": "20_Research/Papers/AgentSkill/Skill-Alpha_Progressive_Agent_Skill_Generation.md",
+      "title": "Progressive Agent Skill Generation via Reinforcement Learning (Skill-α)",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "skill-generation",
+        "reinforcement-learning",
+        "rollback-reward",
+        "trace-to-skill",
+        "GRPO",
+        "skill-editing"
+      ],
+      "arxiv_id": "2608.01678",
+      "title_keywords": [],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "skill-generation",
+        "rollback-reward",
+        "trace-to-skill",
+        "GRPO",
+        "skill-editing"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/AgentSkill/TraceCompiler_Mining_and_Compiling_Agent_Traces_into_Workflows.md",
+      "filename": "TraceCompiler_Mining_and_Compiling_Agent_Traces_into_Workflows.md",
+      "short_name": "TraceCompiler_Mining_and_Compiling_Agent_Traces_into_Workflows",
+      "path_str": "20_Research/Papers/AgentSkill/TraceCompiler_Mining_and_Compiling_Agent_Traces_into_Workflows.md",
+      "title": "TraceCompiler: Skill-Guided Mining and Compilation of LLM Agent Traces into Mostly Deterministic Workflows",
+      "tags": [
+        "论文笔记",
+        "AgentSkill",
+        "trace-to-skill",
+        "workflow-compilation",
+        "trace-compiler",
+        "dependency-verification",
+        "process-mining",
+        "provenance",
+        "agent-traces"
+      ],
+      "arxiv_id": "2608.02680",
+      "title_keywords": [
+        "TraceCompiler",
+        "Skill-Guided"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "AgentSkill",
+        "trace-to-skill",
+        "workflow-compilation",
+        "trace-compiler",
+        "process-mining",
+        "provenance",
+        "agent-traces"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/AgentSkill/Trace2Skill_Distill_Trajectory-Local_Lessons_into_Transferable_Agent_Skills.md",
+      "filename": "Trace2Skill_Distill_Trajectory-Local_Lessons_into_Transferable_Agent_Skills.md",
+      "short_name": "Trace2Skill_Distill_Trajectory-Local_Lessons_into_Transferable_Agent_Skills",
+      "path_str": "20_Research/Papers/AgentSkill/Trace2Skill_Distill_Trajectory-Local_Lessons_into_Transferable_Agent_Skills.md",
+      "title": "Trace2Skill: Distill Trajectory-Local Lessons into Transferable Agent Skills",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "L2-Skill进化",
+        "Trace2Skill",
+        "Trajectory-Distillation",
+        "SKILL-md"
+      ],
+      "arxiv_id": "2603.25158",
+      "title_keywords": [
+        "Trace2Skill",
+        "Trajectory-Local"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "L2-Skill进化",
+        "Trace2Skill",
+        "SKILL-md"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/Harness自进化/HarnessCompass_Guiding_Automatic_Harness_Evolution_toward_Generalizable_and_Effective_Agent_Harnesses.md",
+      "filename": "HarnessCompass_Guiding_Automatic_Harness_Evolution_toward_Generalizable_and_Effective_Agent_Harnesses.md",
+      "short_name": "HarnessCompass_Guiding_Automatic_Harness_Evolution_toward_Generalizable_and_Effective_Agent_Harnesses",
+      "path_str": "20_Research/Papers/Harness自进化/HarnessCompass_Guiding_Automatic_Harness_Evolution_toward_Generalizable_and_Effective_Agent_Harnesses.md",
+      "title": "HarnessCompass: Guiding Automatic Harness Evolution toward Generalizable and Effective Agent Harnesses",
+      "tags": [
+        "论文笔记",
+        "Harness自进化",
+        "自动Harness进化",
+        "约束进化",
+        "泛化性",
+        "SWE-bench"
+      ],
+      "arxiv_id": "2608.01918",
+      "title_keywords": [
+        "HarnessCompass"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "Harness自进化",
+        "自动Harness进化",
+        "约束进化",
+        "泛化性",
+        "SWE-bench"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/Harness自进化/Don't_Blame_the_Large_Language_Model_How_Agent_Harness_Evolution_Shapes_Coding_Agent_Quality.md",
+      "filename": "Don't_Blame_the_Large_Language_Model_How_Agent_Harness_Evolution_Shapes_Coding_Agent_Quality.md",
+      "short_name": "Don't_Blame_the_Large_Language_Model_How_Agent_Harness_Evolution_Shapes_Coding_Agent_Quality",
+      "path_str": "20_Research/Papers/Harness自进化/Don't_Blame_the_Large_Language_Model_How_Agent_Harness_Evolution_Shapes_Coding_Agent_Quality.md",
+      "title": "Don't Blame the Large Language Model: How Agent Harness Evolution Shapes Coding Agent Quality",
+      "tags": [
+        "论文笔记",
+        "Harness自进化",
+        "Agent-Harness",
+        "Coding-Agent",
+        "SWE-bench",
+        "软件演化",
+        "经验研究"
+      ],
+      "arxiv_id": "2607.03691",
+      "title_keywords": [],
+      "tag_keywords": [
+        "论文笔记",
+        "Harness自进化",
+        "Agent-Harness",
+        "Coding-Agent",
+        "SWE-bench",
+        "软件演化",
+        "经验研究"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/FlyRoute_Self-Evolving_Agent_Profiling_via_Data_Flywheel_for_Adaptive_Task_Routing.md",
+      "filename": "FlyRoute_Self-Evolving_Agent_Profiling_via_Data_Flywheel_for_Adaptive_Task_Routing.md",
+      "short_name": "FlyRoute_Self-Evolving_Agent_Profiling_via_Data_Flywheel_for_Adaptive_Task_Routing",
+      "path_str": "20_Research/Papers/自进化智能体/FlyRoute_Self-Evolving_Agent_Profiling_via_Data_Flywheel_for_Adaptive_Task_Routing.md",
+      "title": "FlyRoute: Self-Evolving Agent Profiling via Data Flywheel for Adaptive Task Routing",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "Agent-Routing",
+        "Data-Flywheel",
+        "Continual-Profiling"
+      ],
+      "arxiv_id": "2605.22057",
+      "title_keywords": [
+        "FlyRoute",
+        "Self-Evolving"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "Agent-Routing",
+        "Data-Flywheel",
+        "Continual-Profiling"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/Agentic_Harness_Engineering_AHE.md",
+      "filename": "Agentic_Harness_Engineering_AHE.md",
+      "short_name": "Agentic_Harness_Engineering_AHE",
+      "path_str": "20_Research/Papers/自进化智能体/Agentic_Harness_Engineering_AHE.md",
+      "title": "Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "L4-Harness",
+        "Observability-Driven",
+        "Co-Evolution",
+        "Coding-Agent"
+      ],
+      "arxiv_id": "2604.25850",
+      "title_keywords": [
+        "Observability-Driven",
+        "Coding-Agent"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "L4-Harness",
+        "Observability-Driven",
+        "Co-Evolution",
+        "Coding-Agent"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/Self-Modifying_Lean_Proof_Agents_with_Verifier-Grounded_Benchmark_Coevolution.md",
+      "filename": "Self-Modifying_Lean_Proof_Agents_with_Verifier-Grounded_Benchmark_Coevolution.md",
+      "short_name": "Self-Modifying_Lean_Proof_Agents_with_Verifier-Grounded_Benchmark_Coevolution",
+      "path_str": "20_Research/Papers/自进化智能体/Self-Modifying_Lean_Proof_Agents_with_Verifier-Grounded_Benchmark_Coevolution.md",
+      "title": "Self-Modifying Lean Proof Agents with Verifier-Grounded Benchmark Coevolution",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "Lean-Proof-Agent",
+        "Self-Modifying",
+        "Benchmark-Coevolution",
+        "Verifier-Grounded",
+        "Automatic-Curriculum",
+        "Mutable-Workspace"
+      ],
+      "arxiv_id": "2607.17352",
+      "title_keywords": [
+        "Self-Modifying",
+        "Verifier-Grounded"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "Lean-Proof-Agent",
+        "Self-Modifying",
+        "Verifier-Grounded",
+        "Automatic-Curriculum",
+        "Mutable-Workspace"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/Living-Harness_Is_an_Interactive-Agent_Evolver.md",
+      "filename": "Living-Harness_Is_an_Interactive-Agent_Evolver.md",
+      "short_name": "Living-Harness_Is_an_Interactive-Agent_Evolver",
+      "path_str": "20_Research/Papers/自进化智能体/Living-Harness_Is_an_Interactive-Agent_Evolver.md",
+      "title": "Living-Harness Is an Interactive-Agent Evolver",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "Self-Evolving",
+        "Harness",
+        "Episodic-Memory",
+        "State-Graph",
+        "Procedural-Repair"
+      ],
+      "arxiv_id": "2607.26598",
+      "title_keywords": [
+        "Living-Harness",
+        "Interactive-Agent"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "Self-Evolving",
+        "Harness",
+        "Episodic-Memory",
+        "State-Graph",
+        "Procedural-Repair"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/Automated_Design_of_Agentic_Systems_(ADAS).md",
+      "filename": "Automated_Design_of_Agentic_Systems_(ADAS).md",
+      "short_name": "Automated_Design_of_Agentic_Systems_(ADAS)",
+      "path_str": "20_Research/Papers/自进化智能体/Automated_Design_of_Agentic_Systems_(ADAS).md",
+      "title": "Automated Design of Agentic Systems (ADAS)",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "L3-工作流搜索",
+        "Agent-设计进化",
+        "Meta-Agent-Search",
+        "代码化工作流"
+      ],
+      "arxiv_id": "2408.08435",
+      "title_keywords": [],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "L3-工作流搜索",
+        "Agent-设计进化",
+        "Meta-Agent-Search",
+        "代码化工作流"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/Darwin_Gödel_Machine_Open-Ended_Evolution_of_Self-Improving_Agents.md",
+      "filename": "Darwin_Gödel_Machine_Open-Ended_Evolution_of_Self-Improving_Agents.md",
+      "short_name": "Darwin_Gödel_Machine_Open-Ended_Evolution_of_Self-Improving_Agents",
+      "path_str": "20_Research/Papers/自进化智能体/Darwin_Gödel_Machine_Open-Ended_Evolution_of_Self-Improving_Agents.md",
+      "title": "Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "递归自修改",
+        "L4-Harness",
+        "Open-Ended",
+        "Darwinian-Evolution",
+        "Self-Improving",
+        "Gödel-Machine",
+        "SWE-bench",
+        "Polyglot"
+      ],
+      "arxiv_id": "2505.22954",
+      "title_keywords": [
+        "Darwin Gödel Machine",
+        "Open-Ended",
+        "Self-Improving"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "递归自修改",
+        "L4-Harness",
+        "Open-Ended",
+        "Darwinian-Evolution",
+        "Self-Improving",
+        "Gödel-Machine",
+        "SWE-bench",
+        "Polyglot"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/Self-Evolving_Agents_with_Anytime-Valid_Certificates.md",
+      "filename": "Self-Evolving_Agents_with_Anytime-Valid_Certificates.md",
+      "short_name": "Self-Evolving_Agents_with_Anytime-Valid_Certificates",
+      "path_str": "20_Research/Papers/自进化智能体/Self-Evolving_Agents_with_Anytime-Valid_Certificates.md",
+      "title": "Self-Evolving Agents with Anytime-Valid Certificates",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "anytime-valid",
+        "统计门控",
+        "冻结基座",
+        "SEA"
+      ],
+      "arxiv_id": "2607.00871",
+      "title_keywords": [
+        "Self-Evolving",
+        "Anytime-Valid"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "anytime-valid",
+        "统计门控",
+        "冻结基座",
+        "SEA"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/Rethinking_Self-Evolving_Agent_Skills_Feedback_Dynamics.md",
+      "filename": "Rethinking_Self-Evolving_Agent_Skills_Feedback_Dynamics.md",
+      "short_name": "Rethinking_Self-Evolving_Agent_Skills_Feedback_Dynamics",
+      "path_str": "20_Research/Papers/自进化智能体/Rethinking_Self-Evolving_Agent_Skills_Feedback_Dynamics.md",
+      "title": "Rethinking Self-Evolving Agent Skills: Feedback Dynamics over Multiple Rounds",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "Skill-Self-Evolution",
+        "Feedback-Dynamics",
+        "Controlled-Evaluation",
+        "Skill-Revision",
+        "Success-only",
+        "Fail-only",
+        "Validation-Filtered-Search",
+        "Test-Time-Scaling"
+      ],
+      "arxiv_id": "2608.02636",
+      "title_keywords": [
+        "Self-Evolving"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "Skill-Self-Evolution",
+        "Feedback-Dynamics",
+        "Skill-Revision",
+        "Success-only",
+        "Fail-only",
+        "Test-Time-Scaling"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/SKILL-KD_Contrastive_Skill_Distillation_for_LLM_Agents.md",
+      "filename": "SKILL-KD_Contrastive_Skill_Distillation_for_LLM_Agents.md",
+      "short_name": "SKILL-KD_Contrastive_Skill_Distillation_for_LLM_Agents",
+      "path_str": "20_Research/Papers/自进化智能体/SKILL-KD_Contrastive_Skill_Distillation_for_LLM_Agents.md",
+      "title": "SKILL-KD: Contrastive Skill Distillation for LLM Agents",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "Skill-Distillation",
+        "Knowledge-Distillation",
+        "Contrastive-Learning",
+        "Teacher-Student",
+        "Drift-Aware",
+        "Skill-Consolidation",
+        "Adaptive-Search"
+      ],
+      "arxiv_id": "2607.28048",
+      "title_keywords": [
+        "SKILL-KD"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "Skill-Distillation",
+        "Contrastive-Learning",
+        "Teacher-Student",
+        "Drift-Aware",
+        "Skill-Consolidation",
+        "Adaptive-Search"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/When_Experience_Becomes_Instruction_Trajectory_Poisoning_in_Self-Evolving_Agent_Skill_Systems.md",
+      "filename": "When_Experience_Becomes_Instruction_Trajectory_Poisoning_in_Self-Evolving_Agent_Skill_Systems.md",
+      "short_name": "When_Experience_Becomes_Instruction_Trajectory_Poisoning_in_Self-Evolving_Agent_Skill_Systems",
+      "path_str": "20_Research/Papers/自进化智能体/When_Experience_Becomes_Instruction_Trajectory_Poisoning_in_Self-Evolving_Agent_Skill_Systems.md",
+      "title": "When Experience Becomes Instruction: Trajectory Poisoning in Self-Evolving Agent Skill Systems",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "Skill-Poisoning",
+        "Trajectory-Attack",
+        "Evidence-Promotion",
+        "Security-Boundary",
+        "Skill-Governance",
+        "Self-Evolution",
+        "Machine-UNLearning-Defense"
+      ],
+      "arxiv_id": "2608.05563",
+      "title_keywords": [
+        "Self-Evolving"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "Skill-Poisoning",
+        "Trajectory-Attack",
+        "Evidence-Promotion",
+        "Security-Boundary",
+        "Skill-Governance",
+        "Self-Evolution"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/AREX_Towards_a_Recursively_Self-Improving_Agent_for_Deep_Research.md",
+      "filename": "AREX_Towards_a_Recursively_Self-Improving_Agent_for_Deep_Research.md",
+      "short_name": "AREX_Towards_a_Recursively_Self-Improving_Agent_for_Deep_Research",
+      "path_str": "20_Research/Papers/自进化智能体/AREX_Towards_a_Recursively_Self-Improving_Agent_for_Deep_Research.md",
+      "title": "AREX: Towards a Recursively Self-Improving Agent for Deep Research",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "Recursive-Self-Improvement",
+        "Deep-Research",
+        "Discovery-Verification-Asymmetry",
+        "Context-Update",
+        "Long-Horizon-RL",
+        "Key-Step"
+      ],
+      "arxiv_id": "2607.21461",
+      "title_keywords": [
+        "AREX",
+        "Self-Improving"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "Deep-Research",
+        "Context-Update",
+        "Long-Horizon-RL",
+        "Key-Step"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/Autogenesis_Protocol_AGP.md",
+      "filename": "Autogenesis_Protocol_AGP.md",
+      "short_name": "Autogenesis_Protocol_AGP",
+      "path_str": "20_Research/Papers/自进化智能体/Autogenesis_Protocol_AGP.md",
+      "title": "Autogenesis: A Self-Evolving Agent Protocol",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "L4-Harness",
+        "Protocol",
+        "RSPL",
+        "SEPL",
+        "Closed-Loop-Evolution",
+        "Self-Evolution"
+      ],
+      "arxiv_id": "2604.15034",
+      "title_keywords": [
+        "Autogenesis",
+        "Self-Evolving"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "L4-Harness",
+        "Protocol",
+        "RSPL",
+        "SEPL",
+        "Self-Evolution"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/Voyager_An_Open-Ended_Embodied_Agent_with_Large_Language_Models.md",
+      "filename": "Voyager_An_Open-Ended_Embodied_Agent_with_Large_Language_Models.md",
+      "short_name": "Voyager_An_Open-Ended_Embodied_Agent_with_Large_Language_Models",
+      "path_str": "20_Research/Papers/自进化智能体/Voyager_An_Open-Ended_Embodied_Agent_with_Large_Language_Models.md",
+      "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "LLM-Agent",
+        "skill-library",
+        "open-ended",
+        "lifelong-learning",
+        "Minecraft"
+      ],
+      "arxiv_id": "2305.16291",
+      "title_keywords": [
+        "Voyager",
+        "Open-Ended"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "LLM-Agent",
+        "skill-library",
+        "open-ended",
+        "lifelong-learning",
+        "Minecraft"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/Knowledge-Centric_Self-Improvement.md",
+      "filename": "Knowledge-Centric_Self-Improvement.md",
+      "short_name": "Knowledge-Centric_Self-Improvement",
+      "path_str": "20_Research/Papers/自进化智能体/Knowledge-Centric_Self-Improvement.md",
+      "title": "Knowledge-Centric Self-Improvement",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "Knowledge-Centric",
+        "Knowledge-Base",
+        "Forum-Distillation",
+        "Disposable-Agent",
+        "Cross-LLM-Transfer"
+      ],
+      "arxiv_id": "2607.19592",
+      "title_keywords": [
+        "Knowledge-Centric",
+        "Self-Improvement"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "Knowledge-Centric",
+        "Knowledge-Base",
+        "Forum-Distillation",
+        "Disposable-Agent",
+        "Cross-LLM-Transfer"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/SciToolAgent-Evo_An_Ontology-Aware_Self-Evolving_Agent_for_Open-World_Scientific_Tool_Acquisition.md",
+      "filename": "SciToolAgent-Evo_An_Ontology-Aware_Self-Evolving_Agent_for_Open-World_Scientific_Tool_Acquisition.md",
+      "short_name": "SciToolAgent-Evo_An_Ontology-Aware_Self-Evolving_Agent_for_Open-World_Scientific_Tool_Acquisition",
+      "path_str": "20_Research/Papers/自进化智能体/SciToolAgent-Evo_An_Ontology-Aware_Self-Evolving_Agent_for_Open-World_Scientific_Tool_Acquisition.md",
+      "title": "SciToolAgent-Evo: An Ontology-Aware Self-Evolving Agent for Open-World Scientific Tool Acquisition",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "工具获取",
+        "本体驱动",
+        "探索-利用平衡"
+      ],
+      "arxiv_id": "2607.28692",
+      "title_keywords": [
+        "SciToolAgent-Evo",
+        "Ontology-Aware",
+        "Self-Evolving",
+        "Open-World"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "工具获取",
+        "本体驱动",
+        "探索-利用平衡"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/SkillMentor_LLM_Agent_Self-Evolution_via_Learning_Blind-Spot_Diagnosis.md",
+      "filename": "SkillMentor_LLM_Agent_Self-Evolution_via_Learning_Blind-Spot_Diagnosis.md",
+      "short_name": "SkillMentor_LLM_Agent_Self-Evolution_via_Learning_Blind-Spot_Diagnosis",
+      "path_str": "20_Research/Papers/自进化智能体/SkillMentor_LLM_Agent_Self-Evolution_via_Learning_Blind-Spot_Diagnosis.md",
+      "title": "SkillMentor: LLM Agent Self-Evolution via Learning Blind-Spot Diagnosis",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "盲点诊断",
+        "RL训练",
+        "SkillMentor"
+      ],
+      "arxiv_id": "2607.27360",
+      "title_keywords": [
+        "SkillMentor",
+        "Self-Evolution",
+        "Blind-Spot"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "盲点诊断",
+        "RL训练",
+        "SkillMentor"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/AFlow_Automating_Agentic_Workflow_Generation.md",
+      "filename": "AFlow_Automating_Agentic_Workflow_Generation.md",
+      "short_name": "AFlow_Automating_Agentic_Workflow_Generation",
+      "path_str": "20_Research/Papers/自进化智能体/AFlow_Automating_Agentic_Workflow_Generation.md",
+      "title": "AFlow: Automating Agentic Workflow Generation",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "L3-工作流搜索",
+        "Agent-设计进化",
+        "MCTS",
+        "代码化工作流",
+        "AFlow"
+      ],
+      "arxiv_id": "2410.10762",
+      "title_keywords": [
+        "AFlow"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "L3-工作流搜索",
+        "Agent-设计进化",
+        "MCTS",
+        "代码化工作流",
+        "AFlow"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/Rethinking_the_Evaluation_of_Harness_Evolution_for_Agents.md",
+      "filename": "Rethinking_the_Evaluation_of_Harness_Evolution_for_Agents.md",
+      "short_name": "Rethinking_the_Evaluation_of_Harness_Evolution_for_Agents",
+      "path_str": "20_Research/Papers/自进化智能体/Rethinking_the_Evaluation_of_Harness_Evolution_for_Agents.md",
+      "title": "Rethinking the Evaluation of Harness Evolution for Agents",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "Harness-Evolution",
+        "Test-Time-Scaling",
+        "评测协议",
+        "L4-Harness自进化"
+      ],
+      "arxiv_id": "2607.12227",
+      "title_keywords": [],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "Harness-Evolution",
+        "Test-Time-Scaling",
+        "评测协议",
+        "L4-Harness自进化"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/SigLeak_Inferring_Proprietary_Skills_from_Execution_Trajectories.md",
+      "filename": "SigLeak_Inferring_Proprietary_Skills_from_Execution_Trajectories.md",
+      "short_name": "SigLeak_Inferring_Proprietary_Skills_from_Execution_Trajectories",
+      "path_str": "20_Research/Papers/自进化智能体/SigLeak_Inferring_Proprietary_Skills_from_Execution_Trajectories.md",
+      "title": "Agent Skills Matter: Inferring Proprietary Skills from Execution Trajectories (SigLeak)",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "skill-leakage",
+        "trace-to-skill",
+        "skill-reconstruction",
+        "black-box",
+        "behavioral-side-channel",
+        "contrastive-trajectory"
+      ],
+      "arxiv_id": "2607.25560",
+      "title_keywords": [
+        "Agent Skills Matter"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "skill-leakage",
+        "trace-to-skill",
+        "skill-reconstruction",
+        "black-box"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/SkillOpt-Lite_Better_and_Faster_Agent_Self-evolution.md",
+      "filename": "SkillOpt-Lite_Better_and_Faster_Agent_Self-evolution.md",
+      "short_name": "SkillOpt-Lite_Better_and_Faster_Agent_Self-evolution",
+      "path_str": "20_Research/Papers/自进化智能体/SkillOpt-Lite_Better_and_Faster_Agent_Self-evolution.md",
+      "title": "SkillOpt-Lite: Better and Faster Agent Self-evolution via One Line of Vibe",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "零阶优化",
+        "PAC-Learning",
+        "最小可行流水线",
+        "SkillOpt",
+        "HarnessOpt",
+        "减法研究"
+      ],
+      "arxiv_id": "2607.03451",
+      "title_keywords": [
+        "SkillOpt-Lite"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "零阶优化",
+        "PAC-Learning",
+        "最小可行流水线",
+        "SkillOpt",
+        "HarnessOpt",
+        "减法研究"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/The_Blind_Curator_How_a_Biased_Judge_Silently_Disables_Skill_Retirement_in_Self-Evolving_Agents.md",
+      "filename": "The_Blind_Curator_How_a_Biased_Judge_Silently_Disables_Skill_Retirement_in_Self-Evolving_Agents.md",
+      "short_name": "The_Blind_Curator_How_a_Biased_Judge_Silently_Disables_Skill_Retirement_in_Self-Evolving_Agents",
+      "path_str": "20_Research/Papers/自进化智能体/The_Blind_Curator_How_a_Biased_Judge_Silently_Disables_Skill_Retirement_in_Self-Evolving_Agents.md",
+      "title": "The Blind Curator: How a Biased Judge Silently Disables Skill Retirement in Self-Evolving Agents",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "Skill-Retirement",
+        "LLM-as-Judge",
+        "False-Pass-Bias",
+        "Library-Drift",
+        "Ratchet",
+        "Behavioral-Safety"
+      ],
+      "arxiv_id": "2607.07436",
+      "title_keywords": [
+        "The Blind Curator",
+        "Self-Evolving"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "Skill-Retirement",
+        "LLM-as-Judge",
+        "False-Pass-Bias",
+        "Library-Drift",
+        "Ratchet",
+        "Behavioral-Safety"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/Towards_Long-Horizon_Agents_A_Survey.md",
+      "filename": "Towards_Long-Horizon_Agents_A_Survey.md",
+      "short_name": "Towards_Long-Horizon_Agents_A_Survey",
+      "path_str": "20_Research/Papers/自进化智能体/Towards_Long-Horizon_Agents_A_Survey.md",
+      "title": "Towards_Long-Horizon_Agents_A_Survey",
+      "tags": [
+        "论文",
+        "综述",
+        "自进化智能体",
+        "长时程Agent",
+        "Harness",
+        "验证"
+      ],
+      "arxiv_id": "",
+      "title_keywords": [],
+      "tag_keywords": [
+        "自进化智能体",
+        "长时程Agent",
+        "Harness"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/AgentStream_How_Well_Do_Self-Evolving_LLM_Agents_Perform_Under_Streaming_Tasks.md",
+      "filename": "AgentStream_How_Well_Do_Self-Evolving_LLM_Agents_Perform_Under_Streaming_Tasks.md",
+      "short_name": "AgentStream_How_Well_Do_Self-Evolving_LLM_Agents_Perform_Under_Streaming_Tasks",
+      "path_str": "20_Research/Papers/自进化智能体/AgentStream_How_Well_Do_Self-Evolving_LLM_Agents_Perform_Under_Streaming_Tasks.md",
+      "title": "AgentStream: How Well Do Self-Evolving LLM Agents Perform Under Streaming Tasks?",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "自进化评测",
+        "流式任务",
+        "跨域迁移"
+      ],
+      "arxiv_id": "2608.00155",
+      "title_keywords": [
+        "AgentStream",
+        "Self-Evolving"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "自进化评测",
+        "流式任务",
+        "跨域迁移"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/SAF-OPD_Stable_Advantage_Fusion_for_On-Policy_Distillation.md",
+      "filename": "SAF-OPD_Stable_Advantage_Fusion_for_On-Policy_Distillation.md",
+      "short_name": "SAF-OPD_Stable_Advantage_Fusion_for_On-Policy_Distillation",
+      "path_str": "20_Research/Papers/自进化智能体/SAF-OPD_Stable_Advantage_Fusion_for_On-Policy_Distillation.md",
+      "title": "SAF-OPD: Stable Advantage Fusion for On-Policy Distillation",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "强化学习",
+        "知识蒸馏",
+        "优势融合",
+        "训练稳定性"
+      ],
+      "arxiv_id": "2607.29209",
+      "title_keywords": [
+        "SAF-OPD",
+        "On-Policy"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "强化学习",
+        "知识蒸馏",
+        "优势融合",
+        "训练稳定性"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/RoMeRL_Balancing_Feedback_Coverage_and_the_Memory-Reward_Trap_in_Self-Evolving_Agent_Memory_via_Reduced-Order_Utility_States.md",
+      "filename": "RoMeRL_Balancing_Feedback_Coverage_and_the_Memory-Reward_Trap_in_Self-Evolving_Agent_Memory_via_Reduced-Order_Utility_States.md",
+      "short_name": "RoMeRL_Balancing_Feedback_Coverage_and_the_Memory-Reward_Trap_in_Self-Evolving_Agent_Memory_via_Reduced-Order_Utility_States",
+      "path_str": "20_Research/Papers/自进化智能体/RoMeRL_Balancing_Feedback_Coverage_and_the_Memory-Reward_Trap_in_Self-Evolving_Agent_Memory_via_Reduced-Order_Utility_States.md",
+      "title": "RoMeRL: Balancing Feedback Coverage and the Memory-Reward Trap in Self-Evolving Agent Memory via Reduced-Order Utility States",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "记忆系统",
+        "强化学习",
+        "记忆-奖励陷阱"
+      ],
+      "arxiv_id": "2608.02508",
+      "title_keywords": [
+        "RoMeRL",
+        "Memory-Reward",
+        "Self-Evolving",
+        "Reduced-Order"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "记忆系统",
+        "强化学习",
+        "记忆-奖励陷阱"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/Agent_Skill_Evaluation_and_Evolution_Frameworks_and_Benchmarks.md",
+      "filename": "Agent_Skill_Evaluation_and_Evolution_Frameworks_and_Benchmarks.md",
+      "short_name": "Agent_Skill_Evaluation_and_Evolution_Frameworks_and_Benchmarks",
+      "path_str": "20_Research/Papers/自进化智能体/Agent_Skill_Evaluation_and_Evolution_Frameworks_and_Benchmarks.md",
+      "title": "Agent_Skill_Evaluation_and_Evolution_Frameworks_and_Benchmarks",
+      "tags": [
+        "论文",
+        "综述",
+        "自进化智能体",
+        "L2-Skill进化",
+        "技能库",
+        "评估"
+      ],
+      "arxiv_id": "2606.11435",
+      "title_keywords": [],
+      "tag_keywords": [
+        "自进化智能体",
+        "L2-Skill进化",
+        "技能库"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/Who_Grades_the_Grader_Co-Evolving_Evaluation_Metrics_and_Skills_for_Self-Improving_LLM_Agents.md",
+      "filename": "Who_Grades_the_Grader_Co-Evolving_Evaluation_Metrics_and_Skills_for_Self-Improving_LLM_Agents.md",
+      "short_name": "Who_Grades_the_Grader_Co-Evolving_Evaluation_Metrics_and_Skills_for_Self-Improving_LLM_Agents",
+      "path_str": "20_Research/Papers/自进化智能体/Who_Grades_the_Grader_Co-Evolving_Evaluation_Metrics_and_Skills_for_Self-Improving_LLM_Agents.md",
+      "title": "Who Grades the Grader? Co-Evolving Evaluation Metrics and Skills for Self-Improving LLM Agents",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "评价指标进化",
+        "Double-Ratchet",
+        "安全对齐"
+      ],
+      "arxiv_id": "2607.12790",
+      "title_keywords": [
+        "Co-Evolving",
+        "Self-Improving"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "评价指标进化",
+        "Double-Ratchet",
+        "安全对齐"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/EvoAgentBench_Benchmarking_Agent_Self-Evolution_via_Ability_Transfer.md",
+      "filename": "EvoAgentBench_Benchmarking_Agent_Self-Evolution_via_Ability_Transfer.md",
+      "short_name": "EvoAgentBench_Benchmarking_Agent_Self-Evolution_via_Ability_Transfer",
+      "path_str": "20_Research/Papers/自进化智能体/EvoAgentBench_Benchmarking_Agent_Self-Evolution_via_Ability_Transfer.md",
+      "title": "EvoAgentBench: Benchmarking Agent Self-Evolution via Ability Transfer",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "Benchmark",
+        "Ability-Transfer",
+        "Skill-Transfer",
+        "Self-Evolution",
+        "Procedure-Reuse"
+      ],
+      "arxiv_id": "2607.05202",
+      "title_keywords": [
+        "EvoAgentBench",
+        "Self-Evolution"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "Benchmark",
+        "Ability-Transfer",
+        "Skill-Transfer",
+        "Self-Evolution",
+        "Procedure-Reuse"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/SkillRise_Agentic_Reinforcement_Learning_for_Cross-Task_Skill_Evolution.md",
+      "filename": "SkillRise_Agentic_Reinforcement_Learning_for_Cross-Task_Skill_Evolution.md",
+      "short_name": "SkillRise_Agentic_Reinforcement_Learning_for_Cross-Task_Skill_Evolution",
+      "path_str": "20_Research/Papers/自进化智能体/SkillRise_Agentic_Reinforcement_Learning_for_Cross-Task_Skill_Evolution.md",
+      "title": "SkillRise: Agentic Reinforcement Learning for Cross-Task Skill Evolution",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "技能进化",
+        "跨任务迁移",
+        "强化学习",
+        "技能文档"
+      ],
+      "arxiv_id": "2607.26784",
+      "title_keywords": [
+        "SkillRise",
+        "Cross-Task"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "技能进化",
+        "跨任务迁移",
+        "强化学习",
+        "技能文档"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/A-SR_Self-Evolving_Agentic_LLMs_for_Symbolic_Regression_via_Hierarchical_Coordination.md",
+      "filename": "A-SR_Self-Evolving_Agentic_LLMs_for_Symbolic_Regression_via_Hierarchical_Coordination.md",
+      "short_name": "A-SR_Self-Evolving_Agentic_LLMs_for_Symbolic_Regression_via_Hierarchical_Coordination",
+      "path_str": "20_Research/Papers/自进化智能体/A-SR_Self-Evolving_Agentic_LLMs_for_Symbolic_Regression_via_Hierarchical_Coordination.md",
+      "title": "A-SR: Self-Evolving Agentic LLMs for Symbolic Regression via Hierarchical Coordination",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "符号回归",
+        "多智能体协调",
+        "过程记忆"
+      ],
+      "arxiv_id": "2608.04872",
+      "title_keywords": [
+        "A-SR",
+        "Self-Evolving"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "符号回归",
+        "多智能体协调",
+        "过程记忆"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/KnowAct-GUIClaw_Self-Evolving_Memory_and_Skill_GUI_Assistant.md",
+      "filename": "KnowAct-GUIClaw_Self-Evolving_Memory_and_Skill_GUI_Assistant.md",
+      "short_name": "KnowAct-GUIClaw_Self-Evolving_Memory_and_Skill_GUI_Assistant",
+      "path_str": "20_Research/Papers/自进化智能体/KnowAct-GUIClaw_Self-Evolving_Memory_and_Skill_GUI_Assistant.md",
+      "title": "KnowAct-GUIClaw: Know Deeply, Act Perfectly, Personal GUI Assistant with Self-Evolving Memory and Skill",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "GUI-Agent",
+        "Self-Evolving-Skill",
+        "Experience-Memory",
+        "Host-Executor",
+        "Know-Route-Act-Reflect"
+      ],
+      "arxiv_id": "2607.12625",
+      "title_keywords": [
+        "KnowAct-GUIClaw",
+        "Self-Evolving"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "GUI-Agent",
+        "Self-Evolving-Skill",
+        "Experience-Memory",
+        "Host-Executor"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/When_Self-Evolution_Backfires_Pre-Commit_Gating_against_Skill_Contamination.md",
+      "filename": "When_Self-Evolution_Backfires_Pre-Commit_Gating_against_Skill_Contamination.md",
+      "short_name": "When_Self-Evolution_Backfires_Pre-Commit_Gating_against_Skill_Contamination",
+      "path_str": "20_Research/Papers/自进化智能体/When_Self-Evolution_Backfires_Pre-Commit_Gating_against_Skill_Contamination.md",
+      "title": "When Self-Evolution Backfires: Pre-Commit Gating against Skill Contamination in LLM Agents",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "Skill-Contamination",
+        "Pre-Commit-Gating",
+        "Verifier-as-Gatekeeper",
+        "Skill-Admission",
+        "Skill-Governance",
+        "Self-Evolution",
+        "Submodular-Selection",
+        "Irreversibility"
+      ],
+      "arxiv_id": "2608.05810",
+      "title_keywords": [
+        "Self-Evolution",
+        "Pre-Commit"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "Skill-Contamination",
+        "Pre-Commit-Gating",
+        "Skill-Admission",
+        "Skill-Governance",
+        "Self-Evolution",
+        "Submodular-Selection",
+        "Irreversibility"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/The_Red_Queen_Gödel_Machine_Co-Evolving_Agents_and_Their_Evaluators.md",
+      "filename": "The_Red_Queen_Gödel_Machine_Co-Evolving_Agents_and_Their_Evaluators.md",
+      "short_name": "The_Red_Queen_Gödel_Machine_Co-Evolving_Agents_and_Their_Evaluators",
+      "path_str": "20_Research/Papers/自进化智能体/The_Red_Queen_Gödel_Machine_Co-Evolving_Agents_and_Their_Evaluators.md",
+      "title": "The Red Queen Gödel Machine: Co-Evolving Agents and Their Evaluators",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "递归自我改进",
+        "协同进化",
+        "Gödel-Machine",
+        "学习型评估器"
+      ],
+      "arxiv_id": "2606.26294",
+      "title_keywords": [
+        "Co-Evolving"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "递归自我改进",
+        "协同进化",
+        "Gödel-Machine",
+        "学习型评估器"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/Self-Taught_Optimizer_(STOP).md",
+      "filename": "Self-Taught_Optimizer_(STOP).md",
+      "short_name": "Self-Taught_Optimizer_(STOP)",
+      "path_str": "20_Research/Papers/自进化智能体/Self-Taught_Optimizer_(STOP).md",
+      "title": "Self-Taught Optimizer (STOP): Recursively Self-Improving Code Generation",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "L5-Meta-Evolution",
+        "Recursive-Self-Improvement",
+        "Scaffolding",
+        "Code-Generation",
+        "GPT-4"
+      ],
+      "arxiv_id": "2310.02304",
+      "title_keywords": [
+        "Self-Taught",
+        "Self-Improving"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "L5-Meta-Evolution",
+        "Scaffolding",
+        "Code-Generation",
+        "GPT-4"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/Self-Improving_Agents_in_the_Era_of_Experience_A_Survey_of_Self-_to_Meta-Evolution.md",
+      "filename": "Self-Improving_Agents_in_the_Era_of_Experience_A_Survey_of_Self-_to_Meta-Evolution.md",
+      "short_name": "Self-Improving_Agents_in_the_Era_of_Experience_A_Survey_of_Self-_to_Meta-Evolution",
+      "path_str": "20_Research/Papers/自进化智能体/Self-Improving_Agents_in_the_Era_of_Experience_A_Survey_of_Self-_to_Meta-Evolution.md",
+      "title": "Self-Improving Agents in the Era of Experience: A Survey of Self- to Meta-Evolution",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "Agent-Self-Improvement",
+        "Harness",
+        "Experience-Driven",
+        "Meta-Evolution",
+        "Survey"
+      ],
+      "arxiv_id": "",
+      "title_keywords": [
+        "Self-Improving",
+        "Meta-Evolution"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "Harness",
+        "Experience-Driven",
+        "Meta-Evolution",
+        "Survey"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/Library_Drift_Diagnosing_and_Fixing_a_Silent_Failure_Mode_in_Self-Evolving_LLM_Skill_Libraries.md",
+      "filename": "Library_Drift_Diagnosing_and_Fixing_a_Silent_Failure_Mode_in_Self-Evolving_LLM_Skill_Libraries.md",
+      "short_name": "Library_Drift_Diagnosing_and_Fixing_a_Silent_Failure_Mode_in_Self-Evolving_LLM_Skill_Libraries",
+      "path_str": "20_Research/Papers/自进化智能体/Library_Drift_Diagnosing_and_Fixing_a_Silent_Failure_Mode_in_Self-Evolving_LLM_Skill_Libraries.md",
+      "title": "Library Drift: Diagnosing and Fixing a Silent Failure Mode in Self-Evolving LLM Skill Libraries",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "技能库",
+        "故障模式"
+      ],
+      "arxiv_id": "2605.19576",
+      "title_keywords": [
+        "Library Drift",
+        "Self-Evolving"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "技能库",
+        "故障模式"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/CLARE_Clarify_Before_Executing_-_A_Self-Evolving_Agent_for_Resolving_Intent_Asymmetry_in_3D_Tool_Orchestration.md",
+      "filename": "CLARE_Clarify_Before_Executing_-_A_Self-Evolving_Agent_for_Resolving_Intent_Asymmetry_in_3D_Tool_Orchestration.md",
+      "short_name": "CLARE_Clarify_Before_Executing_-_A_Self-Evolving_Agent_for_Resolving_Intent_Asymmetry_in_3D_Tool_Orchestration",
+      "path_str": "20_Research/Papers/自进化智能体/CLARE_Clarify_Before_Executing_-_A_Self-Evolving_Agent_for_Resolving_Intent_Asymmetry_in_3D_Tool_Orchestration.md",
+      "title": "CLARE: Clarify Before Executing - A Self-Evolving Agent for Resolving Intent Asymmetry in 3D Tool Orchestration",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "3D生成",
+        "意图消歧",
+        "多轮交互"
+      ],
+      "arxiv_id": "2607.16352",
+      "title_keywords": [
+        "CLARE",
+        "Self-Evolving"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "3D生成",
+        "意图消歧",
+        "多轮交互"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/MetaSkill-Evolve_Recursive_Self-Improvement_via_Two-Timescale_Meta-Skill_Evolution.md",
+      "filename": "MetaSkill-Evolve_Recursive_Self-Improvement_via_Two-Timescale_Meta-Skill_Evolution.md",
+      "short_name": "MetaSkill-Evolve_Recursive_Self-Improvement_via_Two-Timescale_Meta-Skill_Evolution",
+      "path_str": "20_Research/Papers/自进化智能体/MetaSkill-Evolve_Recursive_Self-Improvement_via_Two-Timescale_Meta-Skill_Evolution.md",
+      "title": "MetaSkill-Evolve: Recursive Self-Improvement of LLM Agents via Two-Timescale Meta-Skill Evolution",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "Recursive-Self-Improvement",
+        "Meta-Skill",
+        "Two-Timescale",
+        "Skill-Evolution",
+        "Quality-Diversity"
+      ],
+      "arxiv_id": "2607.05297",
+      "title_keywords": [
+        "MetaSkill-Evolve",
+        "Self-Improvement",
+        "Two-Timescale",
+        "Meta-Skill"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "Meta-Skill",
+        "Two-Timescale",
+        "Skill-Evolution",
+        "Quality-Diversity"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/Mako_A_Self-Evolving_Agentic_Operating_System_for_Autonomous_Web_Exploitation.md",
+      "filename": "Mako_A_Self-Evolving_Agentic_Operating_System_for_Autonomous_Web_Exploitation.md",
+      "short_name": "Mako_A_Self-Evolving_Agentic_Operating_System_for_Autonomous_Web_Exploitation",
+      "path_str": "20_Research/Papers/自进化智能体/Mako_A_Self-Evolving_Agentic_Operating_System_for_Autonomous_Web_Exploitation.md",
+      "title": "Mako: A Self-Evolving Agentic Operating System (SE-AOS) for Autonomous Web Exploitation",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "SE-AOS",
+        "Capability-Kernel",
+        "Self-Evolving",
+        "Verification-Gate",
+        "Offensive-Security",
+        "Dual-Use"
+      ],
+      "arxiv_id": "2607.11288",
+      "title_keywords": [
+        "Mako",
+        "Self-Evolving"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "SE-AOS",
+        "Capability-Kernel",
+        "Self-Evolving",
+        "Verification-Gate",
+        "Offensive-Security",
+        "Dual-Use"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/Hyperagents_Meta-Harness_Self-Evolution.md",
+      "filename": "Hyperagents_Meta-Harness_Self-Evolution.md",
+      "short_name": "Hyperagents_Meta-Harness_Self-Evolution",
+      "path_str": "20_Research/Papers/自进化智能体/Hyperagents_Meta-Harness_Self-Evolution.md",
+      "title": "Hyperagents: Meta-Harness Self-Evolution",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "L5-Meta-Evolution",
+        "Self-Referential",
+        "Metacognitive-Self-Modification",
+        "DGM",
+        "Open-Ended",
+        "Meta-Agent"
+      ],
+      "arxiv_id": "2603.19461",
+      "title_keywords": [
+        "Hyperagents",
+        "Meta-Harness",
+        "Self-Evolution"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "L5-Meta-Evolution",
+        "Self-Referential",
+        "DGM",
+        "Open-Ended",
+        "Meta-Agent"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/Large_Language_Models_as_Optimizers_(OPRO).md",
+      "filename": "Large_Language_Models_as_Optimizers_(OPRO).md",
+      "short_name": "Large_Language_Models_as_Optimizers_(OPRO)",
+      "path_str": "20_Research/Papers/自进化智能体/Large_Language_Models_as_Optimizers_(OPRO).md",
+      "title": "Large Language Models as Optimizers (OPRO)",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "提示词进化",
+        "LLM-as-Optimizer",
+        "黑盒优化",
+        "Prompt-Optimization"
+      ],
+      "arxiv_id": "2309.03409",
+      "title_keywords": [],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "提示词进化",
+        "LLM-as-Optimizer",
+        "黑盒优化",
+        "Prompt-Optimization"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/Self-Evolving_Agent_Harnesses_via_Gated_Semantic_Quality-Diversity.md",
+      "filename": "Self-Evolving_Agent_Harnesses_via_Gated_Semantic_Quality-Diversity.md",
+      "short_name": "Self-Evolving_Agent_Harnesses_via_Gated_Semantic_Quality-Diversity",
+      "path_str": "20_Research/Papers/自进化智能体/Self-Evolving_Agent_Harnesses_via_Gated_Semantic_Quality-Diversity.md",
+      "title": "Self-Evolving_Agent_Harnesses_via_Gated_Semantic_Quality-Diversity",
+      "tags": [
+        "论文",
+        "自进化智能体",
+        "L4-Harness自进化",
+        "评估器",
+        "质量多样性"
+      ],
+      "arxiv_id": "2607.13683",
+      "title_keywords": [],
+      "tag_keywords": [
+        "自进化智能体",
+        "L4-Harness自进化",
+        "评估器",
+        "质量多样性"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/AlphaEvolve_A_Coding_Agent_for_Scientific_and_Algorithmic_Discovery.md",
+      "filename": "AlphaEvolve_A_Coding_Agent_for_Scientific_and_Algorithmic_Discovery.md",
+      "short_name": "AlphaEvolve_A_Coding_Agent_for_Scientific_and_Algorithmic_Discovery",
+      "path_str": "20_Research/Papers/自进化智能体/AlphaEvolve_A_Coding_Agent_for_Scientific_and_Algorithmic_Discovery.md",
+      "title": "AlphaEvolve: A Coding Agent for Scientific and Algorithmic Discovery",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "L4-Harness",
+        "代码自进化",
+        "Evolutionary-Algorithm",
+        "LLM-Guided-Evolution",
+        "FunSearch",
+        "Gemini",
+        "Matrix-Multiplication",
+        "Strassen",
+        "EVOLVE-BLOCK",
+        "Meta-Prompt-Evolution"
+      ],
+      "arxiv_id": "2506.13131",
+      "title_keywords": [
+        "AlphaEvolve"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "L4-Harness",
+        "代码自进化",
+        "LLM-Guided-Evolution",
+        "FunSearch",
+        "Gemini",
+        "Strassen",
+        "EVOLVE-BLOCK"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/Self-Authored_Verification_Is_Unreliable_in_Heuristic_Self-Improving_Agents.md",
+      "filename": "Self-Authored_Verification_Is_Unreliable_in_Heuristic_Self-Improving_Agents.md",
+      "short_name": "Self-Authored_Verification_Is_Unreliable_in_Heuristic_Self-Improving_Agents",
+      "path_str": "20_Research/Papers/自进化智能体/Self-Authored_Verification_Is_Unreliable_in_Heuristic_Self-Improving_Agents.md",
+      "title": "Self-Authored Verification Is Unreliable in Heuristic Self-Improving Agents",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "Self-Improving-Agent",
+        "Verifier-Deployment-Gap",
+        "SEAL",
+        "Exogenous-Verification",
+        "Reward-Hacking"
+      ],
+      "arxiv_id": "2607.24300",
+      "title_keywords": [
+        "Self-Authored",
+        "Self-Improving"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "Self-Improving-Agent",
+        "SEAL",
+        "Reward-Hacking"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/Dynamic_LLM-Agent_Network_(DyLAN).md",
+      "filename": "Dynamic_LLM-Agent_Network_(DyLAN).md",
+      "short_name": "Dynamic_LLM-Agent_Network_(DyLAN)",
+      "path_str": "20_Research/Papers/自进化智能体/Dynamic_LLM-Agent_Network_(DyLAN).md",
+      "title": "Dynamic LLM-Agent Network (DyLAN)",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "Multi-Agent",
+        "Dynamic-Topology",
+        "Agent-Selection",
+        "T-FFN"
+      ],
+      "arxiv_id": "2310.02170",
+      "title_keywords": [],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "Multi-Agent",
+        "Dynamic-Topology",
+        "Agent-Selection",
+        "T-FFN"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/RecHarness_A_Bandit-Routed_Agentic_Harness_for_Self-Evolving_Recommender_Systems.md",
+      "filename": "RecHarness_A_Bandit-Routed_Agentic_Harness_for_Self-Evolving_Recommender_Systems.md",
+      "short_name": "RecHarness_A_Bandit-Routed_Agentic_Harness_for_Self-Evolving_Recommender_Systems",
+      "path_str": "20_Research/Papers/自进化智能体/RecHarness_A_Bandit-Routed_Agentic_Harness_for_Self-Evolving_Recommender_Systems.md",
+      "title": "RecHarness: A Bandit-Routed Agentic Harness for Self-Evolving Recommender Systems",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "Bandit路由",
+        "推荐系统优化",
+        "LLM Agent",
+        "实验技能"
+      ],
+      "arxiv_id": "2607.29241",
+      "title_keywords": [
+        "RecHarness",
+        "Bandit-Routed",
+        "Self-Evolving"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "Bandit路由",
+        "推荐系统优化",
+        "LLM Agent",
+        "实验技能"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/MOT-SR_Multi-Objective_Tool-Augmented_Scientific_Equation_Discovery_with_Large_Language_Models.md",
+      "filename": "MOT-SR_Multi-Objective_Tool-Augmented_Scientific_Equation_Discovery_with_Large_Language_Models.md",
+      "short_name": "MOT-SR_Multi-Objective_Tool-Augmented_Scientific_Equation_Discovery_with_Large_Language_Models",
+      "path_str": "20_Research/Papers/自进化智能体/MOT-SR_Multi-Objective_Tool-Augmented_Scientific_Equation_Discovery_with_Large_Language_Models.md",
+      "title": "MOT-SR: Multi-Objective Tool-Augmented Scientific Equation Discovery with Large Language Models",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "符号回归",
+        "多目标优化",
+        "工具增强",
+        "科学发现"
+      ],
+      "arxiv_id": "2607.29561",
+      "title_keywords": [
+        "MOT-SR",
+        "Multi-Objective",
+        "Tool-Augmented"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "符号回归",
+        "多目标优化",
+        "工具增强",
+        "科学发现"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/Reward-Free_Evolving_Agents_via_Pairwise_Validator.md",
+      "filename": "Reward-Free_Evolving_Agents_via_Pairwise_Validator.md",
+      "short_name": "Reward-Free_Evolving_Agents_via_Pairwise_Validator",
+      "path_str": "20_Research/Papers/自进化智能体/Reward-Free_Evolving_Agents_via_Pairwise_Validator.md",
+      "title": "Reward-Free Evolving Agents via Pairwise Validator",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "无奖励进化",
+        "成对验证器",
+        "写入治理",
+        "accept-reject-gate",
+        "Soft-Elo",
+        "Adaptive-Focus",
+        "GEPA",
+        "ADRS",
+        "ShinkaEvolve"
+      ],
+      "arxiv_id": "2607.14408",
+      "title_keywords": [
+        "Reward-Free"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "无奖励进化",
+        "成对验证器",
+        "写入治理",
+        "accept-reject-gate",
+        "Soft-Elo",
+        "Adaptive-Focus",
+        "GEPA",
+        "ADRS",
+        "ShinkaEvolve"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/自进化智能体/Promptbreeder_Self-Referential_Self-Improvement_Through_Prompt_Evolution.md",
+      "filename": "Promptbreeder_Self-Referential_Self-Improvement_Through_Prompt_Evolution.md",
+      "short_name": "Promptbreeder_Self-Referential_Self-Improvement_Through_Prompt_Evolution",
+      "path_str": "20_Research/Papers/自进化智能体/Promptbreeder_Self-Referential_Self-Improvement_Through_Prompt_Evolution.md",
+      "title": "Promptbreeder: Self-Referential Self-Improvement Through Prompt Evolution",
+      "tags": [
+        "论文笔记",
+        "自进化智能体",
+        "Prompt-Evolution",
+        "LLM",
+        "Self-Referential",
+        "Evolutionary-Algorithm",
+        "Prompt-Engineering"
+      ],
+      "arxiv_id": "2309.16797",
+      "title_keywords": [
+        "Promptbreeder",
+        "Self-Referential",
+        "Self-Improvement"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "自进化智能体",
+        "Prompt-Evolution",
+        "LLM",
+        "Self-Referential",
+        "Prompt-Engineering"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Measuring_Reward-Seeking_via_Contrastive_Belief_Updates/Measuring_Reward-Seeking_via_Contrastive_Belief_Updates.md",
+      "filename": "Measuring_Reward-Seeking_via_Contrastive_Belief_Updates.md",
+      "short_name": "Measuring_Reward-Seeking_via_Contrastive_Belief_Updates",
+      "path_str": "20_Research/Papers/智能体记忆/Measuring_Reward-Seeking_via_Contrastive_Belief_Updates/Measuring_Reward-Seeking_via_Contrastive_Belief_Updates.md",
+      "title": "Measuring Reward-Seeking via Contrastive Belief Updates",
+      "tags": [
+        "llm-generated",
+        "paper-analyze",
+        "rl-safety",
+        "self-evolving-agent"
+      ],
+      "arxiv_id": "2607.18966",
+      "title_keywords": [
+        "Reward-Seeking"
+      ],
+      "tag_keywords": [
+        "llm-generated",
+        "paper-analyze",
+        "rl-safety",
+        "self-evolving-agent"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/MSCE_Memory-Skill_Co-Evolution_Long-Horizon_Agents/MSCE_Memory-Skill_Co-Evolution_Long-Horizon_Agents.md",
+      "filename": "MSCE_Memory-Skill_Co-Evolution_Long-Horizon_Agents.md",
+      "short_name": "MSCE_Memory-Skill_Co-Evolution_Long-Horizon_Agents",
+      "path_str": "20_Research/Papers/智能体记忆/MSCE_Memory-Skill_Co-Evolution_Long-Horizon_Agents/MSCE_Memory-Skill_Co-Evolution_Long-Horizon_Agents.md",
+      "title": "From Memory to Skills: Evidence-Grounded Co-Evolution Governance for Long-Horizon LLM Agents (MSCE)",
+      "tags": [
+        "llm-generated",
+        "paper-analyze",
+        "agent-memory",
+        "skill-evolution"
+      ],
+      "arxiv_id": "2607.16621",
+      "title_keywords": [
+        "Evidence-Grounded",
+        "Co-Evolution",
+        "Long-Horizon"
+      ],
+      "tag_keywords": [
+        "llm-generated",
+        "paper-analyze",
+        "agent-memory",
+        "skill-evolution"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Verifiable_Self-Evolution_Open-Ended_Dialogue_Skills/Verifiable_Self-Evolution_Open-Ended_Dialogue_Skills.md",
+      "filename": "Verifiable_Self-Evolution_Open-Ended_Dialogue_Skills.md",
+      "short_name": "Verifiable_Self-Evolution_Open-Ended_Dialogue_Skills",
+      "path_str": "20_Research/Papers/智能体记忆/Verifiable_Self-Evolution_Open-Ended_Dialogue_Skills/Verifiable_Self-Evolution_Open-Ended_Dialogue_Skills.md",
+      "title": "Verifiable Self-Evolution for Open-Ended Dialogue Skills via Future-Feedback Prediction",
+      "tags": [
+        "llm-generated",
+        "paper-analyze",
+        "self-evolving-agent"
+      ],
+      "arxiv_id": "2607.18973",
+      "title_keywords": [
+        "Self-Evolution",
+        "Open-Ended",
+        "Future-Feedback"
+      ],
+      "tag_keywords": [
+        "llm-generated",
+        "paper-analyze",
+        "self-evolving-agent"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Dynamic_Agent_Skills_Lifecycle_Survey_Evolving_Skill_Libraries/Dynamic_Agent_Skills_Lifecycle_Survey_Evolving_Skill_Libraries.md",
+      "filename": "Dynamic_Agent_Skills_Lifecycle_Survey_Evolving_Skill_Libraries.md",
+      "short_name": "Dynamic_Agent_Skills_Lifecycle_Survey_Evolving_Skill_Libraries",
+      "path_str": "20_Research/Papers/智能体记忆/Dynamic_Agent_Skills_Lifecycle_Survey_Evolving_Skill_Libraries/Dynamic_Agent_Skills_Lifecycle_Survey_Evolving_Skill_Libraries.md",
+      "title": "Dynamic Agent Skills: A Lifecycle Survey and Taxonomy of Evolving Skill Libraries",
+      "tags": [
+        "llm-generated",
+        "paper-analyze",
+        "skill-evolution",
+        "survey"
+      ],
+      "arxiv_id": "2607.10113",
+      "title_keywords": [
+        "Dynamic Agent Skills"
+      ],
+      "tag_keywords": [
+        "llm-generated",
+        "paper-analyze",
+        "skill-evolution",
+        "survey"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/Supra_Cognitive_Modes_Routed_Architecture_for_Agent_Memory/Supra_Cognitive_Modes_Routed_Architecture_for_Agent_Memory.md",
+      "filename": "Supra_Cognitive_Modes_Routed_Architecture_for_Agent_Memory.md",
+      "short_name": "Supra_Cognitive_Modes_Routed_Architecture_for_Agent_Memory",
+      "path_str": "20_Research/Papers/智能体记忆/Supra_Cognitive_Modes_Routed_Architecture_for_Agent_Memory/Supra_Cognitive_Modes_Routed_Architecture_for_Agent_Memory.md",
+      "title": "Supra Cognitive Modes: A Routed Architecture for Agent Memory",
+      "tags": [
+        "llm-generated",
+        "paper-analyze",
+        "agent-memory"
+      ],
+      "arxiv_id": "2607.19096",
+      "title_keywords": [],
+      "tag_keywords": [
+        "llm-generated",
+        "paper-analyze",
+        "agent-memory"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/MemEvolve-memory-architecture-evolution/MemEvolve-memory-architecture-evolution.md",
+      "filename": "MemEvolve-memory-architecture-evolution.md",
+      "short_name": "MemEvolve-memory-architecture-evolution",
+      "path_str": "20_Research/Papers/智能体记忆/MemEvolve-memory-architecture-evolution/MemEvolve-memory-architecture-evolution.md",
+      "title": "MemEvolve-memory-architecture-evolution",
+      "tags": [
+        "papers/agent-memory",
+        "ideas/agent-memory"
+      ],
+      "arxiv_id": "2512.18746",
+      "title_keywords": [],
+      "tag_keywords": [
+        "papers/agent-memory",
+        "ideas/agent-memory"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体记忆/H2SD_Hybrid_Hindsight_Self-Distillation/H2SD_Hybrid_Hindsight_Self-Distillation.md",
+      "filename": "H2SD_Hybrid_Hindsight_Self-Distillation.md",
+      "short_name": "H2SD_Hybrid_Hindsight_Self-Distillation",
+      "path_str": "20_Research/Papers/智能体记忆/H2SD_Hybrid_Hindsight_Self-Distillation/H2SD_Hybrid_Hindsight_Self-Distillation.md",
+      "title": "H2SD: Hybrid Hindsight Self-Distillation",
+      "tags": [
+        "llm-generated",
+        "paper-analyze",
+        "rlvr",
+        "self-distillation"
+      ],
+      "arxiv_id": "2607.18955",
+      "title_keywords": [
+        "H2SD",
+        "Self-Distillation"
+      ],
+      "tag_keywords": [
+        "llm-generated",
+        "paper-analyze",
+        "rlvr",
+        "self-distillation"
+      ]
+    }
+  ],
+  "keyword_to_notes": {
+    "self-refine": [
+      "20_Research/Papers/LLM/Sample More Reflect Less.md"
+    ],
+    "sample more reflect less": [
+      "20_Research/Papers/LLM/Sample More Reflect Less.md"
+    ],
+    "mmskills": [
+      "20_Research/Papers/智能体记忆/MMSkills_Towards_Multimodal_Skills_for_General_Visual_Agents.md"
+    ],
+    "evoclawbench": [
+      "20_Research/Papers/智能体记忆/EvoClawBench_Can_Agents_Learn_Reusable_Skills_from_Their_Own_Runs.md"
+    ],
+    "evidence-conditioned": [
+      "20_Research/Papers/智能体记忆/Stop_When_Memory_Suffices_Evidence-Conditioned_Progressive_Execution_for_LLM_Agents.md"
+    ],
+    "memory in the loop": [
+      "20_Research/Papers/智能体记忆/Memory_in_the_Loop_In-Process_Retrieval_as_ExtendedWorking_Memory_for_Language_Agents.md"
+    ],
+    "in-process": [
+      "20_Research/Papers/智能体记忆/Memory_in_the_Loop_In-Process_Retrieval_as_ExtendedWorking_Memory_for_Language_Agents.md"
+    ],
+    "statefuse": [
+      "20_Research/Papers/智能体记忆/StateFuse_Deterministic_Conflict-Preserving_Memory_for_Multi-Agent_Systems.md"
+    ],
+    "conflict-preserving": [
+      "20_Research/Papers/智能体记忆/StateFuse_Deterministic_Conflict-Preserving_Memory_for_Multi-Agent_Systems.md"
+    ],
+    "multi-agent": [
+      "20_Research/Papers/AgentSkill/MIND-Skill_Quality-Guaranteed_Skill_Generation_via_Multi-Agent_Induction_and_Deduction.md",
+      "20_Research/Papers/智能体记忆/StateFuse_Deterministic_Conflict-Preserving_Memory_for_Multi-Agent_Systems.md",
+      "20_Research/Papers/智能体记忆/MARS_Autonomous_Repair_for_Multi-Agent_Systems_via_Monte-Carlo_Tree_Search.md",
+      "20_Research/Papers/智能体记忆/SeekBrain_An_Autonomous_Multi-Agent_System_for_Accelerating_Neuroscience_Discovery.md"
+    ],
+    "memtxn": [
+      "20_Research/Papers/智能体记忆/MemTxn_A_Transaction_Boundary_for_Source-Supported_Updates_and_Complete-State_Recovery_in_Agent_Memory.md"
+    ],
+    "source-supported": [
+      "20_Research/Papers/智能体记忆/MemTxn_A_Transaction_Boundary_for_Source-Supported_Updates_and_Complete-State_Recovery_in_Agent_Memory.md"
+    ],
+    "complete-state": [
+      "20_Research/Papers/智能体记忆/MemTxn_A_Transaction_Boundary_for_Source-Supported_Updates_and_Complete-State_Recovery_in_Agent_Memory.md"
+    ],
+    "long-horizon": [
+      "20_Research/Papers/智能体记忆/MSCE_Memory-Skill_Co-Evolution_Long-Horizon_Agents/MSCE_Memory-Skill_Co-Evolution_Long-Horizon_Agents.md",
+      "20_Research/Papers/智能体记忆/Selective_Memory_Retention_TraceRetain.md",
+      "20_Research/Papers/智能体记忆/Remember_When_It_Matters_Proactive_Memory_Agent_for_Long-Horizon_Agents.md"
+    ],
+    "evoarena": [
+      "20_Research/Papers/智能体记忆/EvoArena_动态环境中追踪记忆进化的鲁棒智能体基准.md"
+    ],
+    "evoarena_动态环境中追踪记忆进化的鲁棒智能体基准": [
+      "20_Research/Papers/智能体记忆/EvoArena_动态环境中追踪记忆进化的鲁棒智能体基准.md"
+    ],
+    "skill self-play": [
+      "20_Research/Papers/智能体记忆/Skill_Self-Play_Pushing_the_Frontier_of_LLM_Capability_with_Co-Evolving_Skills.md"
+    ],
+    "self-play": [
+      "20_Research/Papers/智能体记忆/Skill_Self-Play_Pushing_the_Frontier_of_LLM_Capability_with_Co-Evolving_Skills.md",
+      "20_Research/Papers/智能体记忆/Self-Play_Meets_Skill_Evolution_SESA.md"
+    ],
+    "co-evolving": [
+      "20_Research/Papers/自进化智能体/The_Red_Queen_Gödel_Machine_Co-Evolving_Agents_and_Their_Evaluators.md",
+      "20_Research/Papers/智能体记忆/Skill_Self-Play_Pushing_the_Frontier_of_LLM_Capability_with_Co-Evolving_Skills.md",
+      "20_Research/Papers/自进化智能体/Who_Grades_the_Grader_Co-Evolving_Evaluation_Metrics_and_Skills_for_Self-Improving_LLM_Agents.md"
+    ],
+    "memchain": [
+      "20_Research/Papers/智能体记忆/MemChain_Learning_Interpretable_Memory_Traces_for_Memory-Augmented_LLM_Agents.md"
+    ],
+    "memory-augmented": [
+      "20_Research/Papers/智能体记忆/MemChain_Learning_Interpretable_Memory_Traces_for_Memory-Augmented_LLM_Agents.md"
+    ],
+    "codeskill": [
+      "20_Research/Papers/智能体记忆/CODESKILL_Learning_Self-Evolving_Skills_for_Coding_Agents.md"
+    ],
+    "self-evolving": [
+      "20_Research/Papers/自进化智能体/Library_Drift_Diagnosing_and_Fixing_a_Silent_Failure_Mode_in_Self-Evolving_LLM_Skill_Libraries.md",
+      "20_Research/Papers/自进化智能体/Autogenesis_Protocol_AGP.md",
+      "20_Research/Papers/自进化智能体/RecHarness_A_Bandit-Routed_Agentic_Harness_for_Self-Evolving_Recommender_Systems.md",
+      "20_Research/Papers/AgentSkill/MemSkill_Learning_and_Evolving_Memory_Skills_for_Self-Evolving_Agents.md",
+      "20_Research/Papers/AgentSkill/From_Atomic_Actions_to_SOPs_EvoSOP.md",
+      "20_Research/Papers/自进化智能体/KnowAct-GUIClaw_Self-Evolving_Memory_and_Skill_GUI_Assistant.md",
+      "20_Research/Papers/自进化智能体/Rethinking_Self-Evolving_Agent_Skills_Feedback_Dynamics.md",
+      "20_Research/Papers/自进化智能体/RoMeRL_Balancing_Feedback_Coverage_and_the_Memory-Reward_Trap_in_Self-Evolving_Agent_Memory_via_Reduced-Order_Utility_States.md",
+      "20_Research/Papers/智能体记忆/ComfyClaw_Self-Evolving_Skill_Harnesses_for_Image_Generation_Workflows.md",
+      "20_Research/Papers/自进化智能体/A-SR_Self-Evolving_Agentic_LLMs_for_Symbolic_Regression_via_Hierarchical_Coordination.md",
+      "20_Research/Papers/自进化智能体/When_Experience_Becomes_Instruction_Trajectory_Poisoning_in_Self-Evolving_Agent_Skill_Systems.md",
+      "20_Research/Papers/自进化智能体/Self-Evolving_Agents_with_Anytime-Valid_Certificates.md",
+      "20_Research/Papers/自进化智能体/CLARE_Clarify_Before_Executing_-_A_Self-Evolving_Agent_for_Resolving_Intent_Asymmetry_in_3D_Tool_Orchestration.md",
+      "20_Research/Papers/自进化智能体/AgentStream_How_Well_Do_Self-Evolving_LLM_Agents_Perform_Under_Streaming_Tasks.md",
+      "20_Research/Papers/智能体记忆/Seed_Self-Evolving_On-Policy_Distillation_for_Agentic_Reinforcement_Learning.md",
+      "20_Research/Papers/智能体记忆/MMG2Skill_Can_Agents_Distill_In-the-Wild_Guides_into_Self-Evolving_Skills.md",
+      "20_Research/Papers/自进化智能体/FlyRoute_Self-Evolving_Agent_Profiling_via_Data_Flywheel_for_Adaptive_Task_Routing.md",
+      "20_Research/Papers/自进化智能体/The_Blind_Curator_How_a_Biased_Judge_Silently_Disables_Skill_Retirement_in_Self-Evolving_Agents.md",
+      "20_Research/Papers/自进化智能体/Mako_A_Self-Evolving_Agentic_Operating_System_for_Autonomous_Web_Exploitation.md",
+      "20_Research/Papers/智能体记忆/Self-Play_Meets_Skill_Evolution_SESA.md",
+      "20_Research/Papers/智能体记忆/KnowAct-GUIClaw_Self-Evolving_Memory_and_Skill.md",
+      "20_Research/Papers/智能体记忆/CODESKILL_Learning_Self-Evolving_Skills_for_Coding_Agents.md",
+      "20_Research/Papers/自进化智能体/SciToolAgent-Evo_An_Ontology-Aware_Self-Evolving_Agent_for_Open-World_Scientific_Tool_Acquisition.md"
+    ],
+    "comfyclaw": [
+      "20_Research/Papers/智能体记忆/ComfyClaw_Self-Evolving_Skill_Harnesses_for_Image_Generation_Workflows.md"
+    ],
+    "mars": [
+      "20_Research/Papers/智能体记忆/MARS_Autonomous_Repair_for_Multi-Agent_Systems_via_Monte-Carlo_Tree_Search.md"
+    ],
+    "monte-carlo": [
+      "20_Research/Papers/智能体记忆/MARS_Autonomous_Repair_for_Multi-Agent_Systems_via_Monte-Carlo_Tree_Search.md"
+    ],
+    "toollift": [
+      "20_Research/Papers/智能体记忆/ToolLIFT_Lifting_Tool-Specific_Trajectories_into_Function-Level_Graphs_for_Generalizable_Tool_Planning.md"
+    ],
+    "tool-specific": [
+      "20_Research/Papers/智能体记忆/ToolLIFT_Lifting_Tool-Specific_Trajectories_into_Function-Level_Graphs_for_Generalizable_Tool_Planning.md"
+    ],
+    "function-level": [
+      "20_Research/Papers/智能体记忆/ToolLIFT_Lifting_Tool-Specific_Trajectories_into_Function-Level_Graphs_for_Generalizable_Tool_Planning.md"
+    ],
+    "memsif": [
+      "20_Research/Papers/智能体记忆/MemSIF_From_Structured_Interactions_to_Dual-Track_Fact_Memory_for_LLM_Agents.md"
+    ],
+    "dual-track": [
+      "20_Research/Papers/智能体记忆/MemSIF_From_Structured_Interactions_to_Dual-Track_Fact_Memory_for_LLM_Agents.md"
+    ],
+    "skillhone": [
+      "20_Research/Papers/智能体记忆/SkillHone_A_Harness_for_Continual_Agent_Skill_Evolution_Through_Persistent_Decision_History.md"
+    ],
+    "infini memory": [
+      "20_Research/Papers/智能体记忆/Infini_Memory_Maintainable_Topic_Documents.md"
+    ],
+    "long-term": [
+      "20_Research/Papers/智能体记忆/Nous_A_Predictive_World_Model_for_Long-Term_Agent_Memory.md",
+      "20_Research/Papers/智能体记忆/MemRefine_LLM-Guided_Compression_for_Long-Term_Agent_Memory.md",
+      "20_Research/Papers/智能体记忆/Infini_Memory_Maintainable_Topic_Documents.md"
+    ],
+    "redact": [
+      "20_Research/Papers/智能体记忆/RedAct_Redacting_Agent_Capability_Traces_for_Procedural_Skill_Protection.md"
+    ],
+    "rumba": [
+      "20_Research/Papers/智能体记忆/RUMBA_Russian_User_Memory_Benchmark.md"
+    ],
+    "skillrevise": [
+      "20_Research/Papers/智能体记忆/SkillRevise_Improving_LLM-Authored_Agent_Skills_via_Trace-Conditioned_Skill_Revision.md"
+    ],
+    "trace-conditioned": [
+      "20_Research/Papers/智能体记忆/SkillRevise_Improving_LLM-Authored_Agent_Skills_via_Trace-Conditioned_Skill_Revision.md"
+    ],
+    "skill coverage": [
+      "20_Research/Papers/智能体记忆/Skill_Coverage_A_Test_Adequacy_Metric_for_Agent_Skills.md"
+    ],
+    "hiskill": [
+      "20_Research/Papers/智能体记忆/HiSkill_Empowering_LLM_Agents_with_Hierarchical_Skill_Graphs.md"
+    ],
+    "siri": [
+      "20_Research/Papers/智能体记忆/Siri_Self-Internalizing_Reinforcement_Learning_with_Intrinsic_Skills_for_LLM_Agent_Training.md"
+    ],
+    "self-internalizing": [
+      "20_Research/Papers/智能体记忆/Siri_Self-Internalizing_Reinforcement_Learning_with_Intrinsic_Skills_for_LLM_Agent_Training.md"
+    ],
+    "autoskill": [
+      "20_Research/Papers/智能体记忆/AutoSkill_Experience-Driven_Lifelong_Learning_via_Skill_Self-Evolution.md"
+    ],
+    "experience-driven": [
+      "20_Research/Papers/智能体记忆/AutoSkill_Experience-Driven_Lifelong_Learning_via_Skill_Self-Evolution.md"
+    ],
+    "self-evolution": [
+      "20_Research/Papers/智能体记忆/AutoSkill_Experience-Driven_Lifelong_Learning_via_Skill_Self-Evolution.md",
+      "20_Research/Papers/智能体记忆/Rethinking_Self-Evolution_A_Constrained_Exploration-Exploitation_Process_for_Mitigating_Skill_Overfitting.md",
+      "20_Research/Papers/自进化智能体/Hyperagents_Meta-Harness_Self-Evolution.md",
+      "20_Research/Papers/自进化智能体/SkillMentor_LLM_Agent_Self-Evolution_via_Learning_Blind-Spot_Diagnosis.md",
+      "20_Research/Papers/智能体记忆/Verifiable_Self-Evolution_Open-Ended_Dialogue_Skills/Verifiable_Self-Evolution_Open-Ended_Dialogue_Skills.md",
+      "20_Research/Papers/自进化智能体/When_Self-Evolution_Backfires_Pre-Commit_Gating_against_Skill_Contamination.md",
+      "20_Research/Papers/自进化智能体/EvoAgentBench_Benchmarking_Agent_Self-Evolution_via_Ability_Transfer.md"
+    ],
+    "knowact-guiclaw": [
+      "20_Research/Papers/智能体记忆/KnowAct-GUIClaw_Self-Evolving_Memory_and_Skill.md",
+      "20_Research/Papers/自进化智能体/KnowAct-GUIClaw_Self-Evolving_Memory_and_Skill_GUI_Assistant.md"
+    ],
+    "consistencygate": [
+      "20_Research/Papers/智能体记忆/ConsistencyGate_Preventing_Memory_Contamination_in_LLM_Agents_via_Self-Consistency_Admission_Control.md"
+    ],
+    "self-consistency": [
+      "20_Research/Papers/智能体记忆/ConsistencyGate_Preventing_Memory_Contamination_in_LLM_Agents_via_Self-Consistency_Admission_Control.md"
+    ],
+    "ucob": [
+      "20_Research/Papers/智能体记忆/UCOB_Credit-Aware_On-Policy_Bidirectional_Self-Distillation.md"
+    ],
+    "credit-aware": [
+      "20_Research/Papers/智能体记忆/UCOB_Credit-Aware_On-Policy_Bidirectional_Self-Distillation.md"
+    ],
+    "on-policy": [
+      "20_Research/Papers/智能体记忆/Seed_Self-Evolving_On-Policy_Distillation_for_Agentic_Reinforcement_Learning.md",
+      "20_Research/Papers/自进化智能体/SAF-OPD_Stable_Advantage_Fusion_for_On-Policy_Distillation.md",
+      "20_Research/Papers/智能体记忆/UCOB_Credit-Aware_On-Policy_Bidirectional_Self-Distillation.md"
+    ],
+    "self-distillation": [
+      "20_Research/Papers/智能体记忆/H2SD_Hybrid_Hindsight_Self-Distillation/H2SD_Hybrid_Hindsight_Self-Distillation.md",
+      "20_Research/Papers/智能体记忆/UCOB_Credit-Aware_On-Policy_Bidirectional_Self-Distillation.md"
+    ],
+    "gatemem": [
+      "20_Research/Papers/智能体记忆/GateMem_多主体共享记忆的记忆治理基准.md"
+    ],
+    "multi-principal": [
+      "20_Research/Papers/智能体记忆/GateMem_多主体共享记忆的记忆治理基准.md"
+    ],
+    "shared-memory": [
+      "20_Research/Papers/智能体记忆/GateMem_多主体共享记忆的记忆治理基准.md"
+    ],
+    "gatemem_多主体共享记忆的记忆治理基准": [
+      "20_Research/Papers/智能体记忆/GateMem_多主体共享记忆的记忆治理基准.md"
+    ],
+    "nous": [
+      "20_Research/Papers/智能体记忆/Nous_A_Predictive_World_Model_for_Long-Term_Agent_Memory.md"
+    ],
+    "transmem": [
+      "20_Research/Papers/智能体记忆/TransMem_Transforming_Hidden_States_into_Memory_for_Large_Language_Models.md"
+    ],
+    "skill-3d": [
+      "20_Research/Papers/智能体记忆/Skill-3D_Evolving_Scene-Aware_Skills_for_Agentic_3D_Spatial_Reasoning.md"
+    ],
+    "scene-aware": [
+      "20_Research/Papers/智能体记忆/Skill-3D_Evolving_Scene-Aware_Skills_for_Agentic_3D_Spatial_Reasoning.md"
+    ],
+    "resource2skill": [
+      "20_Research/Papers/智能体记忆/RESOURCE2SKILL_Distilling_Executable_Agent_Skills_from_Human-Created_Multimodal_Resources.md"
+    ],
+    "human-created": [
+      "20_Research/Papers/智能体记忆/RESOURCE2SKILL_Distilling_Executable_Agent_Skills_from_Human-Created_Multimodal_Resources.md"
+    ],
+    "serum": [
+      "20_Research/Papers/智能体记忆/SERUM_State_Extraction_and_Refinement_for_User_Modeling.md"
+    ],
+    "mmg2skill": [
+      "20_Research/Papers/智能体记忆/MMG2Skill_Can_Agents_Distill_In-the-Wild_Guides_into_Self-Evolving_Skills.md"
+    ],
+    "skillcenter": [
+      "20_Research/Papers/智能体记忆/SkillCenter_A_Large-Scale_Source-Grounded_Skill_Library_for_Autonomous_AI_Agents.md"
+    ],
+    "large-scale": [
+      "20_Research/Papers/智能体记忆/SkillCenter_A_Large-Scale_Source-Grounded_Skill_Library_for_Autonomous_AI_Agents.md",
+      "20_Research/Papers/智能体记忆/RING_Retrieval-Internalized_Generation_for_Continual_Large-Scale_Knowledge_Injection.md"
+    ],
+    "source-grounded": [
+      "20_Research/Papers/智能体记忆/SkillCenter_A_Large-Scale_Source-Grounded_Skill_Library_for_Autonomous_AI_Agents.md"
+    ],
+    "search2skill": [
+      "20_Research/Papers/智能体记忆/Search2Skill_Skill_Distillation_Beyond_Knowledge_Boundaries_Via_Rubric-Based_Reinforcement_Learning.md"
+    ],
+    "rubric-based": [
+      "20_Research/Papers/智能体记忆/Search2Skill_Skill_Distillation_Beyond_Knowledge_Boundaries_Via_Rubric-Based_Reinforcement_Learning.md"
+    ],
+    "ring": [
+      "20_Research/Papers/智能体记忆/RING_Retrieval-Internalized_Generation_for_Continual_Large-Scale_Knowledge_Injection.md"
+    ],
+    "stale-fact": [
+      "20_Research/Papers/智能体记忆/Temporal_Validity_in_Retrieval_Memory_MemStrata.md"
+    ],
+    "self-evolve": [
+      "20_Research/Papers/智能体记忆/Teaching_LLMs_to_Self-Evolve_Cultivating_Core_Meta-Skills_with_Reinforcement_Learning.md"
+    ],
+    "meta-skills": [
+      "20_Research/Papers/智能体记忆/Teaching_LLMs_to_Self-Evolve_Cultivating_Core_Meta-Skills_with_Reinforcement_Learning.md"
+    ],
+    "memharness": [
+      "20_Research/Papers/智能体记忆/MemHarness_Memory_Is_Reconstructed_Not_Replayed.md"
+    ],
+    "setoka": [
+      "20_Research/Papers/智能体记忆/Setoka_A_Benchmark_for_Hierarchical_User_Understanding_in_Personalized_Agents_over_Heterogeneous_Data.md"
+    ],
+    "dirichlet-process": [
+      "20_Research/Papers/智能体记忆/Context_by_Distinct_Information_An_Auditable_Dirichlet-Process_Working_Memory_for_Long,_Redundant_Context_Streams.md"
+    ],
+    "metis": [
+      "20_Research/Papers/智能体记忆/Metis_Memory_Foundation_Model.md"
+    ],
+    "metis_memory_foundation_model": [
+      "20_Research/Papers/智能体记忆/Metis_Memory_Foundation_Model.md"
+    ],
+    "test-time": [
+      "20_Research/Papers/智能体记忆/Learning_What_to_Remember_Test-Time_Training_via_Context_Distillation.md"
+    ],
+    "workflow-to-skill": [
+      "20_Research/Papers/智能体记忆/Workflow-to-Skill_Skill_Creation_via_Routing-Workflow-Semantics-Attachments_Decomposition.md"
+    ],
+    "workflow-localized": [
+      "20_Research/Papers/智能体记忆/WML_Workflow-Localized_Mechanism_Learning_Attribution-Guided_Repair_and_Knowledge_Reuse.md"
+    ],
+    "attribution-guided": [
+      "20_Research/Papers/智能体记忆/WML_Workflow-Localized_Mechanism_Learning_Attribution-Guided_Repair_and_Knowledge_Reuse.md"
+    ],
+    "seed": [
+      "20_Research/Papers/智能体记忆/Seed_Self-Evolving_On-Policy_Distillation_for_Agentic_Reinforcement_Learning.md"
+    ],
+    "d2skill": [
+      "20_Research/Papers/智能体记忆/D2Skill_Dynamic_Dual-Granularity_Skill_Bank_for_Agentic_RL.md"
+    ],
+    "dual-granularity": [
+      "20_Research/Papers/智能体记忆/D2Skill_Dynamic_Dual-Granularity_Skill_Bank_for_Agentic_RL.md"
+    ],
+    "skillzip": [
+      "20_Research/Papers/智能体记忆/SkillZip_Contract-Preserving_Graph_Compression_for_Scalable_Agent_Skill_Libraries.md"
+    ],
+    "contract-preserving": [
+      "20_Research/Papers/智能体记忆/SkillZip_Contract-Preserving_Graph_Compression_for_Scalable_Agent_Skill_Libraries.md"
+    ],
+    "anything2skill": [
+      "20_Research/Papers/智能体记忆/Anything2Skill_Compiling_External_Knowledge_into_Reusable_Skills_for_Agents.md"
+    ],
+    "pmd": [
+      "20_Research/Papers/智能体记忆/PMD_Procedural_Memory_Distillation.md"
+    ],
+    "self-improving": [
+      "20_Research/Papers/自进化智能体/Self-Authored_Verification_Is_Unreliable_in_Heuristic_Self-Improving_Agents.md",
+      "20_Research/Papers/自进化智能体/AREX_Towards_a_Recursively_Self-Improving_Agent_for_Deep_Research.md",
+      "20_Research/Papers/自进化智能体/Who_Grades_the_Grader_Co-Evolving_Evaluation_Metrics_and_Skills_for_Self-Improving_LLM_Agents.md",
+      "20_Research/Papers/自进化智能体/Self-Taught_Optimizer_(STOP).md",
+      "20_Research/Papers/自进化智能体/Darwin_Gödel_Machine_Open-Ended_Evolution_of_Self-Improving_Agents.md",
+      "20_Research/Papers/智能体记忆/PMD_Procedural_Memory_Distillation.md",
+      "20_Research/Papers/自进化智能体/Self-Improving_Agents_in_the_Era_of_Experience_A_Survey_of_Self-_to_Meta-Evolution.md"
+    ],
+    "skilltrace": [
+      "20_Research/Papers/智能体记忆/SkillTrace_Traversing_a_Query-Skill_Graph_for_Composable_LLM_Agents.md",
+      "20_Research/Papers/智能体记忆/SkillTrace_Multi-Trace_Provenance_Auditing_for_LLM-Agent_Skill_Reuse.md"
+    ],
+    "multi-trace": [
+      "20_Research/Papers/智能体记忆/SkillTrace_Multi-Trace_Provenance_Auditing_for_LLM-Agent_Skill_Reuse.md"
+    ],
+    "seekbrain": [
+      "20_Research/Papers/智能体记忆/SeekBrain_An_Autonomous_Multi-Agent_System_for_Accelerating_Neuroscience_Discovery.md"
+    ],
+    "self-supervised": [
+      "20_Research/Papers/智能体记忆/Self-Supervised_Skill_Optimization.md"
+    ],
+    "calibratedrubric": [
+      "20_Research/Papers/智能体记忆/CalibratedRubric_Task-Adaptive_Rubric_Banks_for_Open-Ended_LLM_Evaluation.md"
+    ],
+    "task-adaptive": [
+      "20_Research/Papers/智能体记忆/CalibratedRubric_Task-Adaptive_Rubric_Banks_for_Open-Ended_LLM_Evaluation.md"
+    ],
+    "open-ended": [
+      "20_Research/Papers/自进化智能体/Voyager_An_Open-Ended_Embodied_Agent_with_Large_Language_Models.md",
+      "20_Research/Papers/自进化智能体/Darwin_Gödel_Machine_Open-Ended_Evolution_of_Self-Improving_Agents.md",
+      "20_Research/Papers/智能体记忆/CalibratedRubric_Task-Adaptive_Rubric_Banks_for_Open-Ended_LLM_Evaluation.md",
+      "20_Research/Papers/智能体记忆/Verifiable_Self-Evolution_Open-Ended_Dialogue_Skills/Verifiable_Self-Evolution_Open-Ended_Dialogue_Skills.md"
+    ],
+    "ctx2skill": [
+      "20_Research/Papers/智能体记忆/Ctx2Skill_From_Context_to_Skills.md"
+    ],
+    "filesystem-based": [
+      "20_Research/Papers/智能体记忆/Filesystem-Based_Memory_for_LLM_Agents_Organization,_Evolution,_and_Sustainability.md"
+    ],
+    "memory contagion": [
+      "20_Research/Papers/智能体记忆/Memory_Contagion_Evaluator_Bias.md"
+    ],
+    "cross-temporal": [
+      "20_Research/Papers/智能体记忆/Memory_Contagion_Evaluator_Bias.md"
+    ],
+    "evidence over plans": [
+      "20_Research/Papers/智能体记忆/Evidence_Over_Plans_Online_Trajectory_Verification_for_Skill_Distillation.md"
+    ],
+    "memrefine": [
+      "20_Research/Papers/智能体记忆/MemRefine_LLM-Guided_Compression_for_Long-Term_Agent_Memory.md"
+    ],
+    "spyce": [
+      "20_Research/Papers/智能体记忆/SPyCE_Skill-Policy_Co-evolution_for_Multimodal_Agents.md"
+    ],
+    "skill-policy": [
+      "20_Research/Papers/智能体记忆/SPyCE_Skill-Policy_Co-evolution_for_Multimodal_Agents.md"
+    ],
+    "query-skill": [
+      "20_Research/Papers/智能体记忆/SkillTrace_Traversing_a_Query-Skill_Graph_for_Composable_LLM_Agents.md"
+    ],
+    "skillevolbench": [
+      "20_Research/Papers/智能体记忆/SkillEvolBench_Benchmarking_the_Evolution_from_Episodic_Experience_to_Procedural_Skills.md"
+    ],
+    "gru-mem": [
+      "20_Research/Papers/智能体记忆/GRU-Mem_Gated_Recurrent_Memory_for_Long-Context_Reasoning.md"
+    ],
+    "long-context": [
+      "20_Research/Papers/智能体记忆/GRU-Mem_Gated_Recurrent_Memory_for_Long-Context_Reasoning.md"
+    ],
+    "aspire": [
+      "20_Research/Papers/智能体记忆/ASPIRE_Agentic_Skills_Discovery_for_Robotics.md"
+    ],
+    "skillreducer": [
+      "20_Research/Papers/智能体记忆/SkillReducer_Optimizing_LLM_Agent_Skills_for_Token_Efficiency.md"
+    ],
+    "danus": [
+      "20_Research/Papers/智能体记忆/Danus_Orchestrating_Mathematical_Reasoning_Agents_with_Fact-Graph_Memory.md"
+    ],
+    "fact-graph": [
+      "20_Research/Papers/智能体记忆/Danus_Orchestrating_Mathematical_Reasoning_Agents_with_Fact-Graph_Memory.md"
+    ],
+    "memskill": [
+      "20_Research/Papers/AgentSkill/MemSkill_Learning_and_Evolving_Memory_Skills_for_Self-Evolving_Agents.md"
+    ],
+    "mind-skill": [
+      "20_Research/Papers/AgentSkill/MIND-Skill_Quality-Guaranteed_Skill_Generation_via_Multi-Agent_Induction_and_Deduction.md"
+    ],
+    "quality-guaranteed": [
+      "20_Research/Papers/AgentSkill/MIND-Skill_Quality-Guaranteed_Skill_Generation_via_Multi-Agent_Induction_and_Deduction.md"
+    ],
+    "skill-disco": [
+      "20_Research/Papers/AgentSkill/SkillDisCo_Distilling_Agent_Traces_into_Reusable_Procedural_Skills.md"
+    ],
+    "skill-pro": [
+      "20_Research/Papers/AgentSkill/Skill-Pro_Learning_Reusable_Skills_via_Non-Parametric_PPO.md"
+    ],
+    "non-parametric": [
+      "20_Research/Papers/AgentSkill/Skill-Pro_Learning_Reusable_Skills_via_Non-Parametric_PPO.md"
+    ],
+    "tracecompiler": [
+      "20_Research/Papers/AgentSkill/TraceCompiler_Mining_and_Compiling_Agent_Traces_into_Workflows.md"
+    ],
+    "skill-guided": [
+      "20_Research/Papers/AgentSkill/TraceCompiler_Mining_and_Compiling_Agent_Traces_into_Workflows.md"
+    ],
+    "trace2skill": [
+      "20_Research/Papers/AgentSkill/Trace2Skill_Distill_Trajectory-Local_Lessons_into_Transferable_Agent_Skills.md"
+    ],
+    "trajectory-local": [
+      "20_Research/Papers/AgentSkill/Trace2Skill_Distill_Trajectory-Local_Lessons_into_Transferable_Agent_Skills.md"
+    ],
+    "harnesscompass": [
+      "20_Research/Papers/Harness自进化/HarnessCompass_Guiding_Automatic_Harness_Evolution_toward_Generalizable_and_Effective_Agent_Harnesses.md"
+    ],
+    "flyroute": [
+      "20_Research/Papers/自进化智能体/FlyRoute_Self-Evolving_Agent_Profiling_via_Data_Flywheel_for_Adaptive_Task_Routing.md"
+    ],
+    "observability-driven": [
+      "20_Research/Papers/自进化智能体/Agentic_Harness_Engineering_AHE.md"
+    ],
+    "coding-agent": [
+      "20_Research/Papers/自进化智能体/Agentic_Harness_Engineering_AHE.md"
+    ],
+    "self-modifying": [
+      "20_Research/Papers/自进化智能体/Self-Modifying_Lean_Proof_Agents_with_Verifier-Grounded_Benchmark_Coevolution.md"
+    ],
+    "verifier-grounded": [
+      "20_Research/Papers/自进化智能体/Self-Modifying_Lean_Proof_Agents_with_Verifier-Grounded_Benchmark_Coevolution.md"
+    ],
+    "living-harness": [
+      "20_Research/Papers/自进化智能体/Living-Harness_Is_an_Interactive-Agent_Evolver.md"
+    ],
+    "interactive-agent": [
+      "20_Research/Papers/自进化智能体/Living-Harness_Is_an_Interactive-Agent_Evolver.md"
+    ],
+    "darwin gödel machine": [
+      "20_Research/Papers/自进化智能体/Darwin_Gödel_Machine_Open-Ended_Evolution_of_Self-Improving_Agents.md"
+    ],
+    "anytime-valid": [
+      "20_Research/Papers/自进化智能体/Self-Evolving_Agents_with_Anytime-Valid_Certificates.md"
+    ],
+    "skill-kd": [
+      "20_Research/Papers/自进化智能体/SKILL-KD_Contrastive_Skill_Distillation_for_LLM_Agents.md"
+    ],
+    "arex": [
+      "20_Research/Papers/自进化智能体/AREX_Towards_a_Recursively_Self-Improving_Agent_for_Deep_Research.md"
+    ],
+    "autogenesis": [
+      "20_Research/Papers/自进化智能体/Autogenesis_Protocol_AGP.md"
+    ],
+    "autogenesis_protocol_agp": [
+      "20_Research/Papers/自进化智能体/Autogenesis_Protocol_AGP.md"
+    ],
+    "voyager": [
+      "20_Research/Papers/自进化智能体/Voyager_An_Open-Ended_Embodied_Agent_with_Large_Language_Models.md"
+    ],
+    "knowledge-centric": [
+      "20_Research/Papers/自进化智能体/Knowledge-Centric_Self-Improvement.md"
+    ],
+    "self-improvement": [
+      "20_Research/Papers/自进化智能体/Knowledge-Centric_Self-Improvement.md",
+      "20_Research/Papers/自进化智能体/MetaSkill-Evolve_Recursive_Self-Improvement_via_Two-Timescale_Meta-Skill_Evolution.md",
+      "20_Research/Papers/自进化智能体/Promptbreeder_Self-Referential_Self-Improvement_Through_Prompt_Evolution.md"
+    ],
+    "scitoolagent-evo": [
+      "20_Research/Papers/自进化智能体/SciToolAgent-Evo_An_Ontology-Aware_Self-Evolving_Agent_for_Open-World_Scientific_Tool_Acquisition.md"
+    ],
+    "ontology-aware": [
+      "20_Research/Papers/自进化智能体/SciToolAgent-Evo_An_Ontology-Aware_Self-Evolving_Agent_for_Open-World_Scientific_Tool_Acquisition.md"
+    ],
+    "open-world": [
+      "20_Research/Papers/自进化智能体/SciToolAgent-Evo_An_Ontology-Aware_Self-Evolving_Agent_for_Open-World_Scientific_Tool_Acquisition.md"
+    ],
+    "skillmentor": [
+      "20_Research/Papers/自进化智能体/SkillMentor_LLM_Agent_Self-Evolution_via_Learning_Blind-Spot_Diagnosis.md"
+    ],
+    "blind-spot": [
+      "20_Research/Papers/自进化智能体/SkillMentor_LLM_Agent_Self-Evolution_via_Learning_Blind-Spot_Diagnosis.md"
+    ],
+    "aflow": [
+      "20_Research/Papers/自进化智能体/AFlow_Automating_Agentic_Workflow_Generation.md"
+    ],
+    "agent skills matter": [
+      "20_Research/Papers/自进化智能体/SigLeak_Inferring_Proprietary_Skills_from_Execution_Trajectories.md"
+    ],
+    "skillopt-lite": [
+      "20_Research/Papers/自进化智能体/SkillOpt-Lite_Better_and_Faster_Agent_Self-evolution.md"
+    ],
+    "the blind curator": [
+      "20_Research/Papers/自进化智能体/The_Blind_Curator_How_a_Biased_Judge_Silently_Disables_Skill_Retirement_in_Self-Evolving_Agents.md"
+    ],
+    "agentstream": [
+      "20_Research/Papers/自进化智能体/AgentStream_How_Well_Do_Self-Evolving_LLM_Agents_Perform_Under_Streaming_Tasks.md"
+    ],
+    "saf-opd": [
+      "20_Research/Papers/自进化智能体/SAF-OPD_Stable_Advantage_Fusion_for_On-Policy_Distillation.md"
+    ],
+    "romerl": [
+      "20_Research/Papers/自进化智能体/RoMeRL_Balancing_Feedback_Coverage_and_the_Memory-Reward_Trap_in_Self-Evolving_Agent_Memory_via_Reduced-Order_Utility_States.md"
+    ],
+    "memory-reward": [
+      "20_Research/Papers/自进化智能体/RoMeRL_Balancing_Feedback_Coverage_and_the_Memory-Reward_Trap_in_Self-Evolving_Agent_Memory_via_Reduced-Order_Utility_States.md"
+    ],
+    "reduced-order": [
+      "20_Research/Papers/自进化智能体/RoMeRL_Balancing_Feedback_Coverage_and_the_Memory-Reward_Trap_in_Self-Evolving_Agent_Memory_via_Reduced-Order_Utility_States.md"
+    ],
+    "evoagentbench": [
+      "20_Research/Papers/自进化智能体/EvoAgentBench_Benchmarking_Agent_Self-Evolution_via_Ability_Transfer.md"
+    ],
+    "skillrise": [
+      "20_Research/Papers/自进化智能体/SkillRise_Agentic_Reinforcement_Learning_for_Cross-Task_Skill_Evolution.md"
+    ],
+    "cross-task": [
+      "20_Research/Papers/自进化智能体/SkillRise_Agentic_Reinforcement_Learning_for_Cross-Task_Skill_Evolution.md"
+    ],
+    "a-sr": [
+      "20_Research/Papers/自进化智能体/A-SR_Self-Evolving_Agentic_LLMs_for_Symbolic_Regression_via_Hierarchical_Coordination.md"
+    ],
+    "pre-commit": [
+      "20_Research/Papers/自进化智能体/When_Self-Evolution_Backfires_Pre-Commit_Gating_against_Skill_Contamination.md"
+    ],
+    "self-taught": [
+      "20_Research/Papers/自进化智能体/Self-Taught_Optimizer_(STOP).md"
+    ],
+    "self-taught_optimizer_(stop)": [
+      "20_Research/Papers/自进化智能体/Self-Taught_Optimizer_(STOP).md"
+    ],
+    "meta-evolution": [
+      "20_Research/Papers/自进化智能体/Self-Improving_Agents_in_the_Era_of_Experience_A_Survey_of_Self-_to_Meta-Evolution.md"
+    ],
+    "library drift": [
+      "20_Research/Papers/自进化智能体/Library_Drift_Diagnosing_and_Fixing_a_Silent_Failure_Mode_in_Self-Evolving_LLM_Skill_Libraries.md"
+    ],
+    "clare": [
+      "20_Research/Papers/自进化智能体/CLARE_Clarify_Before_Executing_-_A_Self-Evolving_Agent_for_Resolving_Intent_Asymmetry_in_3D_Tool_Orchestration.md"
+    ],
+    "metaskill-evolve": [
+      "20_Research/Papers/自进化智能体/MetaSkill-Evolve_Recursive_Self-Improvement_via_Two-Timescale_Meta-Skill_Evolution.md"
+    ],
+    "two-timescale": [
+      "20_Research/Papers/自进化智能体/MetaSkill-Evolve_Recursive_Self-Improvement_via_Two-Timescale_Meta-Skill_Evolution.md"
+    ],
+    "meta-skill": [
+      "20_Research/Papers/自进化智能体/MetaSkill-Evolve_Recursive_Self-Improvement_via_Two-Timescale_Meta-Skill_Evolution.md"
+    ],
+    "mako": [
+      "20_Research/Papers/自进化智能体/Mako_A_Self-Evolving_Agentic_Operating_System_for_Autonomous_Web_Exploitation.md"
+    ],
+    "hyperagents": [
+      "20_Research/Papers/自进化智能体/Hyperagents_Meta-Harness_Self-Evolution.md"
+    ],
+    "meta-harness": [
+      "20_Research/Papers/自进化智能体/Hyperagents_Meta-Harness_Self-Evolution.md"
+    ],
+    "alphaevolve": [
+      "20_Research/Papers/自进化智能体/AlphaEvolve_A_Coding_Agent_for_Scientific_and_Algorithmic_Discovery.md"
+    ],
+    "self-authored": [
+      "20_Research/Papers/自进化智能体/Self-Authored_Verification_Is_Unreliable_in_Heuristic_Self-Improving_Agents.md"
+    ],
+    "recharness": [
+      "20_Research/Papers/自进化智能体/RecHarness_A_Bandit-Routed_Agentic_Harness_for_Self-Evolving_Recommender_Systems.md"
+    ],
+    "bandit-routed": [
+      "20_Research/Papers/自进化智能体/RecHarness_A_Bandit-Routed_Agentic_Harness_for_Self-Evolving_Recommender_Systems.md"
+    ],
+    "mot-sr": [
+      "20_Research/Papers/自进化智能体/MOT-SR_Multi-Objective_Tool-Augmented_Scientific_Equation_Discovery_with_Large_Language_Models.md"
+    ],
+    "multi-objective": [
+      "20_Research/Papers/自进化智能体/MOT-SR_Multi-Objective_Tool-Augmented_Scientific_Equation_Discovery_with_Large_Language_Models.md"
+    ],
+    "tool-augmented": [
+      "20_Research/Papers/自进化智能体/MOT-SR_Multi-Objective_Tool-Augmented_Scientific_Equation_Discovery_with_Large_Language_Models.md"
+    ],
+    "reward-free": [
+      "20_Research/Papers/自进化智能体/Reward-Free_Evolving_Agents_via_Pairwise_Validator.md"
+    ],
+    "promptbreeder": [
+      "20_Research/Papers/自进化智能体/Promptbreeder_Self-Referential_Self-Improvement_Through_Prompt_Evolution.md"
+    ],
+    "self-referential": [
+      "20_Research/Papers/自进化智能体/Promptbreeder_Self-Referential_Self-Improvement_Through_Prompt_Evolution.md"
+    ],
+    "reward-seeking": [
+      "20_Research/Papers/智能体记忆/Measuring_Reward-Seeking_via_Contrastive_Belief_Updates/Measuring_Reward-Seeking_via_Contrastive_Belief_Updates.md"
+    ],
+    "evidence-grounded": [
+      "20_Research/Papers/智能体记忆/MSCE_Memory-Skill_Co-Evolution_Long-Horizon_Agents/MSCE_Memory-Skill_Co-Evolution_Long-Horizon_Agents.md"
+    ],
+    "co-evolution": [
+      "20_Research/Papers/智能体记忆/MSCE_Memory-Skill_Co-Evolution_Long-Horizon_Agents/MSCE_Memory-Skill_Co-Evolution_Long-Horizon_Agents.md"
+    ],
+    "future-feedback": [
+      "20_Research/Papers/智能体记忆/Verifiable_Self-Evolution_Open-Ended_Dialogue_Skills/Verifiable_Self-Evolution_Open-Ended_Dialogue_Skills.md"
+    ],
+    "dynamic agent skills": [
+      "20_Research/Papers/智能体记忆/Dynamic_Agent_Skills_Lifecycle_Survey_Evolving_Skill_Libraries/Dynamic_Agent_Skills_Lifecycle_Survey_Evolving_Skill_Libraries.md"
+    ],
+    "h2sd": [
+      "20_Research/Papers/智能体记忆/H2SD_Hybrid_Hindsight_Self-Distillation/H2SD_Hybrid_Hindsight_Self-Distillation.md"
+    ]
+  },
+  "arxiv_ids": [
+    "2305.16291",
+    "2309.03409",
+    "2309.16797",
+    "2310.02170",
+    "2310.02304",
+    "2408.08435",
+    "2410.10762",
+    "2505.22954",
+    "2506.13131",
+    "2512.18746",
+    "2602.01869",
+    "2602.02474",
+    "2602.10560",
+    "2603.01145",
+    "2603.19461",
+    "2603.25158",
+    "2603.28716",
+    "2603.29919",
+    "2604.15034",
+    "2604.25850",
+    "2604.27660",
+    "2605.08670",
+    "2605.09192",
+    "2605.13527",
+    "2605.19576",
+    "2605.22057",
+    "2605.24117",
+    "2605.25430",
+    "2606.01139",
+    "2606.01993",
+    "2606.02355",
+    "2606.02994",
+    "2606.06416",
+    "2606.06893",
+    "2606.07436",
+    "2606.08671",
+    "2606.09316",
+    "2606.10677",
+    "2606.10813",
+    "2606.11435",
+    "2606.11680",
+    "2606.13177",
+    "2606.13681",
+    "2606.18829",
+    "2606.20659",
+    "2606.22030",
+    "2606.23195",
+    "2606.26294",
+    "2606.26511",
+    "2606.26669",
+    "2606.29178",
+    "2606.29502",
+    "2606.29538",
+    "2607.00272",
+    "2607.00871",
+    "2607.01480",
+    "2607.01709",
+    "2607.02579",
+    "2607.03451",
+    "2607.03691",
+    "2607.05202",
+    "2607.05297",
+    "2607.05690",
+    "2607.05844",
+    "2607.06447",
+    "2607.07321",
+    "2607.07436",
+    "2607.07676",
+    "2607.08497",
+    "2607.08716",
+    "2607.09711",
+    "2607.10113",
+    "2607.10441",
+    "2607.11288",
+    "2607.12227",
+    "2607.12625",
+    "2607.12790",
+    "2607.13591",
+    "2607.13683",
+    "2607.13854",
+    "2607.14408",
+    "2607.14777",
+    "2607.16352",
+    "2607.16621",
+    "2607.17352",
+    "2607.18955",
+    "2607.18966",
+    "2607.18973",
+    "2607.19096",
+    "2607.19592",
+    "2607.20668",
+    "2607.20999",
+    "2607.21447",
+    "2607.21461",
+    "2607.21971",
+    "2607.22529",
+    "2607.22962",
+    "2607.24097",
+    "2607.24300",
+    "2607.25560",
+    "2607.25853",
+    "2607.26598",
+    "2607.26637",
+    "2607.26643",
+    "2607.26760",
+    "2607.26784",
+    "2607.27056",
+    "2607.27360",
+    "2607.27834",
+    "2607.28048",
+    "2607.28272",
+    "2607.28576",
+    "2607.28692",
+    "2607.28777",
+    "2607.29032",
+    "2607.29055",
+    "2607.29181",
+    "2607.29209",
+    "2607.29241",
+    "2607.29252",
+    "2607.29347",
+    "2607.29468",
+    "2607.29561",
+    "2608.00155",
+    "2608.01285",
+    "2608.01630",
+    "2608.01672",
+    "2608.01678",
+    "2608.01742",
+    "2608.01918",
+    "2608.02356",
+    "2608.02508",
+    "2608.02560",
+    "2608.02636",
+    "2608.02680",
+    "2608.03468",
+    "2608.04872",
+    "2608.05204",
+    "2608.05245",
+    "2608.05563",
+    "2608.05604",
+    "2608.05810",
+    "2608.06153"
+  ]
+}

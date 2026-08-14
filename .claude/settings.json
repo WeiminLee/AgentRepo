@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /tmp/paper_analysis)",
+      "Read(//private/tmp/paper_analysis/**)",
+      "Bash(rm -rf * .*)"
+    ]
+  }
+}

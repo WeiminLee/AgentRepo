@@ -1,0 +1,25 @@
+{
+	"nodes":[
+		{"id":"6f0a7828ad9d0649","type":"text","text":"使用LLM 从单条完整的Trace出发直接生成skill","x":-1126,"y":-1158,"width":250,"height":60},
+		{"id":"extract-m1","type":"text","text":"单轨迹出发","x":-1380,"y":-1148,"width":130,"height":50,"color":"1"},
+		{"id":"484a5ba4efe7dfd8","type":"text","text":"根据执行结果生成针对skill的修复patch","x":-1126,"y":-1040,"width":250,"height":60},
+		{"id":"44b7978fc1e404af","type":"text","text":"从轨迹生成了skill如何验证？","x":-1200,"y":-520,"width":250,"height":60},
+		{"id":"23fabc1fbb3e48a4","type":"text","text":"使用生成和验证两个模型来约束skill的质量","x":-810,"y":-533,"width":250,"height":60},
+		{"id":"a198df02ef07e170","type":"file","file":"20_Research/Papers/AgentSkill/MIND-Skill_Quality-Guaranteed_Skill_Generation_via_Multi-Agent_Induction_and_Deduction.md","x":-80,"y":-612,"width":584,"height":400},
+		{"id":"a38b8c8066cf54d8","type":"text","text":"在后续的skill使用中迭代更新","x":-860,"y":-272,"width":250,"height":60},
+		{"id":"266ad4e7d34165b2","type":"file","file":"20_Research/Papers/AgentSkill/Trace2Skill_Distill_Trajectory-Local_Lessons_into_Transferable_Agent_Skills.md","x":-300,"y":-1040,"width":738,"height":268},
+		{"id":"8f2d042f9f694fe3","type":"text","text":"Trace2Skill","x":-497,"y":-321,"width":250,"height":60},
+		{"id":"19815b50e80f060c","x":-476,"y":-228,"width":250,"height":60,"type":"text","text":"skill-KD"}
+	],
+	"edges":[
+		{"id":"cb0a8a4bf535bc0d","fromNode":"extract-m1","fromSide":"right","toNode":"6f0a7828ad9d0649","toSide":"left"},
+		{"id":"6b79446abc793d2a","fromNode":"extract-m1","fromSide":"right","toNode":"484a5ba4efe7dfd8","toSide":"left"},
+		{"id":"4ba88719d052ef28","fromNode":"484a5ba4efe7dfd8","fromSide":"right","toNode":"266ad4e7d34165b2","toSide":"left"},
+		{"id":"2d00f3bb79d54835","fromNode":"extract-m1","fromSide":"right","toNode":"44b7978fc1e404af","toSide":"left"},
+		{"id":"fc5c9a974009b573","fromNode":"44b7978fc1e404af","fromSide":"right","toNode":"23fabc1fbb3e48a4","toSide":"left"},
+		{"id":"c594d8219943f702","fromNode":"23fabc1fbb3e48a4","fromSide":"right","toNode":"a198df02ef07e170","toSide":"left"},
+		{"id":"798b4109a7bfb596","fromNode":"44b7978fc1e404af","fromSide":"right","toNode":"a38b8c8066cf54d8","toSide":"left"},
+		{"id":"58b09b7dbd393070","fromNode":"a38b8c8066cf54d8","fromSide":"right","toNode":"8f2d042f9f694fe3","toSide":"left"},
+		{"id":"659e08f02537aab3","fromNode":"a38b8c8066cf54d8","fromSide":"right","toNode":"19815b50e80f060c","toSide":"left"}
+	]
+}

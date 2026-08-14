@@ -1,0 +1,22 @@
+{
+  "id": "conv-1786522072183-8e2wii8zx",
+  "providerId": "claude",
+  "title": "先看第一篇 Trace2Skill ， 回答问题： 他是怎么把trace 生成skill 或者生成p...",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1786522072191,
+  "lastActivityAt": 1786533809297,
+  "sessionId": "8abbdac3-9bde-4585-9a1f-186516ccceff",
+  "selectedModel": "haiku",
+  "providerState": {
+    "providerSessionId": "8abbdac3-9bde-4585-9a1f-186516ccceff"
+  },
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 97540,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 139264,
+    "contextWindow": 200000,
+    "contextTokens": 236804,
+    "percentage": 100
+  }
+}

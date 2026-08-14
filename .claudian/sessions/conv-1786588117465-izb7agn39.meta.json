@@ -1,0 +1,23 @@
+{
+  "id": "conv-1786588117465-izb7agn39",
+  "providerId": "claude",
+  "title": "/paper-analyze  重新深度这个paper。https://arxiv",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1786588117471,
+  "lastActivityAt": 1786592118145,
+  "sessionId": "078af8e0-a9d1-4735-9c36-27c3a22fea36",
+  "selectedModel": "haiku",
+  "providerState": {
+    "providerSessionId": "078af8e0-a9d1-4735-9c36-27c3a22fea36"
+  },
+  "currentNote": "20_Research/Papers/智能体记忆/SkillRevise_Improving_LLM-Authored_Agent_Skills_via_Trace-Conditioned_Skill_Revision.md",
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 84973,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 92160,
+    "contextWindow": 200000,
+    "contextTokens": 177133,
+    "percentage": 89
+  }
+}

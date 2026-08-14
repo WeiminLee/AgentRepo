@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "conversationId": "conv-1786597468219-ulvyyg2w4",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "id": "msg-1786597468242-3a60lma",
+      "userTurnOrdinal": 1,
+      "state": "accepted",
+      "localMessageId": "msg-1786597468216-4vt0ehw",
+      "timestamp": 1786597468216,
+      "rawDisplayText": "结合  /Users/lwm/dev/TencentDB-Agent-Memory 来看看 trace、如何蒸馏出skill",
+      "canonicalText": "结合  /Users/lwm/dev/TencentDB-Agent-Memory 来看看 trace、如何蒸馏出skill",
+      "context": {
+        "currentNote": {
+          "path": "Trace2Skill--产品侧.md"
+        }
+      },
+      "images": [],
+      "contentDigest": "75cd15b34eb771b7338f24637edd618cedc907a87883bf9145558cf4c6012ca7",
+      "providerUserMessageId": "a435b696-dcc7-45a6-b10d-93ae63983d0c",
+      "providerAssistantMessageId": "98aa6083-9057-403e-ae4c-62ad12bdad1d"
+    }
+  ]
+}

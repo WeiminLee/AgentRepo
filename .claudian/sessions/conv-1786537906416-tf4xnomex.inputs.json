@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "conversationId": "conv-1786537906416-tf4xnomex",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "id": "msg-1786537906457-gf87zho",
+      "userTurnOrdinal": 1,
+      "state": "accepted",
+      "localMessageId": "msg-1786537906412-xdx3mpn",
+      "timestamp": 1786537906412,
+      "rawDisplayText": "阅读，然后回答。trace 是如何蒸馏到skill的",
+      "canonicalText": "阅读，然后回答。trace 是如何蒸馏到skill的",
+      "context": {
+        "currentNote": {
+          "path": "20_Research/Papers/智能体记忆/AutoSkill_Experience-Driven_Lifelong_Learning_via_Skill_Self-Evolution.md"
+        }
+      },
+      "images": [],
+      "contentDigest": "6e728cb7b470fa6dab98efa3f2bb35bc9f2a3dd402289fe12c88b9a058c0b952",
+      "providerUserMessageId": "b39dcfb3-92d5-4e40-9333-7e1586c52122",
+      "providerAssistantMessageId": "0f8c09fe-aebb-4d73-9fd4-ce5cb638e0d9"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1786538011485-67pn07x",
+      "userTurnOrdinal": 2,
+      "state": "accepted",
+      "localMessageId": "msg-1786538011480-ref88i4",
+      "timestamp": 1786538011480,
+      "rawDisplayText": "用户的query。怎么可能做成skill 呢？ 太奇怪了",
+      "canonicalText": "用户的query。怎么可能做成skill 呢？ 太奇怪了",
+      "context": {
+        "editorSelection": {
+          "notePath": "20_Research/Papers/智能体记忆/AutoSkill_Experience-Driven_Lifelong_Learning_via_Skill_Self-Evolution.md",
+          "mode": "selection",
+          "selectedText": "CODESKILL",
+          "lineCount": 1,
+          "startLine": 112
+        }
+      },
+      "images": [],
+      "contentDigest": "12b6149d019ca17a349f3d7160089add183b2bb7fa24325fcaeafcd63b67f65c",
+      "providerUserMessageId": "5c8b8558-98b1-4a64-b974-0eb256649795",
+      "providerAssistantMessageId": "34b47b68-ec88-495a-a9e5-f36288bab9f3"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1786538117512-pvuood7",
+      "userTurnOrdinal": 3,
+      "state": "accepted",
+      "localMessageId": "msg-1786538117507-6zb48ds",
+      "timestamp": 1786538117507,
+      "rawDisplayText": "用户的query。是如何被做成的skill的？ 加入query中带有用户偏好 你阅读下paper 梳理后回答我",
+      "canonicalText": "用户的query。是如何被做成的skill的？ 加入query中带有用户偏好 你阅读下paper 梳理后回答我",
+      "context": {
+        "editorSelection": {
+          "notePath": "20_Research/Papers/智能体记忆/AutoSkill_Experience-Driven_Lifelong_Learning_via_Skill_Self-Evolution.md",
+          "mode": "selection",
+          "selectedText": "CODESKILL",
+          "lineCount": 1,
+          "startLine": 112
+        }
+      },
+      "images": [],
+      "contentDigest": "6654292d337cc3012b6db465b66f77f0c32fc1e54ee2252a758c95d493506a15",
+      "providerUserMessageId": "1b9881ac-fc9e-43c2-babc-8b48bc6e0f01",
+      "providerAssistantMessageId": "aaf0e60c-fc57-491b-9bdb-8281e78425e5"
+    }
+  ]
+}

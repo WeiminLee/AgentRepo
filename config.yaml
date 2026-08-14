@@ -1,0 +1,61 @@
+language: zh
+vault_path: /Users/lwm/WorkSpace/obsidian/AgentRepo
+papers_dir: 20_Research/Papers
+research_domains:
+  智能体记忆:
+    keywords:
+      - agent memory
+      - memory-augmented
+      - long-term memory
+      - episodic memory
+      - memory mechanism
+      - memory retrieval
+      - external memory
+      - memory bank
+      - memory module
+      - persistent memory
+      - working memory
+      - memory management
+      - conversational memory
+      - lifelong memory
+      - retrieval-augmented generation
+      - LLM agent memory
+      - memory-augmented LLM
+      - hierarchical memory
+      - memory consolidation
+    arxiv_categories:
+      - cs.AI
+      - cs.CL
+      - cs.LG
+      - cs.MA
+    priority: 5
+  自进化智能体:
+    keywords:
+      - self-evolving agent
+      - self-evolution
+      - self-improving
+      - self-improvement
+      - agent evolution
+      - evolving agent
+      - self-refine
+      - self-training
+      - self-adaptation
+      - autonomous improvement
+      - continual learning agent
+      - experience-driven learning
+      - lifelong learning
+      - open-ended learning
+      - self-play
+      - recursive self-improvement
+      - self-evolving LLM
+      - agent self-optimization
+    arxiv_categories:
+      - cs.AI
+      - cs.CL
+      - cs.LG
+      - cs.MA
+      - cs.NE
+    priority: 5
+excluded_keywords:
+  - workshop
+semantic_scholar_api_key: ''

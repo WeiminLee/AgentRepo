@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "conversationId": "conv-1786609453465-dpn7adxy5",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "id": "msg-1786609453515-vfzccrs",
+      "userTurnOrdinal": 1,
+      "state": "accepted",
+      "localMessageId": "msg-1786609453454-jjgbe1v",
+      "timestamp": 1786609453454,
+      "rawDisplayText": "重新画一张图解答 everos中 cluster 算法。 使用gen-image 来绘图",
+      "canonicalText": "重新画一张图解答 everos中 cluster 算法。 使用gen-image 来绘图",
+      "context": {
+        "currentNote": {
+          "path": "Trace2Skill--产品侧.md"
+        }
+      },
+      "images": [],
+      "contentDigest": "b06473603ebc25010cfe82f1c2aa670e10331e6d647d887e9bb4f0da4b3cffa4",
+      "providerUserMessageId": "97663ea7-dab8-4a75-a87d-e14e5c4ceb72"
+    }
+  ]
+}

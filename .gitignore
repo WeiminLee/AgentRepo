@@ -1,0 +1,26 @@
+# Python virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Temp files
+tmp/
+
+# Obsidian machine-specific
+.obsidian/workspace.json
+.obsidian/workspace.json.bak
+.obsidian/cache/
+
+# Run logs
+.deeppapernote_runs/
+
+# Archives (redundant with PDFs)
+*.tar.gz
+*.zip
+
+# Node modules (if any)
+node_modules/

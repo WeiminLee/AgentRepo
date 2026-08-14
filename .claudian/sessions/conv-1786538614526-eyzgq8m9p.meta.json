@@ -1,0 +1,22 @@
+{
+  "id": "conv-1786538614526-eyzgq8m9p",
+  "providerId": "claude",
+  "title": "阅读这个。梳理 trace 怎么蒸馏到skill",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1786538614532,
+  "lastActivityAt": 1786538650541,
+  "sessionId": "1fcb155a-7c7d-495f-b41e-a0c449b08e94",
+  "selectedModel": "haiku",
+  "providerState": {
+    "providerSessionId": "1fcb155a-7c7d-495f-b41e-a0c449b08e94"
+  },
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 71153,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 3072,
+    "contextWindow": 200000,
+    "contextTokens": 74225,
+    "percentage": 37
+  }
+}

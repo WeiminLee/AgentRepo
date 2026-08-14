@@ -1,0 +1,10 @@
+{
+  "status": "ok",
+  "script": "fetch_pdf.py",
+  "paper_id": "title:b9ff6fcc3491",
+  "title": "2606.18829v1",
+  "pdf_path": "/Users/lwm/WorkSpace/obsidian/AgentRepo/Papers/2606.18829v1.pdf",
+  "pdf_source": "local_pdf",
+  "source_url": "/Users/lwm/WorkSpace/obsidian/AgentRepo/Papers/2606.18829v1.pdf",
+  "pdf_url": ""
+}

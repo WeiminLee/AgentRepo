@@ -1,0 +1,4 @@
+interface:
+  display_name: "PDF Text Extraction"
+  short_description: "Extract PDF text with local Python fallbacks"
+  default_prompt: "Use $pdf-text-extraction to extract readable text from a local PDF."

@@ -1,0 +1,23 @@
+{
+  "id": "conv-1786535784482-h94z465r0",
+  "providerId": "claude",
+  "title": "阅读这篇--梳理 下 trace 是如何到skill的",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1786535784500,
+  "lastActivityAt": 1786535818562,
+  "sessionId": "82a9be01-e5c5-45fa-a439-cff8379d8358",
+  "selectedModel": "haiku",
+  "providerState": {
+    "providerSessionId": "82a9be01-e5c5-45fa-a439-cff8379d8358"
+  },
+  "currentNote": "20_Research/Papers/AgentSkill/Skill-Pro_Learning_Reusable_Skills_via_Non-Parametric_PPO.md",
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 71170,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 3072,
+    "contextWindow": 200000,
+    "contextTokens": 74242,
+    "percentage": 37
+  }
+}

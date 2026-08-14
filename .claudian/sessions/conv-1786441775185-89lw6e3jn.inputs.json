@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "conversationId": "conv-1786441775185-89lw6e3jn",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "id": "msg-1786441775313-jewvig8",
+      "userTurnOrdinal": 1,
+      "state": "accepted",
+      "localMessageId": "msg-1786441775179-lwqgshr",
+      "timestamp": 1786441775179,
+      "rawDisplayText": "这个文章中 skill 是如何从trace 中创建出来的",
+      "canonicalText": "这个文章中 skill 是如何从trace 中创建出来的",
+      "context": {
+        "currentNote": {
+          "path": "20_Research/Papers/自进化智能体/MUSE-Autoskill_Self-Evolving_Agents_via_Skill_Creation_Memory_Management_and_Evaluation.md"
+        }
+      },
+      "images": [],
+      "contentDigest": "9e95f997288a59065c276fec392ba64b242092b60a9bffcde64c51d59f958419",
+      "providerUserMessageId": "6916d221-d58c-4516-91fa-be80752519f0",
+      "providerAssistantMessageId": "edfb0cb3-57ca-46e0-b9fd-38884f76b6ff"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1786445667287-7itrjkc",
+      "userTurnOrdinal": 2,
+      "state": "accepted",
+      "localMessageId": "msg-1786445667281-mpgswft",
+      "timestamp": 1786445667281,
+      "rawDisplayText": "curate 什么意思/翻译",
+      "canonicalText": "curate 什么意思/翻译",
+      "images": [],
+      "contentDigest": "f399b6a784882c03af9cd477b5c5ae51e8176e42040150ecdb0837bafbe854f4",
+      "providerUserMessageId": "0e911fc0-dbd1-4489-a217-ede895ceeebc",
+      "providerAssistantMessageId": "afb81602-9747-41c5-ac29-79c1e8cbff88"
+    }
+  ]
+}

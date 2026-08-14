@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "conversationId": "conv-1786596721725-8gz5aff16",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "id": "msg-1786596721748-13tytyc",
+      "userTurnOrdinal": 1,
+      "state": "accepted",
+      "localMessageId": "msg-1786596721722-854dt7e",
+      "timestamp": 1786596721722,
+      "rawDisplayText": "SkillClaw. 结合代码一起看 /Users/lwm/dev/SkillClaw  。  trace蒸馏到skill的过程",
+      "canonicalText": "SkillClaw. 结合代码一起看 /Users/lwm/dev/SkillClaw  。  trace蒸馏到skill的过程",
+      "context": {
+        "currentNote": {
+          "path": "Trace2Skill--产品侧.md"
+        }
+      },
+      "images": [],
+      "contentDigest": "d189a1371a9db1016d161c2e8fb4d2684ec26649ff0e3d07bb139287ca4de29d",
+      "providerUserMessageId": "43870508-534e-40e5-ba65-35decfd9661e",
+      "providerAssistantMessageId": "ccb83205-04ef-46ce-a42c-9f11d9375ad0"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1786597193566-p0fgprs",
+      "userTurnOrdinal": 2,
+      "state": "accepted",
+      "localMessageId": "msg-1786597193561-1esvvzd",
+      "timestamp": 1786597193561,
+      "rawDisplayText": "最大的创新点是什么？ 对比 everos的话",
+      "canonicalText": "最大的创新点是什么？ 对比 everos的话",
+      "images": [],
+      "contentDigest": "1f7e3e5b8ea59f91b5764c66c1fa9a985909762b01ce7a2f224af16f55a2e322",
+      "providerUserMessageId": "e66dbd15-6a03-4ffa-aa20-688a9f5a2d8b",
+      "providerAssistantMessageId": "f82d0896-ebe8-4d41-8ccf-b5ab2a329a7c"
+    }
+  ]
+}

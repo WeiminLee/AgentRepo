@@ -1,0 +1,22 @@
+{
+  "id": "conv-1786585741363-yv2e9sl6v",
+  "providerId": "claude",
+  "title": "结论2 什么意思",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1786585741371,
+  "lastActivityAt": 1786585894341,
+  "sessionId": "dced29bd-0fbc-40d1-8829-1df2998e0ea0",
+  "selectedModel": "haiku",
+  "providerState": {
+    "providerSessionId": "dced29bd-0fbc-40d1-8829-1df2998e0ea0"
+  },
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 72624,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 37888,
+    "contextWindow": 200000,
+    "contextTokens": 110512,
+    "percentage": 55
+  }
+}

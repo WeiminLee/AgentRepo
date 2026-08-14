@@ -1,0 +1,23 @@
+{
+  "id": "conv-1786592474574-2ui0j1lik",
+  "providerId": "claude",
+  "title": "`pinned` 正交豁免--这句话什么意思",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1786592474581,
+  "lastActivityAt": 1786596544744,
+  "sessionId": "4f96ede6-b4c2-4f02-8c8b-53946437105d",
+  "selectedModel": "haiku",
+  "providerState": {
+    "providerSessionId": "4f96ede6-b4c2-4f02-8c8b-53946437105d"
+  },
+  "currentNote": "Trace2Skill--产品侧.md",
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 103674,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 82944,
+    "contextWindow": 200000,
+    "contextTokens": 186618,
+    "percentage": 93
+  }
+}

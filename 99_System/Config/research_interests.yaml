@@ -1,0 +1,76 @@
+language: zh
+vault_path: /Users/lwm/WorkSpace/obsidian/AgentRepo
+papers_dir: 20_Research/Papers
+research_domains:
+  智能体记忆:
+    keywords:
+      - agent memory
+      - memory-augmented
+      - long-term memory
+      - episodic memory
+      - memory mechanism
+      - memory retrieval
+      - external memory
+      - memory bank
+      - memory module
+      - persistent memory
+      - working memory
+      - memory management
+      - conversational memory
+      - lifelong memory
+      - retrieval-augmented generation
+      - LLM agent memory
+      - memory-augmented LLM
+      - hierarchical memory
+      - memory consolidation
+    arxiv_categories:
+      - cs.AI
+      - cs.CL
+      - cs.LG
+      - cs.MA
+    priority: 5
+  自进化智能体:
+    keywords:
+      - self-evolving agent
+      - self-evolving LLM
+      - self-evolving agent framework
+      - self-improving agent
+      - agent self-improvement
+      - agent self-improvement loop
+      - agent evolution
+      - evolving agent
+      - agent self-optimization
+      - recursive self-improvement
+      - self-refine
+      - self-reflection agent
+      - experience-driven agent
+      - experience-driven learning
+      - memory-driven evolution
+      - skill acquisition
+      - self-generated curriculum
+      - agentic self-training
+      - test-time self-improvement
+      - autonomous improvement
+      - continual learning agent
+    arxiv_categories:
+      - cs.AI
+      - cs.CL
+      - cs.LG
+      - cs.MA
+      - cs.NE
+    priority: 5
+excluded_keywords:
+  - workshop
+semantic_scholar_api_key: ''
+
+# 检索同义词组：focus 关键词与任一组内词条“共享英文单词”即视为同组，
+# 把整组词并进检索（提升召回，解决“同一概念不同用词”的漏纸）。
+# 例如 focus 含 "workflow induction" 时，会自动带上 SOP / standard operating procedure /
+# workflow 等，从而召回 EvoSOP 这类用词不同的论文。
+retrieval_synonym_groups:
+  - [skill, skills, procedural skill, reusable skill, skill library, skill acquisition, skill induction, skill discovery]
+  - [SOP, standard operating procedure, workflow, workflow induction, workflow distillation, procedural, atomic action, tool optimization]
+  - [agent trace, agent traces, interaction trace, trajectory, trajectory distillation, learning from trajectories, agent trajectory, trace data]
+  - [experience reuse, experience distillation, experience extraction, experience-driven, episodic experience, distill policy, policy distillation, rule induction]
+  - [policy extraction, policy distillation, distill policy, rule induction, policy induction]
+  - [tool learning, tool use, tool-making, tool optimization, atomic action]

@@ -1,0 +1,23 @@
+{
+  "id": "conv-1786609515728-g6u7qu7yx",
+  "providerId": "claude",
+  "title": "你需要结合代码去看 实现 。重新画一张图解答 everos中 cluster 算法。 使用gen-i...",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1786609515734,
+  "lastActivityAt": 1786609968276,
+  "sessionId": "d5e260a1-1338-46d3-a847-f2ca280b7855",
+  "selectedModel": "haiku",
+  "providerState": {
+    "providerSessionId": "d5e260a1-1338-46d3-a847-f2ca280b7855"
+  },
+  "currentNote": "Trace2Skill--产品侧.md",
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 75013,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 81920,
+    "contextWindow": 200000,
+    "contextTokens": 156933,
+    "percentage": 78
+  }
+}

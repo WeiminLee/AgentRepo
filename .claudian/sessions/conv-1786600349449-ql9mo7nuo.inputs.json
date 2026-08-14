@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "conversationId": "conv-1786600349449-ql9mo7nuo",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "id": "msg-1786600349521-ek9p9dc",
+      "userTurnOrdinal": 1,
+      "state": "accepted",
+      "localMessageId": "msg-1786600349446-cazt261",
+      "timestamp": 1786600349446,
+      "rawDisplayText": "查看今天的论文推荐，看看 有没有值得 挖掘的 关于 从trace或者memory 中蒸馏出skill的 相关paper",
+      "canonicalText": "查看今天的论文推荐，看看 有没有值得 挖掘的 关于 从trace或者memory 中蒸馏出skill的 相关paper",
+      "context": {
+        "currentNote": {
+          "path": "10_Daily/2026-08-13论文推荐.md"
+        }
+      },
+      "images": [],
+      "contentDigest": "d731ca7d8785ca5d49fe0b66f8bf9e3a64c78ebf4f7ebd84a57d1f0443a1e1fa",
+      "providerUserMessageId": "1d2da6fd-08a4-49f6-bdc3-1c5f91f63574",
+      "providerAssistantMessageId": "9cc95e29-bfb6-4ee2-85b3-cc5fd7af9c8e"
+    }
+  ]
+}

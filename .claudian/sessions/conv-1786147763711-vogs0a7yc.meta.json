@@ -1,0 +1,18 @@
+{
+  "id": "conv-1786147763711-vogs0a7yc",
+  "providerId": "claude",
+  "title": "看看这个文档",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1786147763735,
+  "lastActivityAt": 1786147764164,
+  "sessionId": null,
+  "selectedModel": "haiku",
+  "providerState": {
+    "previousProviderSessionIds": [
+      "14c8d829-23e2-4022-98f2-c6b6cbe3118f"
+    ]
+  },
+  "currentNote": "Trace2Skill-调研总结.md",
+  "isPinned": false,
+  "isArchived": true
+}

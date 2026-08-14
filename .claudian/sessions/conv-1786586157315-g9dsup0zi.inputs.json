@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "conversationId": "conv-1786586157315-g9dsup0zi",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "id": "msg-1786586157345-5x2gf1c",
+      "userTurnOrdinal": 1,
+      "state": "accepted",
+      "localMessageId": "msg-1786586157309-q9vsps2",
+      "timestamp": 1786586157309,
+      "rawDisplayText": "消融实验需要重新写",
+      "canonicalText": "消融实验需要重新写",
+      "context": {
+        "currentNote": {
+          "path": "20_Research/Papers/AgentSkill/From_Atomic_Actions_to_SOPs_EvoSOP.md"
+        },
+        "editorSelection": {
+          "notePath": "20_Research/Papers/AgentSkill/From_Atomic_Actions_to_SOPs_EvoSOP.md",
+          "mode": "selection",
+          "selectedText": "**消融实验（Figure: abres）**：\n- 移除 **Reviewer（剪枝）影响最大**：两数据集成功率显著下降，印证\"Constructor 也会造出低质工具，缺乏反馈过滤会堆积成臃肿工具集干扰决策\"，也解释了 EvoSOP 与一次性 ASI 的差距——**主动工具管理与工具创建同等关键**。\n- 移除 **Merger** 也导致性能退化：合并把窄范围任务专用序列泛化为通用 SOP，使其被更频繁调用、更不易被误剪，起到\"正则化\"作用，保障系统长期稳定。\n- 结论：EvoSOP 的优势来自各模块**协同**（完整生命周期管理），而非单一模块。",
+          "lineCount": 4,
+          "startLine": 209
+        }
+      },
+      "images": [],
+      "contentDigest": "cdcb6c5cb7c7132a972edd242585eeb51716272beb1b7b180c98a935e9f3db93",
+      "providerUserMessageId": "d3798cb0-5270-416e-8df1-46e8ad04ce5b",
+      "providerAssistantMessageId": "3671fe1f-a07a-489b-be48-f9b95fcc64c0"
+    }
+  ]
+}

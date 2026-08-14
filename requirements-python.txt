@@ -1,0 +1,16 @@
+pymupdf
+pypdf
+pdfplumber
+Pillow
+PyYAML
+beautifulsoup4
+lxml
+requests
+httpx
+numpy
+pandas
+matplotlib
+jupyterlab
+ipykernel
+tqdm
+rich

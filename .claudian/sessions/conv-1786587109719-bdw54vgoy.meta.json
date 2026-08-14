@@ -1,0 +1,23 @@
+{
+  "id": "conv-1786587109719-bdw54vgoy",
+  "providerId": "claude",
+  "title": "阅读 然后解释 怎么做的 trace 蒸馏到skill",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1786587109734,
+  "lastActivityAt": 1786587141057,
+  "sessionId": "91719d20-718e-4003-b86a-ab393f167a8f",
+  "selectedModel": "haiku",
+  "providerState": {
+    "providerSessionId": "91719d20-718e-4003-b86a-ab393f167a8f"
+  },
+  "currentNote": "20_Research/Papers/AgentSkill/MIND-Skill_Quality-Guaranteed_Skill_Generation_via_Multi-Agent_Induction_and_Deduction.md",
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 71187,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 3072,
+    "contextWindow": 200000,
+    "contextTokens": 74259,
+    "percentage": 37
+  }
+}

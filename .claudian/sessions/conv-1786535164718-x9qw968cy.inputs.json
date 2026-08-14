@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "conversationId": "conv-1786535164718-x9qw968cy",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "id": "msg-1786535164816-h64brjn",
+      "userTurnOrdinal": 1,
+      "state": "accepted",
+      "localMessageId": "msg-1786535164711-wmfcnbp",
+      "timestamp": 1786535164711,
+      "rawDisplayText": "这个paper 中 有咩用最终形成skill 呢？还是只生成FWG 为止呢？",
+      "canonicalText": "这个paper 中 有咩用最终形成skill 呢？还是只生成FWG 为止呢？",
+      "context": {
+        "currentNote": {
+          "path": "20_Research/Papers/智能体记忆/ToolLIFT_Lifting_Tool-Specific_Trajectories_into_Function-Level_Graphs_for_Generalizable_Tool_Planning.md"
+        }
+      },
+      "images": [],
+      "contentDigest": "5bbcf6b07fb1ca896ffb210ae5882ffd51008b680aa4d8bbf7e6b6dcc6a89dba",
+      "providerUserMessageId": "23d8a675-4992-4255-8143-029b1d724e95",
+      "providerAssistantMessageId": "ef8a82cc-66e7-4531-a55e-e280f0a861cd"
+    }
+  ]
+}

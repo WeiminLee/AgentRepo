@@ -1,0 +1,23 @@
+{
+  "id": "conv-1786600349449-ql9mo7nuo",
+  "providerId": "claude",
+  "title": "查看今天的论文推荐，看看 有没有值得 挖掘的 关于 从trace或者memory 中蒸馏出skill...",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1786600349455,
+  "lastActivityAt": 1786600417620,
+  "sessionId": "f6dd3fe4-e42a-4c2e-bacd-f1b7170ab549",
+  "selectedModel": "haiku",
+  "providerState": {
+    "providerSessionId": "f6dd3fe4-e42a-4c2e-bacd-f1b7170ab549"
+  },
+  "currentNote": "10_Daily/2026-08-13论文推荐.md",
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 71255,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 57344,
+    "contextWindow": 200000,
+    "contextTokens": 128599,
+    "percentage": 64
+  }
+}

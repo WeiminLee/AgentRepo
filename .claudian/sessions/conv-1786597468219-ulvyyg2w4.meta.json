@@ -1,0 +1,23 @@
+{
+  "id": "conv-1786597468219-ulvyyg2w4",
+  "providerId": "claude",
+  "title": "结合  /Users/lwm/dev/TencentDB-Agent-Memory 来看看 trac...",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1786597468223,
+  "lastActivityAt": 1786597569614,
+  "sessionId": "6cef1ba0-75fa-4b4b-a7b7-88273beebce1",
+  "selectedModel": "haiku",
+  "providerState": {
+    "providerSessionId": "6cef1ba0-75fa-4b4b-a7b7-88273beebce1"
+  },
+  "currentNote": "Trace2Skill--产品侧.md",
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 71710,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 129024,
+    "contextWindow": 200000,
+    "contextTokens": 200734,
+    "percentage": 100
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "conv-1783477673691-4ssqsldly",
+  "providerId": "claude",
+  "title": "？",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1783477673692,
+  "lastActivityAt": 1783477674373,
+  "sessionId": null,
+  "providerState": {
+    "previousProviderSessionIds": [
+      "d602d122-bbec-41e6-b8ef-42b09fe046fd"
+    ]
+  },
+  "modelRecoverySource": {
+    "sessionId": "d602d122-bbec-41e6-b8ef-42b09fe046fd",
+    "providerState": {
+      "providerSessionId": "d602d122-bbec-41e6-b8ef-42b09fe046fd"
+    }
+  },
+  "currentNote": "Papers/2512.18746v1.pdf",
+  "isPinned": false,
+  "isArchived": true,
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 0,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 0,
+    "contextWindow": 200000,
+    "contextTokens": 0,
+    "percentage": 0
+  }
+}

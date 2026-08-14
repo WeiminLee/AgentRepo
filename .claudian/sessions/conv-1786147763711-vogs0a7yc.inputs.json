@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "conversationId": "conv-1786147763711-vogs0a7yc",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "id": "msg-1786147763804-uc0milm",
+      "userTurnOrdinal": 1,
+      "state": "accepted",
+      "localMessageId": "msg-1786147763706-0omca2e",
+      "timestamp": 1786147763706,
+      "rawDisplayText": "看看这个文档",
+      "canonicalText": "看看这个文档",
+      "context": {
+        "currentNote": {
+          "path": "Trace2Skill-方法论汇报版.md"
+        }
+      },
+      "images": [],
+      "contentDigest": "fa6fbe37baa884e6dc5bfe32eeb59575fd862f691900598dc21700318511efb4",
+      "providerUserMessageId": "62d797c8-00c4-46cd-b1c1-26d7323d304b"
+    }
+  ]
+}

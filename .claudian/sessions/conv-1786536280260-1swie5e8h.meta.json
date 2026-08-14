@@ -1,0 +1,23 @@
+{
+  "id": "conv-1786536280260-1swie5e8h",
+  "providerId": "claude",
+  "title": "重新输出这个paper的 详细阅读 paper-analysis",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1786536280267,
+  "lastActivityAt": 1786537657096,
+  "sessionId": "2a9a1291-1ddd-402e-8762-c30862ea77d9",
+  "selectedModel": "haiku",
+  "providerState": {
+    "providerSessionId": "2a9a1291-1ddd-402e-8762-c30862ea77d9"
+  },
+  "currentNote": "20_Research/Papers/自进化智能体/EvoAgentBench_Benchmarking_Agent_Self-Evolution_via_Ability_Transfer.md",
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 88146,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 4096,
+    "contextWindow": 200000,
+    "contextTokens": 92242,
+    "percentage": 46
+  }
+}

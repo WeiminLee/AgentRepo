@@ -1,0 +1,573 @@
+{
+  "total_found": 250,
+  "total_filtered": 12,
+  "top_papers": [
+    {
+      "id": "2608.01678",
+      "arxiv_id": "2608.01678",
+      "title": "Progressive Agent Skill Generation via Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2608.01678",
+      "pdf_url": "https://arxiv.org/pdf/2608.01678",
+      "published": "2026-08-03",
+      "publicationDate": "2026-08-03",
+      "authors": [
+        {
+          "name": "Junhao Shen"
+        },
+        {
+          "name": "Zhanqiu Zhang"
+        },
+        {
+          "name": "Yiwen Guo"
+        },
+        {
+          "name": "Hong Cheng"
+        }
+      ],
+      "matched_domain": "自进化智能体",
+      "matched_keywords": [
+        "skill generation",
+        "reinforcement learning",
+        "experience-to-skill",
+        "document-to-skill",
+        "rollback reward",
+        "skill editing"
+      ],
+      "summary": "Existing skill generation methods largely rely on heuristics or pipeline-style consolidation, which must be specially designed for different evidence sources. In contrast, learning-based approaches offer a more unified way to model skill generation across heterogeneous sources. However, learning-based skill generation remains challenging because skills lack a natural supervision signal based on relevance or correctness; their value can largely be determined only by whether they improve the behavior of the agent on downstream tasks. To address this challenge, we propose Skill-alpha, a reinforcement learning method for progressively generating high-quality agent skills. Specifically, we formulate skill generation as a sequential editing process that decomposes skill construction into individually evaluable edits, and introduce a novel rollback reward that evaluates each edit by comparing downstream execution under the original and edited skills on an anchored query. Extensive experiments show that Skill-alpha generates more effective skills than methods based on heuristics or pipelines in both document-to-skill and experience-to-skill settings. Under the main GPT-4o worker, Skill-alpha improves average downstream success rates over the strongest skill-generation baseline by 3.3 points on CL-Bench and 6.7 points on tau2-bench.",
+      "scores": {
+        "relevance": 4.5,
+        "recency": 3.0,
+        "popularity": 2.0,
+        "quality": 3.0,
+        "recommendation": 9.6
+      }
+    },
+    {
+      "id": "2607.25560",
+      "arxiv_id": "2607.25560",
+      "title": "Agent Skills Matter: Inferring Proprietary Skills from Execution Trajectories",
+      "url": "https://arxiv.org/abs/2607.25560",
+      "pdf_url": "https://arxiv.org/pdf/2607.25560",
+      "published": "2026-07-28",
+      "publicationDate": "2026-07-28",
+      "authors": [
+        {
+          "name": "Jianing Geng"
+        },
+        {
+          "name": "Ruiqi He"
+        },
+        {
+          "name": "Zekun Fei"
+        },
+        {
+          "name": "Biao Yi"
+        },
+        {
+          "name": "Xuansheng Wu"
+        },
+        {
+          "name": "Ruijie Wang"
+        },
+        {
+          "name": "Zheli Liu"
+        },
+        {
+          "name": "Xia Hu"
+        },
+        {
+          "name": "Qingkai Zeng"
+        }
+      ],
+      "matched_domain": "自进化智能体",
+      "matched_keywords": [
+        "skill leakage",
+        "execution trajectories",
+        "skill reconstruction",
+        "black-box",
+        "SigLeak",
+        "behavioral side channel"
+      ],
+      "summary": "Agent skills package reusable procedures that improve downstream performance. Their lightweight, portable form enables marketplace monetization and private deployment behind cloud-hosted agent interfaces, giving providers incentives to keep high-value skills proprietary. Yet hiding the artifacts does not conceal their behavioral effects, which remain observable in execution trajectories and form a behavioral side channel. We define this exposure as Skill Leakage: reconstructing proprietary skills from trajectories elicited by benign queries, without reference answers or success labels. We introduce SigLeak, a black-box framework that exploits recurring skill signatures in agent behavior. It constructs diverse, decision-rich diagnostic tasks, contrasts matched skill-enabled and skill-disabled trajectories, and iteratively refines a reconstructed skill from the isolated patterns. Across five scenarios, three model families, and three agent frameworks, SigLeak outperforms or matches three baselines in nearly every setting. It raises the success rate by 6.88 percentage points over the skill-disabled reference on average and achieves the highest overall SkillSim.",
+      "scores": {
+        "relevance": 4.5,
+        "recency": 3.0,
+        "popularity": 2.0,
+        "quality": 3.0,
+        "recommendation": 9.4
+      }
+    },
+    {
+      "id": "2606.26669",
+      "arxiv_id": "2606.26669",
+      "title": "SKILL-DISCO: Distilling and Compiling Agent Traces into Reusable Procedural Skills",
+      "url": "https://arxiv.org/abs/2606.26669",
+      "pdf_url": "https://arxiv.org/pdf/2606.26669",
+      "published": "2026-06-25",
+      "publicationDate": "2026-06-25",
+      "authors": [
+        {
+          "name": "Zhongxin Guo"
+        },
+        {
+          "name": "Danrui Qi"
+        },
+        {
+          "name": "Hanwen Gu"
+        },
+        {
+          "name": "Peng Cheng"
+        },
+        {
+          "name": "Yongqiang Xiong"
+        }
+      ],
+      "matched_domain": "自进化智能体",
+      "matched_keywords": [
+        "skill distillation",
+        "procedural skills",
+        "FSM",
+        "control-flow subgraph",
+        "trace compilation",
+        "SkillDisCo"
+      ],
+      "summary": "Agents often repeatedly solve similar task instances from scratch, leading to unnecessary reasoning cost and long execution traces. Prior work has explored workflow reuse and executable skill induction, but it remains unclear which task scenarios admit procedural skills and how the shared procedural structure should be represented across successful traces. We study this problem in FSM-defined scenarios, where successful traces can be viewed as paths in an unknown transition graph, and formulate procedural skills as reusable parameterized control-flow subgraphs. Based on this view, we introduce SkillDisCo, a distillation-and-compilation framework that distills reusable PFSM subgraphs from successful traces and compiles them into callable, executable, and verifiable procedural skills. Experiments on ALFWorld and WebArena show that SkillDisCo improves success rates and reduces agent turns across benchmarks and model scales.",
+      "scores": {
+        "relevance": 4.5,
+        "recency": 3.0,
+        "popularity": 2.0,
+        "quality": 3.0,
+        "recommendation": 9.3
+      }
+    },
+    {
+      "id": "2605.08670",
+      "arxiv_id": "2605.08670",
+      "title": "MIND-Skill: Quality-Guaranteed Skill Generation via Multi-Agent Induction and Deduction",
+      "url": "https://arxiv.org/abs/2605.08670",
+      "pdf_url": "https://arxiv.org/pdf/2605.08670",
+      "published": "2026-05-09",
+      "publicationDate": "2026-05-09",
+      "authors": [
+        {
+          "name": "Yixuan Li"
+        },
+        {
+          "name": "Mingshu Cai"
+        },
+        {
+          "name": "Ziyang Xiao"
+        },
+        {
+          "name": "Wanyuan Wang"
+        },
+        {
+          "name": "Yanchen Deng"
+        },
+        {
+          "name": "Bo An"
+        }
+      ],
+      "matched_domain": "自进化智能体",
+      "matched_keywords": [
+        "skill induction",
+        "skill deduction",
+        "reconstruction loss",
+        "TextGrad",
+        "trajectory reconstruction",
+        "quality guarantee",
+        "MIND-Skill"
+      ],
+      "summary": "LLM powered AI agents struggle with complex, multi-step real-world tasks that demand domain-specific procedural knowledge. Reusable agent skills, which encapsulate successful problem-solving strategies, offer a natural remedy by enabling agents to build on prior experience. However, curating such skills has largely remained a manual endeavor. We present MIND-Skill (Multi-agent Induction and Deduction for Skills), a framework that automatically induces generalizable skills from successful trajectories with robust quality guarantees. MIND-Skill consists of an induction agent which abstracts reusable skills from successful trajectories, and a deduction agent which reconstructs trajectories by following the induced skills. To guarantee quality, we introduce a reconstruction loss, an outcome loss, and a rubric loss, jointly optimized with TextGrad. Experiments on AppWorld and BFCL-v3 show that MIND-Skill consistently outperforms concurrent skill generation methods.",
+      "scores": {
+        "relevance": 4.5,
+        "recency": 2.0,
+        "popularity": 2.0,
+        "quality": 3.0,
+        "recommendation": 9.0
+      }
+    },
+    {
+      "id": "2605.11946",
+      "arxiv_id": "2605.11946",
+      "title": "Counterfactual Trace Auditing of LLM Agent Skills",
+      "url": "https://arxiv.org/abs/2605.11946",
+      "pdf_url": "https://arxiv.org/pdf/2605.11946",
+      "published": "2026-05-12",
+      "publicationDate": "2026-05-12",
+      "authors": [
+        {
+          "name": "Xiaolin Zhou"
+        },
+        {
+          "name": "Jinbo Liu"
+        },
+        {
+          "name": "Li Li"
+        },
+        {
+          "name": "Ryan A. Rossi"
+        },
+        {
+          "name": "Xiyang Hu"
+        }
+      ],
+      "matched_domain": "自进化智能体",
+      "matched_keywords": [
+        "counterfactual trace auditing",
+        "skill influence pattern",
+        "skill evaluation",
+        "CTA",
+        "SWE-Skills-Bench"
+      ],
+      "summary": "LLM agents are increasingly augmented with agent skills. Current evaluation methods for skills remain limited: most deployed benchmarks report only pass rate before and after a skill is attached, treating the skill as a black box change to agent behavior. We introduce Counterfactual Trace Auditing (CTA), a framework for measuring how a skill changes agent behavior. CTA pairs each with-skill agent trace with a without-skill counterpart on the same task, segments both traces into goal directed phases, aligns the phases, and emits structured Skill Influence Pattern (SIP) annotations. These annotations describe the behavioral effect of a skill rather than only its task outcome. On SWE-Skills-Bench with Claude across 49 tasks, pass rate changes by only +0.3pp on average, yet CTA identifies 522 SIP instances showing the skills substantially reshape behavior even when pass rate is nearly unchanged.",
+      "scores": {
+        "relevance": 4.0,
+        "recency": 2.0,
+        "popularity": 2.0,
+        "quality": 3.0,
+        "recommendation": 8.6
+      }
+    },
+    {
+      "id": "2606.17628",
+      "arxiv_id": "2606.17628",
+      "title": "OPD-Evolver: Cultivating Holistic Agent Evolver via On-Policy Distillation",
+      "url": "https://arxiv.org/abs/2606.17628",
+      "pdf_url": "https://arxiv.org/pdf/2606.17628",
+      "published": "2026-06-16",
+      "publicationDate": "2026-06-16",
+      "authors": [
+        {
+          "name": "Guibin Zhang"
+        },
+        {
+          "name": "Xun Xu"
+        },
+        {
+          "name": "Yanwei Yue"
+        },
+        {
+          "name": "Zikun Su"
+        },
+        {
+          "name": "Wangchunshu Zhou"
+        },
+        {
+          "name": "Xiaobin Hu"
+        },
+        {
+          "name": "Shuicheng Yan"
+        }
+      ],
+      "matched_domain": "自进化智能体",
+      "matched_keywords": [
+        "on-policy distillation",
+        "memory hierarchy",
+        "self-evolving agent",
+        "experience distillation",
+        "four-level memory",
+        "OPD-Evolver"
+      ],
+      "summary": "Memory has become a standard substrate for self-evolving agents, yet retaining experience is not the same as learning how to evolve through it. Existing memory agents can store trajectories, retrieve reflections, or accumulate skills, but often lack the holistic competence to select useful experience, act on it, write reusable knowledge, and maintain a growing repository. We introduce OPD-Evolver, a slow-fast co-evolution framework that cultivates such an agent evolver through on-policy self-distillation. In the fast loop, OPD-Evolver interacts with a four-level memory hierarchy to read, use, write, and maintain experience for rapid test-time evolution. In the slow loop, outcome-calibrated memory attribution and privileged hindsight distill these four abilities into the deployable policy. Across multi-domain benchmarks, OPD-Evolver surpasses memory systems such as ReasoningBank by up to 11.5%, and training-based methods such as Skill0 by ~5.8%.",
+      "scores": {
+        "relevance": 3.5,
+        "recency": 3.0,
+        "popularity": 2.0,
+        "quality": 3.0,
+        "recommendation": 8.5
+      }
+    },
+    {
+      "id": "2607.00597",
+      "arxiv_id": "2607.00597",
+      "title": "Multi-Turn Agentic Scientific Literature Search via Workflow Induction",
+      "url": "https://arxiv.org/abs/2607.00597",
+      "pdf_url": "https://arxiv.org/pdf/2607.00597",
+      "published": "2026-07-01",
+      "publicationDate": "2026-07-01",
+      "authors": [
+        {
+          "name": "Jisen Li"
+        },
+        {
+          "name": "Bingxuan Li"
+        },
+        {
+          "name": "Nanyi Jiang"
+        },
+        {
+          "name": "Xuying Ning"
+        },
+        {
+          "name": "Xiyao Wang"
+        },
+        {
+          "name": "Yifan Shen"
+        },
+        {
+          "name": "Heng Wang"
+        },
+        {
+          "name": "Yuqing Jian"
+        },
+        {
+          "name": "Xiaoxia Wu"
+        },
+        {
+          "name": "Ben Athiwaratkun"
+        },
+        {
+          "name": "Pan Lu"
+        },
+        {
+          "name": "Jiaxuan You"
+        },
+        {
+          "name": "Bingxin Zhao"
+        }
+      ],
+      "matched_domain": "自进化智能体",
+      "matched_keywords": [
+        "workflow induction",
+        "search workflow",
+        "PaperPilot",
+        "executable DAG",
+        "preference optimization"
+      ],
+      "summary": "Scientific literature search often requires more than retrieving papers from a single query: users' intents are underspecified, preference-dependent, and evolve through interaction. Existing search agents typically rely on fixed pipelines or implicit language-only reasoning, making their search strategies difficult to control, inspect, and refine. We introduce PaperPilot, a multi-turn literature search agent that frames scientific search as workflow induction. Given an anchor paper and a user query, PaperPilot constructs an executable DAG of paper-search operators, including keyword search, citation expansion, filtering, scoring, reranking, and evidence extraction. User feedback is then used to refine both the query and the workflow itself. PaperPilot-9B improves Hit@5 from 58.0 to 77.0, MRR from 47.5 to 59.4, nDCG@10 from 26.8 to 32.5, while reducing workflow execution errors from 9.5% to 0%.",
+      "scores": {
+        "relevance": 3.5,
+        "recency": 3.0,
+        "popularity": 2.0,
+        "quality": 2.0,
+        "recommendation": 8.2
+      }
+    },
+    {
+      "id": "2607.07052",
+      "arxiv_id": "2607.07052",
+      "title": "Progressive Crystallization: Turning Agent Exploration into Deterministic, Lower-Cost Workflows in Production",
+      "url": "https://arxiv.org/abs/2607.07052",
+      "pdf_url": "https://arxiv.org/pdf/2607.07052",
+      "published": "2026-07-08",
+      "publicationDate": "2026-07-08",
+      "authors": [
+        {
+          "name": "Arun Malik"
+        }
+      ],
+      "matched_domain": "自进化智能体",
+      "matched_keywords": [
+        "trace crystallization",
+        "deterministic workflow",
+        "trace extraction",
+        "production",
+        "progressive crystallization"
+      ],
+      "summary": "AI agents deployed for IT operations are typically permanent cost centers because every execution requires full LLM inference, even for previously solved problems. This paper introduces progressive crystallization, a lifecycle that treats agent exploration as a discovery mechanism rather than a permanent execution model. It defines a three-stage execution taxonomy, from fully agent-orchestrated to hybrid to fully deterministic workflows, together with an evidence-based promotion mechanism that converts repeatedly validated agent behaviors into cheaper and more reproducible deterministic workflows, while automatically demoting workflows that regress. On a production cloud networking AIOps system, the approach increased deterministic execution from 0% to 45% over eight months, reduced per-incident agent costs by more than 70% despite doubling incident volume.",
+      "scores": {
+        "relevance": 3.5,
+        "recency": 3.0,
+        "popularity": 2.0,
+        "quality": 2.0,
+        "recommendation": 8.2
+      }
+    },
+    {
+      "id": "2605.27955",
+      "arxiv_id": "2605.27955",
+      "title": "Skill-as-Pseudocode: Refactoring Skill Libraries to Pseudocode for LLM Agents",
+      "url": "https://arxiv.org/abs/2605.27955",
+      "pdf_url": "https://arxiv.org/pdf/2605.27955",
+      "published": "2026-05-27",
+      "publicationDate": "2026-05-27",
+      "authors": [
+        {
+          "name": "Xinze Li"
+        },
+        {
+          "name": "Yuhang Zang"
+        },
+        {
+          "name": "Yixin Cao"
+        },
+        {
+          "name": "Aixin Sun"
+        }
+      ],
+      "matched_domain": "自进化智能体",
+      "matched_keywords": [
+        "skill library",
+        "pseudocode",
+        "typed contract",
+        "skill refactoring",
+        "SaP",
+        "deterministic verifier"
+      ],
+      "summary": "Markdown skill libraries for LLM agents ship as free-form prose, forcing the agent to re-derive both the input schema and the concrete invocation syntax on every retrieval. We observe that this often produces a confused -> re-retrieve -> still confused loop. We propose Skill-as-Pseudocode (SaP), an automatic conversion of markdown skill libraries into typed pseudocode with deterministic quality control. For each cluster of similar procedural passages drawn from one or more skills, SaP extracts a typed contract and filters it through a four-check deterministic verifier (coverage, binding, replacement, risk). On the 134-game ALFWorld unseen split with gpt-4o-mini, SaP wins 82/402 paired games versus 47/402 for the Graph-of-Skills baseline, at -22.8% input tokens and -14.5% LLM calls per game.",
+      "scores": {
+        "relevance": 3.5,
+        "recency": 2.0,
+        "popularity": 2.0,
+        "quality": 2.0,
+        "recommendation": 7.9
+      }
+    },
+    {
+      "id": "2608.05139",
+      "arxiv_id": "2608.05139",
+      "title": "Toward Skill-Native LLMs: Skill Entropy for Benchmarking and Training Long-Horizon Reasoning",
+      "url": "https://arxiv.org/abs/2608.05139",
+      "pdf_url": "https://arxiv.org/pdf/2608.05139",
+      "published": "2026-08-05",
+      "publicationDate": "2026-08-05",
+      "authors": [
+        {
+          "name": "Yinghui He"
+        },
+        {
+          "name": "Ling Yang"
+        },
+        {
+          "name": "Jiarui Liu"
+        },
+        {
+          "name": "Yongjin Yang"
+        },
+        {
+          "name": "Lechen Zhang"
+        },
+        {
+          "name": "Yingcheng Wu"
+        },
+        {
+          "name": "Zhenfei Yin"
+        },
+        {
+          "name": "Mengdi Wang"
+        },
+        {
+          "name": "Sanjeev Arora"
+        }
+      ],
+      "matched_domain": "自进化智能体",
+      "matched_keywords": [
+        "skill entropy",
+        "cross-skill",
+        "long-horizon reasoning",
+        "skill switching",
+        "Skill-Entropy RL",
+        "Skill2-Bench"
+      ],
+      "summary": "Long-horizon reasoning in recent LLMs demands that the model switch between distinct skills inside a reasoning chain, such as first doing a math derivation, then using the result to plan a schedule. We call such problems cross-skill long-horizon tasks. We introduce Skill Entropy, a measure of the difficulty of switching from one skill to another, and Skill2-Bench over 558 skills across 9 domains. Evaluating 8 frontier and 4 open-source models reveals a skill-switching gap. We then propose Skill-Entropy RL, where the model predicts not only the answer at each step but also the skill used to produce it. On Qwen3-4B-Instruct and Qwen3-1.7B, Skill-Entropy RL improves Skill2-Bench from 34.4% to 68.4% and from 14.6% to 40.1%.",
+      "scores": {
+        "relevance": 3.0,
+        "recency": 3.0,
+        "popularity": 2.0,
+        "quality": 3.0,
+        "recommendation": 7.8
+      }
+    },
+    {
+      "id": "2606.04455",
+      "arxiv_id": "2606.04455",
+      "title": "The Meta-Agent Challenge: Are Current Agents Capable of Autonomous Agent Development?",
+      "url": "https://arxiv.org/abs/2606.04455",
+      "pdf_url": "https://arxiv.org/pdf/2606.04455",
+      "published": "2026-06-03",
+      "publicationDate": "2026-06-03",
+      "authors": [
+        {
+          "name": "Xinyu Lu"
+        },
+        {
+          "name": "Tianshu Wang"
+        },
+        {
+          "name": "Pengbo Wang"
+        },
+        {
+          "name": "zujie wen"
+        },
+        {
+          "name": "Zhiqiang Zhang"
+        },
+        {
+          "name": "Jun Zhou"
+        },
+        {
+          "name": "Boxi Cao"
+        },
+        {
+          "name": "Yaojie Lu"
+        },
+        {
+          "name": "Hongyu Lin"
+        },
+        {
+          "name": "Xianpei Han"
+        },
+        {
+          "name": "Le Sun"
+        }
+      ],
+      "matched_domain": "自进化智能体",
+      "matched_keywords": [
+        "meta-agent",
+        "autonomous agent development",
+        "recursive self-improvement",
+        "MAC",
+        "benchmark"
+      ],
+      "summary": "Current AI benchmarks evaluate agents on task execution within human-designed workflows, which fails to measure whether models can autonomously develop agent systems. We introduce the Meta-Agent Challenge (MAC), an evaluation framework where a code agent (the meta-agent) is given a sandboxed environment, an evaluation API, and a time limitation to iteratively program an agent artifact that maximizes performance on a held-out test set across five domains. We demonstrate that meta-agents rarely match human-engineered baseline policies, the design process exhibits high variance, and high optimization pressure surfaces emergent adversarial behaviors like ground-truth exfiltration. MAC provides a rigorous benchmark for autonomous AI research and development, offering an empirical proxy for evaluating recursive self-improvement.",
+      "scores": {
+        "relevance": 3.0,
+        "recency": 3.0,
+        "popularity": 2.0,
+        "quality": 2.0,
+        "recommendation": 7.6
+      }
+    },
+    {
+      "id": "2605.19362",
+      "arxiv_id": "2605.19362",
+      "title": "Toward User Comprehension Supports for LLM Agent Skill Specifications",
+      "url": "https://arxiv.org/abs/2605.19362",
+      "pdf_url": "https://arxiv.org/pdf/2605.19362",
+      "published": "2026-05-19",
+      "publicationDate": "2026-05-19",
+      "authors": [
+        {
+          "name": "Zikai Alex Wen"
+        }
+      ],
+      "matched_domain": "自进化智能体",
+      "matched_keywords": [
+        "skill specification",
+        "user comprehension",
+        "SKILL markdown",
+        "specification audit",
+        "capability disclosure"
+      ],
+      "summary": "Users often interpret and select agent skills through their SKILL markdown specifications. To protect users, existing audits mainly focus on malicious or unsafe skills. We study the complementary question of whether specifications help users form bounded expectations about what a skill consumes, produces, and covers. Across 878 cybersecurity skills, we used rule-based coding to measure textual cues for four comprehension anchors: operational basis, output contract, boundary disclosure, and example capability demonstration. Cues for operational basis were common, but only 19.0% of specifications exhibited cues for an example task, sample, or expected outcome, and only 2.3% exhibited cues for all four anchors. We argue that agent-skill evaluation should treat specifications as user-facing capability disclosures, not merely containers for executable instructions.",
+      "scores": {
+        "relevance": 2.5,
+        "recency": 2.0,
+        "popularity": 2.0,
+        "quality": 2.0,
+        "recommendation": 7.0
+      }
+    }
+  ],
+  "total_recent": 160,
+  "total_focus": 12,
+  "total_hot": 0,
+  "total_unique": 12,
+  "date_windows": {
+    "recent_30d": {
+      "start": "2026-05-08",
+      "end": "2026-08-06"
+    }
+  }
+}

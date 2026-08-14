@@ -1,0 +1,23 @@
+{
+  "id": "conv-1786441775185-89lw6e3jn",
+  "providerId": "claude",
+  "title": "这个文章中 skill 是如何从trace 中创建出来的",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1786441775204,
+  "lastActivityAt": 1786445675769,
+  "sessionId": "281ce6eb-e626-46c1-a3d2-b41d5b825b6f",
+  "selectedModel": "haiku",
+  "providerState": {
+    "providerSessionId": "281ce6eb-e626-46c1-a3d2-b41d5b825b6f"
+  },
+  "currentNote": "20_Research/Papers/自进化智能体/MUSE-Autoskill_Self-Evolving_Agents_via_Skill_Creation_Memory_Management_and_Evaluation.md",
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 74676,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 0,
+    "contextWindow": 200000,
+    "contextTokens": 74676,
+    "percentage": 37
+  }
+}

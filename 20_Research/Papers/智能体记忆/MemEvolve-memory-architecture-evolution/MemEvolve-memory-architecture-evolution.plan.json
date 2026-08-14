@@ -1,0 +1,44 @@
+{
+  "paper_type": "agent_memory_system",
+  "source": {
+    "paper": "Papers/2512.18746v1.pdf",
+    "title": "MemEvolve: Meta-Evolution of Agent Memory Systems",
+    "arxiv_id": "2512.18746v1",
+    "code_repo_inspected": "/Users/lwm/dev/MemoryProject/MemEvolve/Flash-Searcher-main"
+  },
+  "central_claims": [
+    {
+      "claim": "MemEvolve treats the memory architecture itself as an optimization target.",
+      "supporting_evidence": "The paper defines memory systems through the tuple Omega=(E,U,R,G); the code generator prompt says the core agent loop cannot be modified, while representation, retrieval, update, and indexing strategies can evolve.",
+      "proves": "The evolving object is the memory provider architecture, not only the stored memory content.",
+      "does_not_prove": "It does not imply per-task gradient updates or live hot-swapping of functions during a single task run."
+    },
+    {
+      "claim": "The implementation folds E/U/R/G into provider internals rather than exposing four standalone plugin classes.",
+      "supporting_evidence": "BaseMemoryProvider exposes provide_memory and take_in_memory; TrajectoryData contains query, trajectory, result, and metadata.",
+      "proves": "The tuple is an analytical decomposition of provider behavior in this repo.",
+      "does_not_prove": "It does not require every implementation to define classes named Encode, Update, Retrieve, and Manage."
+    }
+  ],
+  "mechanism_result_map": [
+    {
+      "mechanism": "Task runs produce trajectory records and evaluation metadata.",
+      "code_anchor": "run_flash_searcher_webwalkerqa.py creates TrajectoryData from question, agent_messages, agent_result, is_correct, domain, and difficulty.",
+      "interpretation": "Replay has enough signal to diagnose whether memory extraction, storage, retrieval, or management failed."
+    },
+    {
+      "mechanism": "Auto-evolution selects providers by accuracy, token cost, and execution time.",
+      "code_anchor": "auto_evolver.py implements Pareto rank plus scalarized tie-breaking.",
+      "interpretation": "Outer-loop optimization is multi-objective, not only accuracy maximization."
+    }
+  ],
+  "claim_boundaries": [
+    "The note summarizes the local discussion and inspected code paths; it is not a full reproduction of all paper experiments.",
+    "The abstract was not extracted from the local PDF in this environment, so the note omits a literal abstract translation."
+  ],
+  "followup_questions": [
+    "Can E/U/R/G be split into explicit interfaces to support controlled ablations?",
+    "Which failure labels in replay most reliably predict useful provider mutations?",
+    "How much of the reported gain comes from better retrieval versus better consolidation or pruning?"
+  ]
+}

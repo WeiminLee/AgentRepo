@@ -1,0 +1,23 @@
+{
+  "id": "conv-1786586157315-g9dsup0zi",
+  "providerId": "claude",
+  "title": "消融实验需要重新写",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1786586157316,
+  "lastActivityAt": 1786586415606,
+  "sessionId": "2edea9ea-26dd-417a-9a12-6bd358b37f7b",
+  "selectedModel": "haiku",
+  "providerState": {
+    "providerSessionId": "2edea9ea-26dd-417a-9a12-6bd358b37f7b"
+  },
+  "currentNote": "20_Research/Papers/AgentSkill/From_Atomic_Actions_to_SOPs_EvoSOP.md",
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 71987,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 59392,
+    "contextWindow": 200000,
+    "contextTokens": 131379,
+    "percentage": 66
+  }
+}

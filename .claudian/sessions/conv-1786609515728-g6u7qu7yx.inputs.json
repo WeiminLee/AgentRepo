@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "conversationId": "conv-1786609515728-g6u7qu7yx",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "id": "msg-1786609515777-12amg6w",
+      "userTurnOrdinal": 1,
+      "state": "accepted",
+      "localMessageId": "msg-1786609515722-z9kz9fa",
+      "timestamp": 1786609515722,
+      "rawDisplayText": "你需要结合代码去看 实现 。重新画一张图解答 everos中 cluster 算法。 使用gen-image 来绘图。 /Users/lwm/dev/EverOS",
+      "canonicalText": "你需要结合代码去看 实现 。重新画一张图解答 everos中 cluster 算法。 使用gen-image 来绘图。 /Users/lwm/dev/EverOS",
+      "context": {
+        "currentNote": {
+          "path": "Trace2Skill--产品侧.md"
+        }
+      },
+      "images": [],
+      "contentDigest": "04f001555e21d8e4e124e4eb4fc50dd606c73e34013503c7e56a3fcb3ff0041c",
+      "providerUserMessageId": "ba6e13c7-c64d-4ad4-9355-80843e3b5e1a",
+      "providerAssistantMessageId": "5a7b14d8-c1f3-4ae9-ab9b-9278b1bcee10"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1786609860563-rudv6t9",
+      "userTurnOrdinal": 2,
+      "state": "accepted",
+      "localMessageId": "msg-1786609860553-2wsf1nf",
+      "timestamp": 1786609860553,
+      "rawDisplayText": "白色背景 不要太多文字，适当文字即可。 表达清晰",
+      "canonicalText": "白色背景 不要太多文字，适当文字即可。 表达清晰",
+      "images": [],
+      "contentDigest": "29bc4f3d4e03c7e30432c25a6c1747560b91690ecd619fac478037ee472290e0",
+      "providerUserMessageId": "40ef586e-7c29-408c-892f-c131ed5d114f",
+      "providerAssistantMessageId": "012f1101-ca59-42ea-a9fe-cd006ffb81ca"
+    }
+  ]
+}

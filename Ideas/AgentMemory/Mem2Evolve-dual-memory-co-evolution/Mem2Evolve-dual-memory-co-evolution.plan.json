@@ -1,0 +1,148 @@
+{
+  "paper_type": "AI_method",
+  "paper_type_rationale": "论文提出一个面向大语言模型智能体的自进化框架，核心贡献是双记忆机制、前向推理和反向演化闭环，并通过多任务基准与消融实验验证方法有效性。",
+  "dominant_domain": "agent-memory",
+  "must_cover": [
+    "双记忆建模为什么把 Experience Memory 与 Asset Memory 分开",
+    "Asset Memory 中工具、专家智能体与经验记忆的接口差异",
+    "前向推理中的先复用、按需创建策略",
+    "反向演化中的裁判、资产验证、自纠错和经验蒸馏",
+    "6 类任务、8 个基准上的主结果和消融证据",
+    "沙箱执行依赖带来的部署边界"
+  ],
+  "key_numbers": [
+    "平均 Pass@1 为 70.24",
+    "相对最强能力中心基线 Alita 高 6.46 个百分点",
+    "相对最强经验中心基线 AFLOW 高 11.80 个百分点",
+    "相对普通大模型基线最高高 18.53 个百分点",
+    "去掉工具创建平均下降 10.28 个百分点",
+    "去掉 Agent Memory 平均下降 4.73 个百分点",
+    "经验指导让工具首轮有效率平均从 53.1% 提升到 72.4%",
+    "经验指导让平均修复迭代从 1.01 降到 0.48"
+  ],
+  "real_comparisons": [
+    "经验中心方法能积累经验但工具与专家集合静态，能力边界不扩张。",
+    "能力中心方法能生成工具或专家，但从零生成缺少历史约束，容易重复错误或成功不可复现。",
+    "Mem2Evolve 同时持久化可执行资产和可迁移经验，用经验约束资产生成，再用新资产产生更多经验。"
+  ],
+  "central_claims": [
+    {
+      "claim": "把经验记忆和资产记忆分开建模，可以同时支持策略复用和能力边界扩张。",
+      "supporting_evidence": [
+        {"section_id": "sec:framework", "pages": {"start": 2, "end": 3}},
+        {"section_id": "sec:related-work", "pages": {"start": 3, "end": 6}}
+      ],
+      "what_it_actually_proves": "论文给出了双记忆结构和与现有框架的系统对比，说明这种分解覆盖了经验蒸馏、工具创建、专家创建、动态资产和经验指导创建。",
+      "what_it_does_not_prove": "它不证明这种记忆分解是唯一最优抽象，也未隔离所有可能的记忆粒度设计。"
+    },
+    {
+      "claim": "经验指导的资产创建比从零生成更稳定。",
+      "supporting_evidence": [
+        {"section_id": "sec:framework-2", "pages": {"start": 7, "end": 8}}
+      ],
+      "what_it_actually_proves": "Table 4 显示经验指导提升工具首轮有效率，并减少自纠错迭代，直接支持稳定性改善。",
+      "what_it_does_not_prove": "它主要覆盖需要工具生成的任务，不等价于证明所有类型的专家或工具生成都能同幅度受益。"
+    },
+    {
+      "claim": "双记忆闭环在多类任务上优于单独经验演化或单独能力演化。",
+      "supporting_evidence": [
+        {"section_id": "sec:method", "pages": {"start": 6, "end": 6}},
+        {"section_id": "sec:experiments", "pages": {"start": 6, "end": 7}},
+        {"section_id": "sec:framework-2", "pages": {"start": 7, "end": 8}}
+      ],
+      "what_it_actually_proves": "同一 GPT-5-chat 骨干下，主表和消融表展示平均指标和若干任务上的一致收益。",
+      "what_it_does_not_prove": "论文未充分报告成本、延迟、安全风险和真实开放环境部署效果，因此不能把结果直接外推到所有生产场景。"
+    }
+  ],
+  "claim_boundaries": [
+    "主结果依赖 GPT-5-chat、外部搜索、代码沙箱和若干任务环境，框架收益与这些基础设施耦合。",
+    "反向演化阶段默认真实标签不可用，主要依赖 LLM-as-a-Judge；裁判质量会影响经验蒸馏和资产保留。",
+    "论文报告了平均收益和消融，但没有完整展开资产库增长速度、检索开销、错误资产污染和长期记忆治理成本。"
+  ],
+  "negative_or_limiting_results": [
+    "去掉工具创建导致最大平均下降，说明方法高度依赖可执行工具生成能力。",
+    "去掉 Agent Memory 比去掉 Tool Memory 的平均下降更大，但两者下降分布随任务变化，不能简单认为一种记忆始终更重要。",
+    "作者在局限中明确指出系统依赖沙箱环境执行自动生成代码，这限制了需要本地文件系统或无约束网络访问的开放场景。"
+  ],
+  "mechanism_result_map": [
+    "Asset Memory 的工具库和专家库对应能力扩张，解释了 GAIA 和 AIME 等需要新工具或专门策略任务上的收益。",
+    "Experience Memory 的工具经验用于工具创建提示和调试经验，解释 Table 4 中首轮有效率提升与修复迭代下降。",
+    "反向演化的验证和自纠错循环解释为什么新资产不是只要任务答对就直接进入资产库。",
+    "跨任务初始化实验说明结构化记忆和检索机制可以选择性复用异构记忆，但仍需要警惕未报告的负迁移场景。"
+  ],
+  "comparative_positioning": [
+    "相对 ReasoningBank、DSPy、AFlow 等经验中心方法，Mem2Evolve 的差别在于资产集合动态增长。",
+    "相对 Alita、ToolMaker、AgentVerse 等能力中心方法，Mem2Evolve 的差别在于新资产创建被经验记忆约束。",
+    "相对只把 skill 当程序化流程资产的工程实践，论文中的 tool 更接近带函数描述、实现代码和输入输出文档的可调用执行单元。"
+  ],
+  "reuse_takeaways": [
+    "构建智能体记忆系统时，应分开设计可执行能力资产和经验性指导资产，否则会混淆调用接口、更新逻辑和验证标准。",
+    "工具生成链路需要把成功实现、调试失败和测试案例作为经验资产沉淀，而不是只保存最终工具代码。",
+    "新资产入库前应经过独立验证和自纠错，不能只用最终答案正确作为资产可靠性的唯一依据。"
+  ],
+  "followup_questions": [
+    "如果把工具、专家智能体和 skill 同时纳入 Asset Memory，应如何定义统一但可验证的接口？",
+    "Experience Memory 的检索错误会不会诱导错误工具生成，论文框架是否需要经验置信度和过期机制？",
+    "当自动生成工具需要访问本地文件系统、网络或凭据时，沙箱、安全审计和权限边界如何设计？",
+    "长期运行后 Asset Memory 是否会膨胀，检索延迟和上下文开销是否抵消性能收益？"
+  ],
+  "section_plan": [
+    {
+      "section": "研究问题",
+      "focus": "解释论文要解决的不是单次任务性能，而是自进化智能体中经验积累和能力扩张被割裂的问题。",
+      "evidence_sources": [
+        {"section_id": "sec:abstract"},
+        {"section_id": "sec:introduction"},
+        {"section_id": "sec:framework"}
+      ]
+    },
+    {
+      "section": "数据与任务定义",
+      "focus": "记录 6 类任务、8 个基准、测试规模、指标和统一骨干设置，避免把跨任务结果误读为单一任务优化。",
+      "evidence_sources": [
+        {"section_id": "sec:experiments"},
+        {"pages": {"start": 21, "end": 22}}
+      ]
+    },
+    {
+      "section": "方法主线",
+      "focus": "重构双记忆、前向推理、资产招募、按需创建、执行和反向演化的完整信息流。",
+      "evidence_sources": [
+        {"section_id": "sec:related-work"},
+        {"pages": {"start": 4, "end": 6}},
+        {"section_id": "sec:framework"}
+      ]
+    },
+    {
+      "section": "关键结果",
+      "focus": "聚焦主表、消融、经验指导资产创建、单任务和跨任务自进化，而不是罗列所有指标。",
+      "evidence_sources": [
+        {"section_id": "sec:method"},
+        {"section_id": "sec:experiments"},
+        {"section_id": "sec:analysis"},
+        {"section_id": "sec:framework-2"},
+        {"pages": {"start": 22, "end": 22}}
+      ]
+    },
+    {
+      "section": "深度分析",
+      "focus": "回答为什么区分经验记忆和资产记忆，以及论文 tool 与工程 skill 的差别。",
+      "evidence_sources": [
+        {"section_id": "sec:framework"},
+        {"section_id": "sec:related-work"},
+        {"section_id": "sec:framework-2"},
+        {"pages": {"start": 18, "end": 19}},
+        {"pages": {"start": 36, "end": 44}}
+      ]
+    },
+    {
+      "section": "局限",
+      "focus": "把作者承认的沙箱依赖和实验未覆盖的成本、安全、长期记忆污染问题分开写清楚。",
+      "evidence_sources": [
+        {"section_id": "sec:limitations"},
+        {"section_id": "sec:experiments"},
+        {"section_id": "sec:framework-2"}
+      ]
+    }
+  ]
+}

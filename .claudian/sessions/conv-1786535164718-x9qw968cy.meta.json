@@ -1,0 +1,22 @@
+{
+  "id": "conv-1786535164718-x9qw968cy",
+  "providerId": "claude",
+  "title": "这个paper 中 有咩用最终形成skill 呢？还是只生成FWG 为止呢？",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1786535164730,
+  "lastActivityAt": 1786535191668,
+  "sessionId": "2e640c02-77c2-4936-bb30-012213a07915",
+  "selectedModel": "haiku",
+  "providerState": {
+    "providerSessionId": "2e640c02-77c2-4936-bb30-012213a07915"
+  },
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 71195,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 3072,
+    "contextWindow": 200000,
+    "contextTokens": 74267,
+    "percentage": 37
+  }
+}
