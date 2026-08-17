@@ -263,6 +263,66 @@
         "智能体记忆"
       ],
       "analyzed": true
+    },
+    {
+      "id": "2608.01234",
+      "title": "COVE: Learning What to Remember and What to Internalize in LLM Self-Evolution via Adaptive Memory-Parameter Coordination",
+      "year": 2026,
+      "domain": "智能体记忆",
+      "quality_score": 8.7,
+      "tags": [
+        "论文笔记",
+        "智能体记忆"
+      ],
+      "analyzed": true
+    },
+    {
+      "id": "2608.12720",
+      "title": "ERSkill: Evolving for Skill-Guided Adaptive Memory Retrieval",
+      "year": 2026,
+      "domain": "智能体记忆",
+      "quality_score": 8.6,
+      "tags": [
+        "论文笔记",
+        "智能体记忆"
+      ],
+      "analyzed": true
+    },
+    {
+      "id": "2608.12486",
+      "title": "DIVE: Unlocking Self-Improvement in Frozen Language Models Through Diversity-Driven Skill Evolution",
+      "year": 2026,
+      "domain": "自进化智能体",
+      "quality_score": 8.8,
+      "tags": [
+        "论文笔记",
+        "自进化智能体"
+      ],
+      "analyzed": true
+    },
+    {
+      "id": "2608.01149",
+      "title": "PATH-Bench: Path-Dependent Evaluation of Lifelong Agents",
+      "year": 2026,
+      "domain": "自进化智能体",
+      "quality_score": 8.5,
+      "tags": [
+        "论文笔记",
+        "自进化智能体"
+      ],
+      "analyzed": true
+    },
+    {
+      "id": "2608.09153",
+      "title": "TRACE: TRajectory Attribution for Automated Context Engineering",
+      "year": 2026,
+      "domain": "智能体记忆",
+      "quality_score": 8.0,
+      "tags": [
+        "论文笔记",
+        "智能体记忆"
+      ],
+      "analyzed": true
     }
   ],
   "edges": [
@@ -399,5 +459,5 @@
       "weight": 0.7
     }
   ],
-  "last_updated": "2026-08-12"
+  "last_updated": "2026-08-17"
 }
