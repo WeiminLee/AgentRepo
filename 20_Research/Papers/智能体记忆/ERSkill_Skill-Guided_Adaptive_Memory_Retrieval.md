@@ -59,7 +59,7 @@ Agent 记忆已经有大量工作：如何抽取、压缩、更新、遗忘（A-
 
 ### 方法架构
 
-![[2608.12720_main_architecture.png|800]]
+![[2608.12720_main_architecture.png|1034]]
 
 > 图：ERSkill 总览。交互历史 → 结构化记忆存储（原子记录 + 索引 I + 图 G）；检索原语库（entity_search / lexical_search / dense_search / temporal_focus_expand / similarity_expand / relation_expand / llm_process）；技能 = 原语序列程序 (cκ, ρκ)；路由器按查询选技能；训练时 skill 与 router 共进化（experience trie + double frontier）。
 

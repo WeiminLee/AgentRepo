@@ -323,6 +323,100 @@
         "智能体记忆"
       ],
       "analyzed": true
+    },
+    {
+      "id": "2608.05628",
+      "title": "SkillHEX: Improving Agent Skills via Hypothesis-Driven Autonomous Exploration and Exploitation",
+      "year": 2026,
+      "domain": "智能体记忆",
+      "quality_score": 8.7,
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-evolution",
+        "test-time-adaptation",
+        "sparse-reward",
+        "tree-search"
+      ],
+      "analyzed": true
+    },
+    {
+      "id": "2608.16114",
+      "title": "HyperSkill: Self-Evolving LLM Agents via Hypergraph-Structured Skill Memory",
+      "year": 2026,
+      "domain": "智能体记忆",
+      "quality_score": 8.5,
+      "tags": [
+        "paper-notes",
+        "智能体记忆"
+      ],
+      "analyzed": true
+    },
+    {
+      "id": "2607.24097",
+      "title": "MemChain: Learning Interpretable Memory Traces for Memory-Augmented LLM Agents",
+      "year": 2026,
+      "domain": "智能体记忆",
+      "quality_score": 8.0,
+      "tags": [
+        "paper-notes",
+        "智能体记忆"
+      ],
+      "analyzed": true
+    },
+    {
+      "id": "2608.08303",
+      "title": "Query-Only Backdoor Attacks on Self-Evolving Skills via Trajectory Poisoning",
+      "year": 2026,
+      "domain": "智能体记忆",
+      "quality_score": 8.5,
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "skill-security",
+        "trajectory-poisoning",
+        "query-only-attack"
+      ],
+      "analyzed": true
+    },
+    {
+      "id": "2605.09192",
+      "title": "Evidence Over Plans: Online Trajectory Verification for Skill Distillation",
+      "year": 2026,
+      "domain": "智能体记忆",
+      "quality_score": null,
+      "tags": [
+        "论文笔记",
+        "智能体记忆"
+      ],
+      "analyzed": true
+    },
+    {
+      "id": "2606.10813",
+      "title": "RedAct: Redacting Agent Capability Traces for Procedural Skill Protection",
+      "year": 2026,
+      "domain": "智能体记忆",
+      "quality_score": null,
+      "tags": [
+        "论文笔记",
+        "智能体记忆"
+      ],
+      "analyzed": true
+    },
+    {
+      "id": "arXiv:2608.09292",
+      "title": "Beyond the Capability Boundary: Zeroth-Order Optimization for Self-Evolving LLM Agents",
+      "year": 2026,
+      "domain": "智能体记忆",
+      "quality_score": 8.4,
+      "tags": [
+        "论文笔记",
+        "智能体记忆",
+        "self-evolution",
+        "zeroth-order-optimization",
+        "capability-boundary"
+      ],
+      "analyzed": true
     }
   ],
   "edges": [
@@ -457,7 +551,103 @@
       "target": "2607.28777",
       "type": "related",
       "weight": 0.7
+    },
+    {
+      "source": "2608.05628",
+      "target": "2607.26643",
+      "type": "related",
+      "weight": 0.8
+    },
+    {
+      "source": "2608.05628",
+      "target": "2607.28777",
+      "type": "related",
+      "weight": 0.65
+    },
+    {
+      "source": "2608.05628",
+      "target": "2608.02636",
+      "type": "related",
+      "weight": 0.6
+    },
+    {
+      "source": "2608.05628",
+      "target": "2605.07358",
+      "type": "related",
+      "weight": 0.55
+    },
+    {
+      "source": "2608.16114",
+      "target": "2607.25853",
+      "type": "compares",
+      "weight": 0.75
+    },
+    {
+      "source": "2608.16114",
+      "target": "2607.24097",
+      "type": "compares",
+      "weight": 0.75
+    },
+    {
+      "source": "2608.16114",
+      "target": "2608.12720",
+      "type": "compares",
+      "weight": 0.75
+    },
+    {
+      "source": "2608.08303",
+      "target": "2608.05204",
+      "type": "attack-vs-defense",
+      "weight": 0.7
+    },
+    {
+      "source": "2608.08303",
+      "target": "2605.09192",
+      "type": "attack-vs-defense",
+      "weight": 0.7
+    },
+    {
+      "source": "2608.08303",
+      "target": "2606.10813",
+      "type": "attack-vs-defense",
+      "weight": 0.7
+    },
+    {
+      "source": "2608.08303",
+      "target": "2608.05563",
+      "type": "related",
+      "weight": 0.7
+    },
+    {
+      "source": "2608.08303",
+      "target": "2608.03509",
+      "type": "related",
+      "weight": 0.7
+    },
+    {
+      "source": "2608.08303",
+      "target": "2608.12720",
+      "type": "related",
+      "weight": 0.7
+    },
+    {
+      "source": "2608.08303",
+      "target": "2608.03874",
+      "type": "related",
+      "weight": 0.7
+    },
+    {
+      "source": "arXiv:2608.09292",
+      "target": "2608.01234",
+      "type": "related",
+      "weight": 0.7
+    },
+    {
+      "source": "arXiv:2608.09292",
+      "target": "2608.03874",
+      "type": "compares",
+      "weight": 0.7
     }
   ],
-  "last_updated": "2026-08-17"
+  "last_updated": "2026-08-18"
 }
